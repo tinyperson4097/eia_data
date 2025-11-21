@@ -1,0 +1,37 @@
+Entity,State,Class of Ownership,Number of Consumers,Sales (megawatthours),Revenue (thousand dollars),Average Retail Price (c/kWh)
+City of North Little Rock - (AR),AR,Municipal,1,349,41.0,11.747851
+Entergy Arkansas Inc,AR,Investor Owned,1,114,11.0,9.6491228
+City & County of San Francisco,CA,Municipal,1,103268,4130.0,3.9993028
+City of Pasadena - (CA),CA,Municipal,1,9538,1365.5,14.316419
+Los Angeles Department of Water & Power,CA,Municipal,2,16946,2655.0,15.667414
+Sacramento Municipal Util Dist,CA,Political Subdivision,1,28918,3485.2,12.052009
+San Diego Gas & Electric Co,CA,Investor Owned,4,95213,6744.0,7.0830664
+Southern California Edison Co,CA,Investor Owned,1,51664,6759.0,13.082611
+WAPA-- Western Area Power Administration,CA,Federal,1,14049,299.0,2.1282654
+Public Service Co of Colorado,CO,Investor Owned,1,52471,5083.0,9.6872558
+Florida Power & Light Co,FL,Investor Owned,1,80521,6752.0,8.3853901
+JEA,FL,Municipal,1,3374,341.1,10.109662
+Georgia Power Co,GA,Investor Owned,1,156955,12014.8,7.6549329
+Ameren Illinois Company,IL,Investor Owned,1,18593,1151.0,6.1905018
+Northern Indiana Pub Serv Co,IN,Investor Owned,1,20290,1939.8,9.5603746
+Entergy New Orleans Inc,LA,Investor Owned,1,10586,923.5,8.7237861
+City of Detroit,MI,Municipal,1,6880,556.2,8.0843023
+Northern States Power Co - Minnesota,MN,Investor Owned,1,17309,1500.0,8.6660119
+Union Electric Co - (MO),MO,Investor Owned,1,21589,1504.0,6.9665107
+"Duke Energy Carolinas, LLC",NC,Investor Owned,1,7124,561.7,7.8846154
+Public Service Elec & Gas Co,NJ,Investor Owned,1,24387,2404.0,9.8577111
+Nevada Power Co,NV,Investor Owned,1,8128,683.0,8.4030512
+Consolidated Edison Co-NY Inc,NY,Investor Owned,3,2157,387.0,17.941586
+Long Island Power Authority,NY,State,1,265587,37916.0,14.276301
+New York State Elec & Gas Corp,NY,Investor Owned,1,37734,2398.8,6.3571315
+Dayton Power & Light Co,OH,Investor Owned,1,1636,151.0,9.2298289
+PacifiCorp,OR,Investor Owned,1,16638,1329.5,7.9907441
+Portland General Electric Co,OR,Investor Owned,3,8166,714.0,8.7435709
+City of Memphis - (TN),TN,Municipal,1,1744,196.8,11.284404
+Texas General Land Office,TX,Retail Energy Provider,2,70181,7395.0,10.53704
+PacifiCorp,UT,Investor Owned,1,38174,3738.2,9.7925289
+Virginia Electric & Power Co,VA,Investor Owned,1,187913,15992.5,8.5105873
+City of Seattle - (WA),WA,Municipal,4,646,48.0,7.4303406
+City of Tacoma  - (WA),WA,Municipal,1,2632,207.1,7.868541
+Puget Sound Energy Inc,WA,Investor Owned,1,3694,307.1,8.3134813
+Monongahela Power Co,WV,Investor Owned,1,4172,361.3,8.6601151

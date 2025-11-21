@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database files (not needed for analysis)
+*.db
+*.sqlite
+*.sqlite3
+
+# Large output files (can be regenerated)
+# Uncomment these if you want to exclude generated files:
+# combined_eia_data_VA.csv
+# analysis_data_long.csv
+# total_change_2007_2024.csv
+# checkpoint_year_*.csv
+
+# Analysis output (can be regenerated)
+# Uncomment to exclude generated visualizations:
+# analysis_output/
+
+# Temporary files
+*.tmp
+*.bak
+*.log

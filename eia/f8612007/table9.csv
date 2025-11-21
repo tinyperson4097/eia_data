@@ -1,0 +1,46 @@
+Entity,State,Class of Ownership,Number of Consumers,Revenue (thousand dollars),Sales (megawatthours),Retail Price
+City of Pasadena,CA,Public,1,957,7771,12.32
+Los Angeles City of,CA,Public,316,13772,148714,9.26
+Sacramento Municipal Util Dist,CA,Public,126,3201,33130,9.66
+San Diego Gas & Electric Co,CA,Investor Owned,4,8378,99120,8.45
+San Francisco City & County of,CA,Public,1,3953,105365,3.75
+Southern California Edison Co,CA,Investor Owned,56,8622,64511,13.37
+Western Area Power Administration,CA,Federal,1,303,14727,2.06
+Public Service Co of Colorado,CO,Investor Owned,1,3181,44299,7.18
+Connecticut Light & Power Co,CT,Investor Owned,2,17706,119718,14.79
+Florida Power & Light Company,FL,Investor Owned,23,8996,91320,9.85
+JEA,FL,Public,1,284,4084,6.95
+Tampa Electric Co,FL,Investor Owned,1,74,697,10.62
+Georgia Power Co,GA,Investor Owned,1,11509,179243,6.42
+Central Illinois Pub Serv Co,IL,Investor Owned,1,742,10272,7.22
+Commonwealth Edison Co,IL,Investor Owned,2,639,17105,3.74
+Illinois Power Co,IL,Investor Owned,4,12,250,4.8
+Northern Indiana Pub Serv Co,IN,Investor Owned,1,1908,18905,10.09
+Entergy New Orleans Inc,LA,Investor Owned,23,432,3106,13.91
+Massachusetts Bay Trans Auth,MA,Public,3,5458,55120,9.9
+City of Detroit,MI,Public,1,486,4980,9.76
+Northern States Power Co,MN,Investor Owned,1,1740,21046,8.27
+Union Electric Co,MO,Investor Owned,1,1204,19537,6.16
+Duke Energy Corporation,NC,Investor Owned,1,2,22,9.09
+Public Service Elec & Gas Co,NJ,Investor Owned,1,1158,9977,11.61
+Nevada Power Company,NV,Investor Owned,17,848,8493,9.98
+Consolidated Edison Co-NY Inc,NY,Investor Owned,12,2093,13428,15.59
+Long Island Power Authority,NY,Public,1,38230,274286,13.94
+New York State Elec & Gas Corp,NY,Investor Owned,4,2447,27874,8.78
+Niagara Mohawk Power Corp,NY,Investor Owned,2,193,579,33.33
+Cleveland Electric Illum Co,OH,Investor Owned,1,4267,42695,9.99
+Dayton Power & Light Co,OH,Investor Owned,1,484,4904,9.87
+PacifiCorp,OR,Investor Owned,23,831,13083,6.35
+Portland General Electric Company,OR,Investor Owned,23,409,5396,7.58
+PECO Energy Co,PA,Investor Owned,3,58317,751548,7.76
+PPL Electric Utilities Corp,PA,Investor Owned,1,6953,95800,7.26
+West Penn Power Co,PA,Investor Owned,3,704,11540,6.1
+Memphis City of,TN,Public,1,158,1533,10.31
+Texas General Land Office,TX,Power Marketer,30,4809,56537,8.51
+Tractebel Energy Services Inc,TX,Power Marketer,11,822,10482,7.84
+PacifiCorp,UT,Investor Owned,5,2528,33957,7.44
+Virginia Electric & Power Co,VA,Investor Owned,1,12968,192682,6.73
+Seattle City of,WA,Public,3,36,636,5.66
+Tacoma City of,WA,Public,1,52,897,5.8
+Monongahela Power Co,WV,Investor Owned,1,286,4457,6.42
+Balancing Item,NJ,Other,-7,252,11672,

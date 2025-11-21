@@ -1,0 +1,43 @@
+Entity,State,Class of Ownership,Number of Consumers,Sales (megawatthours),Revenue (thousand dollars),Average Retail Price (c/kWh)
+City of North Little Rock - (AR),AR,Municipal,1,322,33.0,10.248447
+Entergy Arkansas Inc,AR,Investor Owned,1,103,11.2,10.873786
+Salt River Project,AZ,Political Subdivision,1,5621,527.0,9.375556
+Tucson Electric Power Co,AZ,Investor Owned,1,1611,191.0,11.85599
+City & County of San Francisco,CA,Municipal,1,103568,7254.3,7.0043836
+City of Pasadena - (CA),CA,Municipal,1,9345,1326.6,14.195827
+City of Santa Clara - (CA),CA,Municipal,1,1278,215.0,16.823161
+Los Angeles Department of Water & Power,CA,Municipal,2,129243,18622.4,14.408827
+Sacramento Municipal Util Dist,CA,Political Subdivision,1,29797,3972.4,13.331543
+San Diego Gas & Electric Co,CA,Investor Owned,6,60457,8160.7,13.498354
+Southern California Edison Co,CA,Investor Owned,1,61988,8842.0,14.264051
+WAPA-- Western Area Power Administration,CA,Federal,1,13854,396.8,2.8641548
+Public Service Co of Colorado,CO,Investor Owned,1,64745,6348.0,9.8046181
+United Illuminating Co,CT,Investor Owned,1,13560,1118.2,8.2463127
+Potomac Electric Power Co,DC,Investor Owned,1,68,12.5,18.382353
+Florida Power & Light Co,FL,Investor Owned,1,91893,7614.0,8.2857236
+JEA,FL,Municipal,1,3343,306.8,9.1773856
+Georgia Power Co,GA,Investor Owned,1,170971,8677.0,5.0751297
+Northern Indiana Pub Serv Co,IN,Investor Owned,1,20913,2053.6,9.8197294
+Entergy New Orleans Inc,LA,Investor Owned,1,12227,1104.0,9.0291977
+DTE Electric Company,MI,Investor Owned,1,4223,491.3,11.63391
+Northern States Power Co - Minnesota,MN,Investor Owned,1,24164,2431.6,10.062903
+Kansas City Power & Light Co,MO,Investor Owned,1,674,95.0,14.094955
+Union Electric Co - (MO),MO,Investor Owned,1,20725,1683.8,8.1244873
+"Duke Energy Carolinas, LLC",NC,Investor Owned,1,6402,504.5,7.8803499
+Public Service Elec & Gas Co,NJ,Investor Owned,1,10350,775.0,7.4879227
+Nevada Power Co,NV,Investor Owned,1,8378,656.0,7.830031
+Consolidated Edison Co-NY Inc,NY,Investor Owned,2,1524,309.0,20.275591
+Long Island Power Authority,NY,State,1,306586,41692.9,13.599088
+New York State Elec & Gas Corp,NY,Investor Owned,1,25178,1525.1,6.0572722
+Niagara Mohawk Power Corp.,NY,Investor Owned,1,5464,54.6,0.9992679
+Dayton Power & Light Co,OH,Investor Owned,1,3647,355.0,9.734028
+PacifiCorp,OR,Investor Owned,1,14971,1468.0,9.8056242
+Portland General Electric Co,OR,Investor Owned,1,9043,755.6,8.3556342
+ENGIE Resources LLC,TX,Retail Energy Provider,1,10859,415.0,3.8217147
+Texas General Land Office,TX,Retail Energy Provider,2,170782,13970.0,8.180019
+PacifiCorp,UT,Investor Owned,1,56575,5523.8,9.7636765
+Virginia Electric & Power Co,VA,Investor Owned,1,182747,14178.4,7.7584858
+City of Seattle - (WA),WA,Municipal,4,661,64.0,9.6822995
+City of Tacoma - (WA),WA,Municipal,1,493,41.3,8.3772819
+Puget Sound Energy Inc,WA,Investor Owned,1,4932,435.5,8.8300892
+Wisconsin Electric Power Co,WI,Investor Owned,1,190,27.9,14.684211

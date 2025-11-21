@@ -1,0 +1,2262 @@
+Entity,State,Class of Ownership,Number of Consumers,Sales (megawatthours),Revenue (thousand dollars),Average Retail Price (c/kWh)
+Alaska Electric Light&Power Co,AK,Investor Owned,16853,393266,42262.0,10.746416
+Alaska Power and Telephone Co,AK,Investor Owned,7836,63391,16671.0,26.298686
+"Alaska Village Elec Coop, Inc",AK,Cooperative,10918,113088,48819.5,43.169479
+Anchorage Municipal Light and Power,AK,Municipal,31080,991879,145640.7,14.683313
+"Barrow Utils & Elec Coop, Inc",AK,Cooperative,1923,50162,5933.9,11.829473
+Chugach Electric Assn Inc,AK,Cooperative,80521,1113020,180839.0,16.247597
+City & Borough of Sitka - (AK),AK,Municipal,5341,100507,13697.0,13.627907
+City of Seward - (AK),AK,Municipal,2796,53103,10915.0,20.554394
+City of Unalaska - (AK),AK,Municipal,978,46235,13687.0,29.603115
+City of Wrangell - (AK),AK,Municipal,2074,31733,3689.0,11.625122
+"Copper Valley Elec Assn, Inc",AK,Cooperative,3764,80530,17159.0,21.307587
+"Cordova Electric Coop, Inc",AK,Cooperative,1618,23444,6301.5,26.878946
+Golden Valley Elec Assn Inc,AK,Cooperative,45833,1247284,224832.6,18.025774
+Homer Electric Assn Inc,AK,Cooperative,31191,457288,94713.5,20.712002
+Ketchikan Public Utilities,AK,Municipal,7741,165107,16765.3,10.154203
+Kodiak Electric Assn Inc,AK,Cooperative,5914,142741,23355.0,16.361802
+Kotzebue Electric Assn Inc,AK,Cooperative,1262,19232,7504.0,39.018303
+Matanuska Electric Assn Inc,AK,Cooperative,62622,727095,134619.1,18.514651
+Nome Joint Utility Systems,AK,Municipal,2148,28842,9793.0,33.953956
+North Slope Borough Power & Light,AK,Municipal,1217,32126,8381.6,26.089772
+Petersburg Borough - (AK),AK,Municipal,2133,48171,5314.6,11.032779
+TDX North Slope Generating Co,AK,Investor Owned,169,72337,16051.0,22.189198
+Alabama Power Co,AL,Investor Owned,1468744,54952074,5395202.0,9.8180134
+Albertville Municipal Utilities Board,AL,Municipal,10157,584936,46619.0,7.9699318
+Arab Electric Coop Inc,AL,Cooperative,15396,307259,33317.0,10.843295
+Baldwin County El Member Corp,AL,Cooperative,73221,1369246,148640.0,10.85561
+Black Warrior Elec Member Corp,AL,Cooperative,26544,390593,43144.3,11.045846
+Central Alabama Electric Coop,AL,Cooperative,42831,702902,85209.0,12.122458
+Cherokee Electric Coop,AL,Cooperative,23434,502379,57913.0,11.527751
+City of Alexander City,AL,Municipal,6251,130746,13408.0,10.254998
+City of Andalusia,AL,Municipal,4617,361147,28576.0,7.9125675
+City of Athens - (AL),AL,Municipal,44934,1104475,105425.0,9.5452591
+City of Bessemer Utilities,AL,Municipal,11094,314123,32986.0,10.500982
+City of Courtland,AL,Municipal,790,19904,2031.0,10.203979
+City of Dothan - (AL),AL,Municipal,30673,996627,91009.0,9.1317012
+City of Fairhope - (AL),AL,Municipal,6758,167416,19713.9,11.775398
+City of Florence - (AL),AL,Municipal,49127,1200304,118357.0,9.8605853
+City of Hartselle,AL,Municipal,5503,146946,14493.0,9.8628067
+City of Huntsville - (AL),AL,Municipal,179773,5175972,477426.0,9.2238907
+City of Muscle Shoals,AL,Municipal,7917,314303,28864.0,9.1834949
+City of Opelika - (AL),AL,Municipal,12322,400025,45886.0,11.470783
+City of Russellville - (AL),AL,Municipal,5097,140936,15324.0,10.87302
+City of Scottsboro,AL,Municipal,8233,324460,31823.0,9.8079887
+City of Tarrant,AL,Municipal,2739,65502,7666.0,11.703459
+City of Troy - (AL),AL,Municipal,8043,414213,33109.0,7.9932305
+City of Tuscumbia,AL,Municipal,4787,99576,10730.0,10.775689
+City of Tuskegee,AL,Municipal,6643,150464,17535.0,11.65395
+Clarke-Washington E M C,AL,Cooperative,20017,275099,34506.0,12.543121
+Coosa Valley Electric Coop Inc,AL,Cooperative,16629,298834,36812.0,12.318545
+"Covington Electric Coop, Inc",AL,Cooperative,23009,380995,52500.0,13.779708
+"Cullman Electric Coop, Inc",AL,Cooperative,42872,1031470,107175.0,10.390511
+Cullman Power Board,AL,Municipal,8602,282242,29691.0,10.519696
+Decatur Utilities,AL,Municipal,26565,1199851,92402.0,7.7011229
+Diverse Power Incorporated,AL,Cooperative,659,8872,1112.0,12.533814
+Dixie Electric Coop,AL,Cooperative,23300,516302,59324.0,11.490174
+Foley Board of Utilities,AL,Municipal,45788,1045083,120031.0,11.485308
+Fort Payne Improvement Authority,AL,Municipal,8458,307611,29078.0,9.4528479
+Franklin Electric Coop - (AL),AL,Cooperative,7740,280967,27209.0,9.6840554
+Guntersville Electric Board,AL,Municipal,6378,240129,22791.0,9.4911485
+Joe Wheeler Elec Member Corp,AL,Cooperative,42970,1679183,144051.0,8.5786362
+Marshall-De Kalb Electric Coop,AL,Cooperative,19612,430681,46494.0,10.795461
+North Alabama Electric Coop,AL,Cooperative,18167,316542,35504.0,11.216205
+Pea River Electric Coop,AL,Cooperative,18687,302812,35815.1,11.827504
+"Pioneer Electric Coop, Inc - (AL)",AL,Cooperative,12881,177549,27916.0,15.722984
+Sand Mountain Electric Coop,AL,Cooperative,31005,627554,67517.0,10.758755
+Sheffield Utilities,AL,Municipal,18850,732310,60821.0,8.3053625
+Singing River Elec Pwr Assn,AL,Cooperative,326,4873,558.4,11.45906
+"South Alabama Elec Coop, Inc",AL,Cooperative,16404,325647,38637.0,11.864688
+"Southern Pine Elec Coop, Inc",AL,Cooperative,21411,471032,47745.0,10.136254
+Sylacauga Utilities Board,AL,Municipal,6162,195403,18635.0,9.5367011
+Tallapoosa River Elec Coop Inc,AL,Cooperative,26613,555456,57905.0,10.424768
+Tennessee Valley Authority,AL,Federal,12,5220291,220650.0,4.2267759
+"Tombigbee Electric Coop, Inc",AL,Cooperative,9339,116972,15574.0,13.314297
+"Wiregrass Electric Coop, Inc",AL,Cooperative,23946,366244,46418.0,12.674064
+Arkansas Valley Elec Coop Corp,AR,Cooperative,54199,1125585,102628.4,9.1177832
+C & L Electric Coop Corp,AR,Cooperative,22092,350211,39077.0,11.15813
+Carroll Electric Coop Corp - (AR),AR,Cooperative,84340,1783090,154751.0,8.6788104
+City Water and Light Plant,AR,Municipal,35773,1335874,81274.0,6.083957
+City of Benton - (AR),AR,Municipal,14137,254439,22279.8,8.7564406
+City of Bentonville - (AR),AR,Municipal,22430,657838,61459.0,9.3425737
+City of Hope,AR,Municipal,9336,281054,28282.0,10.062835
+City of North Little Rock - (AR),AR,Municipal,38481,906470,82546.0,9.1063135
+City of Osceola - (AR),AR,Municipal,3508,150855,15352.0,10.17666
+City of Siloam Springs - (AR),AR,Municipal,7395,258298,20750.2,8.0334343
+City of West Memphis - (AR),AR,Municipal,11989,373068,25224.0,6.7612339
+Clarksville Light & Water Co,AR,Municipal,4503,244859,18287.0,7.4683798
+Clay County Electric Coop Corp,AR,Cooperative,12628,207108,25399.1,12.263698
+Conway Corporation,AR,Municipal,30535,980907,57727.0,5.8850635
+Craighead Electric Coop Corp,AR,Cooperative,29967,534942,55376.0,10.351776
+Empire District Electric Co,AR,Investor Owned,4464,170937,14884.2,8.7074185
+Entergy Arkansas Inc,AR,Investor Owned,706871,20639342,1733727.7,8.4001113
+First Electric Coop Corp,AR,Cooperative,92234,1899180,176254.8,9.2805737
+Mississippi County Electric Co,AR,Cooperative,4822,2882144,133651.0,4.6372076
+"North Arkansas Elec Coop, Inc",AR,Cooperative,36470,592707,62739.6,10.585264
+Oklahoma Gas & Electric Co,AR,Investor Owned,66299,2608379,177656.0,6.8109734
+Ouachita Electric Coop Corp,AR,Cooperative,9418,207985,21977.0,10.566627
+Ozarks Electric Coop Corp - (AR),AR,Cooperative,60566,1164249,107190.0,9.2067934
+Paragould Light & Water Comm,AR,Municipal,13462,588283,38126.0,6.4808944
+Petit Jean Electric Coop Corp,AR,Cooperative,19865,292912,29936.0,10.220134
+"Rich Mountain Elec Coop, Inc",AR,Cooperative,8288,122319,13517.0,11.050614
+"South Central Ark El Coop, Inc",AR,Cooperative,10031,240338,22807.0,9.4895522
+Southwest Arkansas E C C,AR,Cooperative,26714,662804,59489.2,8.9753834
+Southwestern Electric Power Co,AR,Investor Owned,118043,3890263,284438.6,7.3115519
+Woodruff Electric Coop Corp,AR,Cooperative,19837,421191,45705.0,10.851371
+Aha Macav Power Service,AZ,Political Subdivision,589,17461,1381.0,7.9090545
+Ajo Improvement Co,AZ,Investor Owned,979,9470,923.0,9.7465681
+Ak-Chin Electric Utility Authority,AZ,State,458,36920,3029.2,8.2047671
+Arizona Public Service Co,AZ,Investor Owned,1193511,28022002,3335229.0,11.90218
+City of Mesa - (AZ),AZ,Municipal,16656,322367,30433.7,9.4406996
+"Columbus Electric Coop, Inc",AZ,Cooperative,489,5834,830.7,14.238944
+"Constellation Solar Holding, LLC",AZ,Behind the Meter,9,70231,6597.0,9.3932879
+"Dixie Escalante R E A, Inc",AZ,Cooperative,2357,30888,2270.4,7.3504274
+Electrical Dist No2 Pinal County,AZ,Political Subdivision,4883,263763,22810.0,8.647915
+Electrical Dist No3 Pinal County,AZ,Political Subdivision,23210,658506,69385.0,10.53673
+Electrical Dist No4 Pinal County,AZ,Political Subdivision,2247,174879,11585.0,6.6245804
+Electrical Dist No8 Maricopa,AZ,Political Subdivision,581,314067,17201.0,5.4768568
+"Garkane Energy Coop, Inc",AZ,Cooperative,1546,41428,4553.5,10.991359
+Graham County Electric Coop Inc,AZ,Cooperative,8962,142062,16184.6,11.392631
+"Mohave Electric Cooperative, I",AZ,Cooperative,40484,683908,70143.7,10.256306
+Morenci Water and Electric,AZ,Investor Owned,2660,3325521,106337.6,3.1976223
+Navajo Tribal Utility Authority,AZ,State,29918,520082,58254.0,11.200926
+"Navopache Electric Coop, Inc",AZ,Cooperative,38926,388333,46260.6,11.912611
+"OneRoof Energy, Inc.",AZ,Behind the Meter,153,2332,185.6,7.9588336
+Page Utility Enterprises,AZ,Municipal,4318,115191,9119.0,7.9164171
+Salt River Project,AZ,Political Subdivision,1029831,28025980,2788173.0,9.9485299
+SolarCity Corporation,AZ,Behind the Meter,31217,457699,45634.3,9.9703735
+Spruce Finance,AZ,Behind the Meter,363,4286,520.0,12.132524
+Sulphur Springs Valley E C Inc,AZ,Cooperative,51249,805403,96498.2,11.981356
+SunEdison LLC,AZ,Behind the Meter,678,42938,4270.9,9.9466673
+"SunPower Capital Services, LLC",AZ,Behind the Meter,1068,19059,1608.1,8.4374836
+"SunPower Capital, LLC",AZ,Behind the Meter,4628,82523,6047.6,7.3283812
+Sunnova,AZ,Behind the Meter,1388,14120,2389.8,16.924929
+Sunrun Inc.,AZ,Behind the Meter,4775,40735,5011.9,12.30367
+Trico Electric Cooperative Inc,AZ,Cooperative,44819,685036,89680.9,13.091414
+Tucson Electric Power Co,AZ,Investor Owned,419845,8896376,910647.0,10.236157
+"UNS Electric, Inc",AZ,Investor Owned,95087,1637805,173410.2,10.587964
+USBIA-San Carlos Project,AZ,Federal,12749,332178,38142.0,11.482398
+"Vivint Solar, Inc.",AZ,Behind the Meter,1939,31339,2711.4,8.6518396
+WAPA-- Western Area Power Administration,AZ,Federal,34,1037983,20028.3,1.9295403
+Wellton-Mohawk Irr & Drain Dist,AZ,Political Subdivision,3455,69546,7649.0,10.998476
+Aha Macav Power Service,CA,Political Subdivision,118,3132,234.0,7.4712644
+"Ahana Renewables, LLC",CA,Behind the Meter,25,15139,3926.1,25.933681
+Anza Electric Coop Inc,CA,Cooperative,4878,54170,9707.4,17.920251
+Bear Valley Electric Service,CA,Investor Owned,23862,128234,35470.5,27.660761
+City & County of San Francisco,CA,Municipal,2690,970912,106002.7,10.917848
+City of Alameda,CA,Municipal,34833,341836,54060.9,15.814864
+City of Anaheim - (CA),CA,Municipal,129919,2356277,376116.7,15.96233
+City of Azusa,CA,Municipal,16740,253700,35868.0,14.137958
+City of Banning - (CA),CA,Municipal,11874,138422,27001.1,19.506365
+City of Burbank Water and Power,CA,Municipal,53153,1095898,171522.0,15.651274
+City of Colton - (CA),CA,Municipal,19406,352932,56829.7,16.102167
+City of Corona - (CA),CA,Municipal,1480,78623,10650.6,13.546418
+City of Glendale - (CA),CA,Municipal,87347,1065513,195738.9,18.370391
+City of Healdsburg - (CA),CA,Municipal,5840,75304,11307.4,15.01567
+City of Lodi - (CA),CA,Municipal,23842,426217,65683.2,15.410741
+City of Lompoc - (CA),CA,Municipal,14992,131516,21843.1,16.608702
+City of Moreno Valley - (CA),CA,Municipal,6163,192636,25707.3,13.345013
+City of Palo Alto - (CA),CA,Municipal,29468,914748,110601.0,12.090871
+City of Pasadena - (CA),CA,Municipal,63669,1070941,170939.3,15.961598
+City of Redding - (CA),CA,Municipal,43944,742871,124721.0,16.789052
+City of Riverside - (CA),CA,Municipal,108607,2182811,307472.0,14.086057
+City of Roseville - (CA),CA,Municipal,57938,1178968,161230.2,13.675537
+City of Santa Clara - (CA),CA,Municipal,53659,3425802,387050.0,11.298084
+City of Shasta Lake - (CA),CA,Municipal,4510,195582,20153.9,10.304578
+City of Ukiah - (CA),CA,Municipal,7877,106730,13270.0,12.433243
+City of Vernon,CA,Municipal,1926,1108992,161537.1,14.56612
+City of Victorville - (CA),CA,Municipal,59,89041,11462.1,12.872834
+"Constellation Solar Holding, LLC",CA,Behind the Meter,12,32200,4638.0,14.403727
+Imperial Irrigation District,CA,Political Subdivision,149431,3385519,416788.0,12.310904
+Kings River Conservation Dist,CA,Political Subdivision,1,238381,1811.7,0.7600018
+Lassen Municipal Utility District,CA,Municipal,12052,130625,20115.8,15.399656
+Liberty Utilities,CA,Investor Owned,48183,557427,72307.5,12.971654
+Los Angeles Department of Water & Power,CA,Municipal,1419468,22666258,3351394.1,14.785829
+Merced Irrigation District,CA,Political Subdivision,8950,476935,52374.6,10.981496
+Modesto Irrigation District,CA,Political Subdivision,121615,2503128,356816.0,14.254804
+"OneRoof Energy, Inc.",CA,Behind the Meter,695,5370,853.8,15.899441
+PacifiCorp,CA,Investor Owned,44975,747700,105379.2,14.093781
+Pacific Gas & Electric Co,CA,Investor Owned,5004096,68820761,12909551.0,18.758222
+Pittsburg Power Company,CA,Municipal,583,20858,4333.3,20.775242
+Plumas-Sierra Rural Elec Coop,CA,Cooperative,7446,144538,23625.0,16.345183
+Port of Oakland,CA,Municipal,141,61343,10931.9,17.820941
+Port of Stockton - (CA),CA,Municipal,124,16848,2606.0,15.467711
+RGS Energy,CA,Behind the Meter,42,407,78.0,19.164619
+Sacramento Municipal Util Dist,CA,Political Subdivision,619622,10421135,1360234.1,13.052648
+San Diego Gas & Electric Co,CA,Investor Owned,1425133,15653039,3066756.4,19.592083
+SolarCity Corporation,CA,Behind the Meter,114368,1036062,158296.2,15.278642
+Southern California Edison Co,CA,Investor Owned,5020876,74248701,10384504.0,13.986109
+Spruce Finance,CA,Behind the Meter,8837,86959,15720.5,18.07806
+SunEdison LLC,CA,Behind the Meter,1938,166063,18612.8,11.208276
+"SunPower Capital Services, LLC",CA,Behind the Meter,3502,43522,6903.6,15.862323
+"SunPower Capital, LLC",CA,Behind the Meter,24447,254102,41171.4,16.202706
+Sunnova,CA,Behind the Meter,8414,75339,14712.4,19.528266
+Sunrun Inc.,CA,Behind the Meter,44396,354876,70326.3,19.817147
+Surprise Valley Electrification,CA,Cooperative,4604,101504,7910.8,7.7935845
+Truckee Donner P U D,CA,Political Subdivision,13679,151527,23015.0,15.188712
+Turlock Irrigation District,CA,Political Subdivision,101867,2000288,277342.0,13.865103
+"Valley Electric Assn, Inc",CA,Cooperative,44,10112,1021.4,10.10087
+"Vivint Solar, Inc.",CA,Behind the Meter,30541,242552,37285.3,15.372085
+WAPA-- Western Area Power Administration,CA,Federal,85,2218198,69188.9,3.119149
+Black Hills/Colorado Elec.Util,CO,Investor Owned,95624,1923650,245503.0,12.762353
+City of Aspen- (CO),CO,Municipal,3022,65983,8010.1,12.139642
+City of Colorado Springs - (CO),CO,Municipal,225406,4566389,405859.6,8.8879769
+City of Fort Collins - (CO),CO,Municipal,71016,1503720,125073.0,8.3175724
+City of Fort Morgan,CO,Municipal,6028,246238,22411.0,9.1013572
+City of Fountain,CO,Municipal,18687,218337,20842.0,9.5457939
+City of Glenwood Springs - (CO),CO,Municipal,6183,127200,13232.0,10.402516
+City of Gunnison - (CO),CO,Municipal,4218,67779,5386.0,7.9464141
+City of Longmont,CO,Municipal,38509,781817,63940.8,8.1784868
+City of Loveland - (CO),CO,Municipal,35875,702647,58397.9,8.3111292
+Delta Montrose Electric Assn,CO,Cooperative,32757,523600,61153.7,11.679469
+"Empire Electric Assn, Inc",CO,Cooperative,14765,747967,65327.8,8.7340484
+Grand Valley Power,CO,Cooperative,17223,242869,31649.3,13.031428
+Gunnison County Elec Assn.,CO,Cooperative,10678,119681,17832.9,14.90036
+"High West Energy, Inc",CO,Cooperative,992,96249,11447.0,11.893111
+Highline Electric Assn,CO,Cooperative,8374,326115,37301.5,11.438143
+"Holy Cross Electric Assn, Inc",CO,Cooperative,56024,1190409,118571.0,9.9605262
+Intermountain Rural Elec Assn,CO,Cooperative,151215,2299987,283778.0,12.338244
+K C Electric Association,CO,Cooperative,6493,195537,22088.4,11.296276
+"La Plata Electric Assn, Inc",CO,Cooperative,42265,945381,101490.7,10.735428
+Moon Lake Electric Assn Inc,CO,Cooperative,2276,507143,33839.4,6.6725559
+Morgan County Rural Elec Assn,CO,Cooperative,8030,311144,35759.0,11.492749
+"Mountain Parks Electric, Inc",CO,Cooperative,20229,277788,35319.2,12.714444
+"Mountain View Elec Assn, Inc",CO,Cooperative,50663,817845,103640.0,12.672328
+"Poudre Valley Associated Services, Inc.",CO,Cooperative,39640,1215055,117840.0,9.6983264
+Public Service Co of Colorado,CO,Investor Owned,1441981,28800915,2689552.0,9.3384255
+"San Isabel Electric Assn, Inc",CO,Cooperative,23789,439342,54831.0,12.480255
+"San Luis Valley R E C, Inc",CO,Cooperative,12428,205887,32001.0,15.542992
+"San Miguel Power Assn, Inc",CO,Cooperative,13339,193219,28251.2,14.621336
+Sangre De Cristo Elec Assn Inc,CO,Cooperative,12035,112375,18464.0,16.430701
+SolarCity Corporation,CO,Behind the Meter,11508,99032,9368.0,9.4595686
+Southeast Colorado Power Assn,CO,Cooperative,10277,184521,26951.7,14.606305
+Southwestern Electric Coop Inc - (NM),CO,Cooperative,5,59,11.8,20
+Spruce Finance,CO,Behind the Meter,718,7037,636.9,9.0507318
+SunEdison LLC,CO,Behind the Meter,700,17229,1032.5,5.9928028
+"SunPower Capital Services, LLC",CO,Behind the Meter,563,6371,539.6,8.469628
+"SunPower Capital, LLC",CO,Behind the Meter,393,4774,215.2,4.5077503
+Sunnova,CO,Behind the Meter,10,140,12.3,8.7857143
+Sunrun Inc.,CO,Behind the Meter,2086,13842,1636.1,11.819824
+Town of Estes Park,CO,Municipal,10525,126470,13946.0,11.027121
+Town of Frederick - (CO),CO,Municipal,2236,27683,3469.4,12.532601
+"Tri-County Electric Coop, Inc",CO,Cooperative,41,141,27.7,19.64539
+"United Power, Inc",CO,Cooperative,79966,2150653,218430.0,10.15645
+WAPA-- Western Area Power Administration,CO,Federal,12,88720,2890.4,3.25789
+"Wheatland Electric Coop, Inc",CO,Cooperative,51,2051,229.5,11.189664
+"White River Electric Assn, Inc",CO,Cooperative,3323,737542,59367.8,8.0494128
+Y-W Electric Assn Inc,CO,Cooperative,8817,332183,40289.0,12.128556
+Yampa Valley Electric Assn Inc,CO,Cooperative,25970,548567,56129.5,10.232023
+Bozrah Light & Power Company,CT,Municipal,2738,206392,15237.4,7.3827474
+City of Jewett City - (CT),CT,Municipal,2147,22311,3749.3,16.804715
+City of Norwich - (CT),CT,Municipal,20046,315551,55648.9,17.635469
+City of South Norwalk - (CT),CT,Municipal,6673,87594,14258.3,16.277713
+Connecticut Light & Power Co,CT,Investor Owned,846110,8573981,1583426.0,18.467804
+"Constellation Solar Holding, LLC",CT,Behind the Meter,2,775,93.1,12.012903
+Groton Dept of Utilities - (CT),CT,Municipal,13503,435111,54622.0,12.553578
+Mohegan Tribal Utility Authority,CT,Political Subdivision,82,131332,12321.7,9.3821003
+Norwalk Third Taxing District,CT,Municipal,3850,60342,11349.0,18.807796
+"OneRoof Energy, Inc.",CT,Behind the Meter,399,4228,503.2,11.901608
+SolarCity Corporation,CT,Behind the Meter,6588,56335,7119.6,12.637969
+Spruce Finance,CT,Behind the Meter,127,1416,175.7,12.408192
+SunEdison LLC,CT,Behind the Meter,58,4444,599.1,13.481098
+"SunPower Capital, LLC",CT,Behind the Meter,27,57,6.3,11.052632
+Sunnova,CT,Behind the Meter,755,5065,698.9,13.798618
+Sunrun Inc.,CT,Behind the Meter,2037,8942,1526.7,17.073362
+Town of Wallingford - (CT),CT,Municipal,24830,598681,67739.5,11.31479
+United Illuminating Co,CT,Investor Owned,203102,1788546,369877.2,20.680329
+"Vivint Solar, Inc.",CT,Behind the Meter,525,4114,555.4,13.500243
+"Constellation Solar Holding, LLC",DC,Behind the Meter,1,540,46.9,8.6851852
+Potomac Electric Power Co,DC,Investor Owned,238544,3047667,358584.3,11.765862
+SolarCity Corporation,DC,Behind the Meter,350,1631,168.2,10.312692
+Sunrun Inc.,DC,Behind the Meter,12,49,4.2,8.5714286
+City of Dover - (DE),DE,Municipal,23645,725909,79929.0,11.010884
+City of Milford - (DE),DE,Municipal,6934,211800,25342.6,11.965345
+City of Newark - (DE),DE,Municipal,12754,417837,52629.0,12.595582
+City of Seaford- (DE),DE,Municipal,3834,110087,14181.4,12.881993
+Delaware Electric Cooperative,DE,Cooperative,92206,1338505,159387.0,11.907837
+Delmarva Power,DE,Investor Owned,273182,3655732,487758.7,13.342299
+New Castle Municipal Serv Comm,DE,Municipal,2696,77741,9620.0,12.374423
+SolarCity Corporation,DE,Behind the Meter,1537,15350,1767.0,11.511401
+Sunrun Inc.,DE,Behind the Meter,414,4079,399.5,9.7940672
+Town of Clayton,DE,Municipal,1359,18916,2790.5,14.752062
+Town of Middletown - (DE),DE,Municipal,8120,229087,26023.0,11.35944
+Town of Smyrna - (DE),DE,Municipal,5354,105680,13955.2,13.205148
+Beaches Energy Services,FL,Municipal,34601,724872,86698.1,11.96047
+"Central Florida Elec Coop, Inc",FL,Cooperative,33275,491417,63730.2,12.96866
+"Choctawhatche Elec Coop, Inc",FL,Cooperative,48675,835460,90774.6,10.865224
+City of Alachua - (FL),FL,Municipal,4522,130423,15191.0,11.647485
+City of Bartow - (FL),FL,Municipal,12055,276202,33704.0,12.202663
+City of Clewiston,FL,Municipal,4068,101094,10852.0,10.734564
+City of Green Cove Springs,FL,Municipal,4058,106946,11748.6,10.985544
+City of Homestead - (FL),FL,Municipal,24033,530358,60595.0,11.425301
+City of Key West - (FL),FL,Municipal,30002,742272,88935.0,11.981457
+City of Lake Worth - (FL),FL,Municipal,26792,434758,41877.0,9.6322552
+City of Lakeland - (FL),FL,Municipal,127153,3030066,282037.2,9.3079557
+City of Leesburg - (FL),FL,Municipal,24597,473329,52799.0,11.15482
+City of Ocala,FL,Municipal,52456,1300542,111754.2,8.5928943
+City of Quincy - (FL),FL,Municipal,4783,120177,11321.9,9.4210207
+City of Starke - (FL),FL,Municipal,2609,68766,8355.7,12.150918
+City of Tallahassee - (FL),FL,Municipal,114573,2639582,250792.1,9.5012051
+City of Vero Beach - (FL),FL,Municipal,35216,740288,89554.0,12.097184
+City of Winter Park - (FL),FL,Municipal,14947,437232,45659.5,10.442854
+"Clay Electric Cooperative, Inc",FL,Cooperative,171777,3279354,350839.1,10.698421
+"Duke Energy Florida, LLC",FL,Investor Owned,1743136,38773961,3975806.1,10.253804
+"Escambia River Elec Coop, Inc",FL,Cooperative,10681,174820,22979.0,13.144377
+"Florida Keys El Coop Assn, Inc",FL,Cooperative,32723,709568,72986.0,10.285977
+Florida Power & Light Co,FL,Investor Owned,4840240,109449144,10086584.0,9.2157724
+Florida Public Utilities Co,FL,Investor Owned,31787,645696,91703.3,14.202241
+Fort Pierce Utilities Authority,FL,Municipal,28306,551618,64640.0,11.718254
+Gainesville Regional Utilities,FL,Municipal,95161,1796293,252745.3,14.070383
+"Glades Electric Coop, Inc",FL,Cooperative,16367,315891,43756.0,13.851613
+"Gulf Coast Electric Coop, Inc",FL,Cooperative,20565,341231,40283.0,11.805199
+Gulf Power Co,FL,Investor Owned,453139,11081505,1278534.8,11.537556
+Havana Power & Light Company,FL,Municipal,1444,23440,2596.0,11.075085
+JEA,FL,Municipal,453703,11987738,1197003.0,9.9852282
+Kissimmee Utility Authority,FL,Municipal,69905,1513110,172273.0,11.385359
+"Lee County Electric Coop, Inc",FL,Cooperative,210089,3800338,374211.2,9.8467873
+New Smyrna Beach City of,FL,Municipal,27561,414345,44116.0,10.647166
+Okefenoke Rural El Member Corp,FL,Cooperative,10189,161793,18774.4,11.603963
+Orlando Utilities Comm,FL,Municipal,231229,6598932,635683.0,9.6331194
+"Peace River Electric Coop, Inc",FL,Cooperative,40296,708466,90832.3,12.820982
+Reedy Creek Improvement Dist,FL,Municipal,1463,1159867,95438.6,8.2284089
+SolarCity Corporation,FL,Behind the Meter,399,3324,240.7,7.2412756
+"Sumter Electric Coop, Inc",FL,Cooperative,196461,3238522,354177.0,10.936378
+SunEdison LLC,FL,Behind the Meter,5,1452,409.3,28.188705
+Suwannee Valley Elec Coop Inc,FL,Cooperative,25648,533673,58131.0,10.892625
+"Talquin Electric Coop, Inc",FL,Cooperative,53592,953400,115293.3,12.092857
+Tampa Electric Co,FL,Investor Owned,730504,19234525,1989988.0,10.345917
+"Tri-County Electric Coop, Inc",FL,Cooperative,17932,310192,38381.8,12.373562
+"West Florida El Coop Assn, Inc",FL,Cooperative,28347,495708,56559.0,11.409741
+Withlacoochee River Elec Coop,FL,Cooperative,210433,3914371,424940.0,10.855895
+Albany Water Gas & Light Comm,GA,Municipal,37083,921579,97444.6,10.573657
+Altamaha Electric Member Corp,GA,Cooperative,20352,410942,47450.0,11.546642
+Amicalola Electric Member Corp,GA,Cooperative,47642,731488,83942.7,11.475609
+Blue Ridge Mountain EMC - (GA),GA,Cooperative,33778,449797,58135.0,12.924719
+Canoochee Electric Member Corp,GA,Cooperative,21227,413663,47405.6,11.459957
+Carroll Electric Member Corp - (GA),GA,Cooperative,50367,1064392,112086.0,10.530519
+Central Georgia El Member Corp,GA,Cooperative,55032,1220597,106088.0,8.6914846
+City of Acworth - (GA),GA,Municipal,6459,99664,13758.0,13.804383
+City of Adel- (GA),GA,Municipal,2573,111535,12645.0,11.337248
+City of Buford,GA,Municipal,3392,195603,20198.6,10.326324
+City of Cairo - (GA),GA,Municipal,4429,131907,18362.5,13.920793
+City of Calhoun - (GA),GA,Municipal,5312,438724,36702.3,8.3656923
+City of Camilla,GA,Municipal,2528,147943,14360.3,9.7066438
+City of Cartersville - (GA),GA,Municipal,7355,565038,49149.0,8.698353
+City of Chattanooga - (TN),GA,Municipal,10662,202767,21939.0,10.819808
+City of Chickamauga,GA,Municipal,981,26976,2959.0,10.969009
+City of College Park - (GA),GA,Municipal,7639,266671,28087.7,10.532716
+City of Covington - (GA),GA,Municipal,11707,430763,44342.0,10.293827
+City of Douglas,GA,Municipal,5972,278901,29522.0,10.585118
+City of East Point - (GA),GA,Municipal,15478,343654,42707.4,12.427442
+City of Elberton,GA,Municipal,4393,133689,14568.1,10.897007
+City of Griffin - (GA),GA,Municipal,14092,394266,41119.0,10.429253
+City of La Grange - (GA),GA,Municipal,13619,541977,43919.0,8.1034804
+City of Lawrenceville - (GA),GA,Municipal,11210,324656,32004.0,9.8578187
+City of Marietta - (GA),GA,Municipal,41147,1045274,119397.0,11.422555
+City of Monroe - (GA),GA,Municipal,6252,152075,18476.0,12.149268
+City of Moultrie - (GA),GA,Municipal,6674,182117,22236.5,12.210008
+City of Norcross- (GA),GA,Municipal,5065,117669,13471.0,11.448215
+City of Sylvania - (GA),GA,Municipal,2480,720527,27400.8,3.8028832
+City of Thomaston - (GA),GA,Municipal,5965,125635,13245.4,10.542763
+City of Thomasville - (GA),GA,Municipal,15431,502391,56480.0,11.24224
+City of Washington - (GA),GA,Municipal,2359,96519,10353.0,10.726385
+Coastal Electric Member Corp,GA,Cooperative,18560,475211,53964.9,11.355987
+Cobb Electric Membership Corp,GA,Cooperative,203979,4144914,411103.0,9.9182516
+Colquitt Electric Membership Corp,GA,Cooperative,65584,1255679,130439.2,10.387942
+Coweta-Fayette El Member Corp,GA,Cooperative,77859,1568828,153747.0,9.8001183
+Crisp County Power Comm,GA,Political Subdivision,12057,437248,41629.8,9.5208669
+Dalton Utilities,GA,Municipal,16794,1649810,118123.0,7.1597942
+Diverse Power Incorporated,GA,Cooperative,34154,697458,81321.1,11.659641
+Excelsior Electric Member Corp,GA,Cooperative,22497,388433,38383.7,9.8816784
+Fitzgerald Wtr Lgt & Bond Comm,GA,Municipal,5817,198781,23521.0,11.83262
+Flint Electric Membership Corp,GA,Cooperative,84016,1763548,194899.7,11.051568
+Fort Valley Utility Comm,GA,Municipal,4605,121220,12162.7,10.033575
+Georgia Power Co,GA,Investor Owned,2468872,84872503,7815208.8,9.2081752
+Grady Electric Membership Corp,GA,Cooperative,19649,305248,39357.0,12.893451
+GreyStone Power Corporation,GA,Cooperative,127907,2780457,263099.0,9.4624373
+Habersham Electric Membership Corp,GA,Cooperative,34226,499243,64075.0,12.834431
+Hart Electric Member Corp,GA,Cooperative,35719,579739,72075.0,12.432319
+Haywood Electric Member Corp,GA,Cooperative,396,3210,483.0,15.046729
+Irwin Electric Membership Corp,GA,Cooperative,12317,207228,25896.0,12.496381
+Jackson Electric Member Corp - (GA),GA,Cooperative,221436,5378301,521921.0,9.7041984
+Jefferson Electric Member Corp,GA,Cooperative,33714,577270,68765.8,11.912242
+Little Ocmulgee El Member Corp,GA,Cooperative,11223,190577,23134.1,12.138978
+Middle Georgia El Member Corp,GA,Cooperative,7964,153105,18526.0,12.100193
+Mitchell Electric Member Corp,GA,Cooperative,25159,474074,60791.6,12.82323
+"Newnan Wtr, Sewer & Light Comm",GA,Municipal,9835,315288,34497.0,10.941425
+North Georgia Elec Member Corp,GA,Cooperative,99053,2441955,237603.0,9.7300319
+Ocmulgee Electric Member Corp,GA,Cooperative,12110,194311,22499.0,11.578861
+Oconee Electric Member Corp,GA,Cooperative,12544,269441,28210.4,10.469973
+Okefenoke Rural El Member Corp,GA,Cooperative,25781,393580,45850.5,11.649601
+Planters Electric Member Corp,GA,Cooperative,16738,280341,35232.0,12.567552
+Rayle Electric Membership Corp,GA,Cooperative,18298,260516,35668.3,13.691405
+Satilla Rural Elec Member Corporation,GA,Cooperative,55109,1092111,107010.0,9.7984546
+Sawnee Electric Membership Corporation,GA,Cooperative,172171,3538670,331960.3,9.3809341
+Slash Pine Elec Member Corp,GA,Cooperative,8697,178661,20706.3,11.589715
+Snapping Shoals El Member Corp,GA,Cooperative,96295,1973019,182168.0,9.2329572
+Southern Rivers Energy,GA,Cooperative,18996,328252,39023.1,11.888153
+Sumter Electric Member Corp,GA,Cooperative,20375,384524,48864.0,12.707659
+SunEdison LLC,GA,Behind the Meter,7,9417,1052.2,11.17341
+Three Notch Elec Member Corp,GA,Cooperative,15254,232596,33357.0,14.341175
+Tri-County Elec Member Corp,GA,Cooperative,21298,369116,39921.5,10.815435
+Tri-State Electric Member Corp,GA,Cooperative,14086,219589,26978.0,12.285679
+Upson Elec Member Corp,GA,Cooperative,9083,128828,14542.0,11.287919
+Walton Electric Member Corp,GA,Cooperative,125287,2573236,270708.7,10.520166
+Washington Elec Member Corp,GA,Cooperative,15421,376074,36948.5,9.8247951
+Hawaii Electric Light Co Inc,HI,Investor Owned,84609,1067398,309521.3,28.99774
+Hawaiian Electric Co Inc,HI,Investor Owned,304261,6660195,1466224.8,22.014743
+Kauai Island Utility Cooperative,HI,Cooperative,32967,439088,143007.0,32.569098
+Maui Electric Co Ltd,HI,Investor Owned,70724,1117742,306766.9,27.445233
+"OneRoof Energy, Inc.",HI,Behind the Meter,290,2971,353.3,11.891619
+SolarCity Corporation,HI,Behind the Meter,3810,55514,7063.7,12.724178
+Spruce Finance,HI,Behind the Meter,160,1826,375.5,20.564074
+SunEdison LLC,HI,Behind the Meter,16,5063,1116.4,22.050168
+"SunPower Capital Services, LLC",HI,Behind the Meter,180,2129,506.7,23.799906
+"SunPower Capital, LLC",HI,Behind the Meter,659,8540,1608.1,18.830211
+Sunnova,HI,Behind the Meter,316,3159,646.2,20.45584
+Sunrun Inc.,HI,Behind the Meter,3883,34993,7209.0,20.601263
+"Vivint Solar, Inc.",HI,Behind the Meter,4341,38529,8399.9,21.8015
+Access Energy Coop,IA,Cooperative,8835,268112,28889.0,10.774975
+"Allamakee-Clayton El Coop, Inc",IA,Cooperative,9952,125852,17898.6,14.221943
+Amana Society Service Co,IA,Investor Owned,886,96369,8102.0,8.4072679
+Atchison-Holt Electric Coop,IA,Cooperative,1162,16189,2113.0,13.052072
+Atlantic Municipal Utilities,IA,Municipal,4650,108060,8350.0,7.7271886
+Board of Water Electric & Communications,IA,Municipal,11400,828817,54029.7,6.5188938
+Butler County Rural Elec Coop - (IA),IA,Cooperative,5058,257385,25208.0,9.7938885
+Calhoun County Elec Coop Assn,IA,Cooperative,1683,33394,4403.7,13.187099
+Cedar Falls Utilities,IA,Municipal,19125,491294,37271.4,7.5863739
+"Chariton Valley Elec Coop, Inc",IA,Cooperative,6003,90900,11035.0,12.139714
+City of Algona - (IA),IA,Municipal,3730,114814,11178.0,9.7357465
+City of Ames - (IA),IA,Municipal,26078,658626,52969.5,8.0424247
+City of Bloomfield - (IA),IA,Municipal,1409,27879,3170.8,11.373435
+City of Denison - (IA),IA,Municipal,3260,157194,10413.9,6.6248712
+City of Estherville - (IA),IA,Municipal,3170,56094,6238.0,11.120619
+City of Forest City- (IA),IA,Municipal,2183,62376,5682.4,9.1099141
+City of Graettinger - (IA),IA,Municipal,524,9537,902.2,9.4599979
+City of Greenfield - (IA),IA,Municipal,1243,43724,4046.1,9.2537279
+City of Hawarden - (IA),IA,Municipal,1295,25779,2226.0,8.6349354
+City of Hinton,IA,Municipal,374,8624,1036.2,12.015306
+City of Independence - (IA),IA,Municipal,3164,75630,8593.1,11.362026
+City of Lake Mills,IA,Municipal,1248,22398,3082.5,13.762389
+City of Lamoni - (IA),IA,Municipal,1116,22477,2368.0,10.535214
+City of Laurens - (IA),IA,Municipal,838,26218,2135.0,8.1432604
+City of Lenox - (IA),IA,Municipal,751,16958,1745.3,10.291898
+City of Manning,IA,Municipal,851,36354,2627.0,7.2261649
+City of Maquoketa - (IA),IA,Municipal,3434,72275,8458.0,11.702525
+City of Milford - (IA),IA,Municipal,1576,32021,3224.0,10.068393
+City of Montezuma - (IA),IA,Municipal,916,28247,2380.4,8.4270896
+City of Mt Pleasant - (IA),IA,Municipal,4040,71175,8752.7,12.297436
+City of New Hampton - (IA),IA,Municipal,2495,55887,4607.0,8.2434198
+City of Onawa - (IA),IA,Municipal,1549,30161,2959.9,9.8136667
+City of Orange City - (IA),IA,Municipal,2319,86287,7887.0,9.1404267
+City of Osage - (IA),IA,Municipal,2336,53158,5664.6,10.656157
+City of Pella - (IA),IA,Municipal,4970,186334,17155.5,9.2068544
+City of Preston,IA,Municipal,586,7905,1120.4,14.173308
+City of Remsen - (IA),IA,Municipal,869,16288,1447.0,8.8838409
+City of Sanborn - (IA),IA,Municipal,729,23271,2085.1,8.9600791
+City of Sergeant Bluff - (IA),IA,Municipal,1716,31997,2889.7,9.0311592
+City of Sibley - (IA),IA,Municipal,1570,35713,3059.0,8.5655084
+City of Sioux Center,IA,Municipal,2732,122650,9660.0,7.8760701
+City of Spencer - (IA),IA,Municipal,6259,147044,12160.0,8.2696336
+City of Story City - (IA),IA,Municipal,1931,57922,5450.0,9.4092055
+City of Tipton - (IA),IA,Municipal,1770,29467,2961.0,10.048529
+City of Vinton - (IA),IA,Municipal,2536,38741,4209.2,10.864975
+City of Webster City - (IA),IA,Municipal,4406,91156,9486.0,10.406336
+City of West Liberty - (IA),IA,Municipal,1550,51212,5046.0,9.8531594
+City of Wilton,IA,Municipal,1521,24165,2597.8,10.750259
+City of Winterset - (IA),IA,Municipal,2656,47666,5346.0,11.215541
+Clarke Electric Coop Inc - (IA),IA,Cooperative,5290,96745,11762.3,12.158044
+Consumers Energy,IA,Cooperative,6372,116503,15620.0,13.40738
+East-Central Iowa Rural Elec Coop,IA,Cooperative,8703,207140,22090.0,10.664285
+Eastern Iowa Light & Power Coop,IA,Cooperative,23614,607983,59380.5,9.7668027
+Eldridge City Utilities,IA,Municipal,2479,38890,2875.0,7.3926459
+Farmers Electric Coop - (IA),IA,Cooperative,612,17520,2269.0,12.950913
+"Farmers Electric Coop, Inc - (IA)",IA,Cooperative,4760,112749,12210.6,10.829896
+Federated Rural Electric Assn,IA,Cooperative,62,1148,118.6,10.33101
+Franklin Rural Electric Coop - (IA),IA,Cooperative,1921,63212,7121.7,11.266373
+Freeborn-Mower Coop Services,IA,Cooperative,6,88,13.0,14.772727
+Grundy Center Mun Light & Power,IA,Municipal,1496,25823,2450.0,9.487666
+Grundy County Rural Elec Coop,IA,Cooperative,2252,57968,6414.0,11.064725
+"Grundy Electric Coop, Inc",IA,Cooperative,238,3193,389.1,12.186032
+Guthrie County Rural E C A,IA,Cooperative,4611,164142,13282.8,8.0922616
+Harlan Municipal Utilities - (IA),IA,Municipal,2911,57250,6125.9,10.700262
+Harrison County Rrl Elec Coop,IA,Cooperative,3737,99422,10557.0,10.618374
+Hawkeye Tri-County El Coop Inc,IA,Cooperative,6771,228060,24819.4,10.882838
+Heartland Power Coop,IA,Cooperative,5176,306217,26962.5,8.8050304
+Indianola Municipal Utilities,IA,Municipal,6366,126948,12982.0,10.226234
+Interstate Power and Light Co,IA,Investor Owned,488260,14564378,1452477.0,9.9728049
+Iowa Lakes Electric Coop,IA,Cooperative,12579,592759,58064.6,9.7956505
+Linn County REC,IA,Cooperative,28177,454224,50426.0,11.101571
+Lyon Rural Electric Coop,IA,Cooperative,2189,106247,9807.0,9.2303783
+Maquoketa Valley Rrl Elec Coop,IA,Cooperative,15954,282520,31647.1,11.20172
+MidAmerican Energy Co,IA,Investor Owned,670395,21765709,1531302.9,7.0353918
+Midland Power Coop,IA,Cooperative,11531,455806,43462.9,9.5353944
+Nishnabotna Valley R E C,IA,Cooperative,3699,173303,16705.6,9.6395331
+Nobles Cooperative Electric,IA,Cooperative,12,194,22.0,11.340206
+North West Rural Electric Coop,IA,Cooperative,9853,669792,48240.0,7.2022359
+"Osceola Electric Coop, Inc",IA,Cooperative,1185,69173,6740.4,9.7442644
+Pella Cooperative Elec Assn,IA,Cooperative,2941,53409,6970.0,13.050235
+Pleasant Hill Community Line,IA,Cooperative,116,4778,439.0,9.1879447
+Prairie Energy Coop,IA,Cooperative,4275,275202,24400.4,8.86636
+Raccoon Valley Electric Cooperative,IA,Cooperative,2656,133405,13586.0,10.184026
+Rock Rapids Municipal Utility,IA,Municipal,1367,27722,2371.0,8.552774
+"Southern Iowa Elec Coop, Inc",IA,Cooperative,4733,73683,10597.2,14.382151
+Southwest Iowa Rural Elec Coop,IA,Cooperative,5885,98352,11837.1,12.035444
+T I P Rural Electric Coop,IA,Cooperative,6357,153341,16007.0,10.438826
+Town of Manilla - (IA),IA,Municipal,476,7024,590.0,8.3997722
+Tri-County Electric Coop,IA,Cooperative,131,1597,244.3,15.297433
+"United Electric Coop, Inc - (MO)",IA,Cooperative,528,14078,1157.0,8.2184969
+Waverly Municipal Elec Utility,IA,Municipal,5221,141751,14771.7,10.420879
+Western Iowa Power Coop,IA,Cooperative,5520,98911,13101.6,13.245847
+Woodbury County Rural E C A,IA,Cooperative,3301,73267,9228.3,12.595439
+Avista Corp,ID,Investor Owned,129477,2930223,243621.7,8.314101
+Bonneville Power Administration,ID,Federal,1,8831,1.0,0.0113237
+City of Burley - (ID),ID,Municipal,4690,110722,7484.0,6.759271
+City of Idaho Falls - (ID),ID,Municipal,27277,680358,40331.7,5.9280114
+City of Rupert - (ID),ID,Municipal,3037,77080,5149.7,6.6809808
+Clearwater Power Company,ID,Cooperative,9435,165231,16241.5,9.8295719
+Fall River Rural Elec Coop Inc,ID,Cooperative,14056,248811,23942.0,9.6225649
+Idaho Power Co,ID,Investor Owned,511053,13528387,1103427.4,8.1563855
+Inland Power & Light Company,ID,Cooperative,1701,28664,2201.0,7.6786213
+Kootenai Electric Cooperative,ID,Cooperative,23831,419675,38173.2,9.0958956
+Lower Valley Energy Inc,ID,Cooperative,1705,64397,3136.0,4.8697921
+"Missoula Electric Coop, Inc",ID,Cooperative,57,1294,126.1,9.7449768
+"Northern Lights, Inc",ID,Cooperative,15547,232485,23662.0,10.177861
+PacifiCorp,ID,Investor Owned,76268,3510478,291274.0,8.2972746
+Raft Rural Elec Coop Inc,ID,Cooperative,2560,195134,10936.0,5.6043539
+Salmon River Electric Coop Inc,ID,Cooperative,2756,98849,6772.7,6.8515615
+"United Electric Co-op, Inc - (ID)",ID,Cooperative,6407,276013,15989.0,5.7928431
+"Vigilante Electric Coop, Inc",ID,Cooperative,35,119,16.0,13.445378
+Adams Electric Coop,IL,Cooperative,8734,164284,21629.0,13.165616
+Ameren Illinois Company,IL,Investor Owned,495603,8410736,786449.9,9.3505479
+City of Batavia - (IL),IL,Municipal,10909,435002,49205.0,11.311442
+City of Flora - (IL),IL,Municipal,2803,119654,12854.0,10.742641
+City of Geneva- (IL),IL,Municipal,10945,398962,40049.6,10.03845
+City of Highland,IL,Municipal,6606,129209,13490.1,10.440527
+City of Naperville - (IL),IL,Municipal,59097,1385431,153745.5,11.097305
+City of Peru - (IL),IL,Municipal,5850,255558,24841.0,9.7202983
+City of Princeton - (IL),IL,Municipal,4532,98935,9736.0,9.8408046
+City of Springfield - (IL),IL,Municipal,71305,1649039,217481.0,13.188348
+City of St Charles - (IL),IL,Municipal,15610,527755,60057.9,11.379883
+"Clinton County Elec Coop, Inc",IL,Cooperative,5985,140607,16699.0,11.876365
+Coles-Moultrie Electric Coop,IL,Cooperative,9568,202195,24074.0,11.906328
+Commonwealth Edison Co,IL,Investor Owned,2369168,25092989,2730710.8,10.882366
+Corn Belt Energy Corporation,IL,Cooperative,35674,651890,80066.2,12.282164
+Eastern Illinois Elec Coop,IL,Cooperative,13492,238870,33132.0,13.870306
+Egyptian Electric Coop Assn,IL,Cooperative,14992,331170,38519.4,11.631307
+Illinois Rural Electric Coop,IL,Cooperative,10339,183276,29139.0,15.898972
+Jo-Carroll Energy Coop Inc,IL,Cooperative,21233,531321,55471.4,10.44028
+M J M Electric Cooperative Inc,IL,Cooperative,9282,130999,19543.0,14.918434
+Menard Electric Coop,IL,Cooperative,10846,204231,27998.5,13.709231
+MidAmerican Energy Co,IL,Investor Owned,84901,1939820,154035.6,7.9407161
+"Monroe County Elec Coop, Inc",IL,Cooperative,7286,115281,16217.0,14.067366
+Mt Carmel Public Utility Co,IL,Investor Owned,5377,92139,11603.9,12.593907
+Norris Electric Coop,IL,Cooperative,19646,350838,43778.1,12.478152
+Rochelle Municipal Utilities,IL,Municipal,7028,334257,36007.0,10.77225
+Rock Energy Cooperative,IL,Cooperative,10228,226442,24502.0,10.820431
+Rural Electric Conven Coop,IL,Cooperative,5802,108275,15118.6,13.963149
+Scenic Rivers Energy Coop,IL,Cooperative,13,242,30.0,12.396694
+"Shelby Electric Coop, Inc",IL,Cooperative,9813,249401,33331.0,13.364421
+"Southeastern IL Elec Coop, Inc",IL,Cooperative,24077,1026729,104554.0,10.183213
+Southern Illinois Elec Coop,IL,Cooperative,10836,185138,26342.0,14.228305
+Southwestern Electric Coop Inc - (IL),IL,Cooperative,22829,425260,56970.6,13.396651
+"Tri-County Electric Coop, Inc",IL,Cooperative,16128,369390,45845.9,12.411246
+Village of Rantoul - (IL),IL,Municipal,6168,156574,16406.0,10.478113
+Village of Winnetka - (IL),IL,Municipal,5061,122765,14119.0,11.500835
+Wayne-White Counties Elec Coop,IL,Cooperative,13566,358859,42160.0,11.748347
+AGC Division of APG Inc,IN,Investor Owned,1,2629819,84667.5,3.2195181
+Bartholomew County Rural E M C,IN,Cooperative,11465,410090,41287.0,10.06779
+Boone County Rural EMC,IN,Cooperative,13790,346181,42623.0,12.312345
+Bremen Electric Light & Power Co,IN,Municipal,2296,164356,12985.2,7.9006547
+Carroll-White REMC,IN,Cooperative,14615,369207,41884.0,11.344314
+City of Anderson - (IN),IN,Municipal,35577,832214,84306.5,10.130387
+City of Auburn - (IN),IN,Municipal,7475,438223,36700.0,8.3747316
+City of Bluffton - (IN),IN,Municipal,6842,314287,25167.0,8.0076491
+City of Columbia City - (IN),IN,Municipal,4811,100656,11056.0,10.983945
+City of Frankfort - (IN),IN,Municipal,9121,379306,30973.0,8.1657026
+City of Greendale,IN,Municipal,2202,115572,9985.0,8.6396359
+City of Greenfield - (IN),IN,Municipal,10704,360084,32803.2,9.1098744
+City of Jasper - (IN),IN,Municipal,7234,302273,29991.9,9.9221234
+City of Lebanon - (IN),IN,Municipal,9044,219346,22732.3,10.363672
+City of Logansport - (IN),IN,Municipal,12519,431583,36969.0,8.5659074
+City of Mishawaka,IN,Municipal,27427,583461,53830.4,9.2260494
+City of Peru - (IN),IN,Municipal,10291,239066,24373.7,10.195385
+City of Rensselaer - (IN),IN,Municipal,3258,108805,11818.3,10.861909
+City of Richmond - (IN),IN,Municipal,20984,887123,84204.0,9.4918067
+City of Scottsburg - (IN),IN,Municipal,3601,158315,14416.9,9.106465
+City of Tell City - (IN),IN,Municipal,4264,187735,17561.5,9.3544091
+City of Washington - (IN),IN,Municipal,7471,173037,17055.0,9.8562735
+Clark County Rural E M C - (IN),IN,Cooperative,23501,470562,55352.2,11.762998
+"Crawfordsville Elec, Lgt & Pwr",IN,Municipal,9936,404535,36930.0,9.129
+Daviess Martin County R E M C,IN,Cooperative,8076,395544,34781.5,8.7933327
+Decatur County Rural E M C,IN,Cooperative,7876,362067,33894.8,9.3614718
+Dubois Rural Electric Coop Inc,IN,Cooperative,13550,283532,31522.0,11.117616
+"Duke Energy Indiana, LLC",IN,Investor Owned,812986,28058383,2483509.0,8.8512193
+Harrison County Rural E M C,IN,Cooperative,22749,504845,56105.8,11.11347
+Heartland REMC,IN,Cooperative,17227,614046,64343.0,10.478531
+Hendricks County Rural E M C,IN,Cooperative,30915,757958,85200.0,11.240728
+Henry County Rural E M C,IN,Cooperative,9563,193395,22767.0,11.77228
+Indiana Michigan Power Co,IN,Investor Owned,461154,15551788,1309650.5,8.4212214
+Indianapolis Power & Light Co,IN,Investor Owned,486827,13679291,1309006.0,9.5692533
+Jackson County Rural E M C - (IN),IN,Cooperative,24352,459130,54553.0,11.88182
+Jasper County Rural E M C,IN,Cooperative,8924,227295,24805.4,10.913306
+Jay County Rural E M C,IN,Cooperative,5435,188799,20327.0,10.766477
+Johnson County Rural E M C,IN,Cooperative,26170,480745,56202.9,11.690792
+Kankakee Valley Rural E M C,IN,Cooperative,20822,288414,36173.3,12.542144
+Kosciusko County Rural E M C,IN,Cooperative,18094,468275,47496.4,10.142843
+Lagrange County Rural E M C,IN,Cooperative,7161,95149,12380.0,13.011172
+Lawrenceburg Municipal Utils,IN,Municipal,3446,149005,15391.0,10.329184
+Marshall County Rural E M C,IN,Cooperative,7209,97482,14889.0,15.273589
+Miami-Cass County Rural E M C,IN,Cooperative,5983,131207,15900.0,12.118256
+Midwest Energy Cooperative,IN,Cooperative,339,4286,600.0,13.999067
+NineStar Connect,IN,Cooperative,14175,266920,33602.0,12.588791
+Noble County R E M C,IN,Cooperative,11100,216416,24405.5,11.277124
+Northeastern Rural E M C,IN,Cooperative,29648,1529039,97556.0,6.3802166
+Northern Indiana Pub Serv Co,IN,Investor Owned,465930,16812196,1562904.3,9.2962531
+Orange County Rural E M C,IN,Cooperative,7814,110801,15100.4,13.628397
+Parke County Rural E M C,IN,Cooperative,12282,185483,24411.4,13.16099
+"Paulding-Putman Elec Coop, Inc",IN,Cooperative,3488,94382,9945.7,10.537708
+RushShelby Energy,IN,Cooperative,14593,384411,43393.0,11.288179
+South Central Indiana REMC,IN,Cooperative,33376,548622,79088.2,14.415791
+Southeastern Indiana R E M C,IN,Cooperative,26846,519295,65274.0,12.569734
+Southern Indiana Gas & Elec Co,IN,Investor Owned,144400,5474206,576930.0,10.539063
+"Southern Indiana R E C, Inc",IN,Cooperative,9254,456848,36969.0,8.0921882
+Steuben County Rural E M C,IN,Cooperative,9675,185847,20557.9,11.061734
+Sunnova,IN,Behind the Meter,2,25,4.8,19.2
+Tipmont Rural Elec Member Corp,IN,Cooperative,26532,523821,60241.0,11.500303
+Tipton Municipal Electric Util,IN,Municipal,4173,141320,13427.0,9.5011322
+Utilities Dist-Western IN REMC,IN,Cooperative,19002,309268,46688.8,15.096551
+Western Indiana Energy REMC,IN,Cooperative,16816,609436,62645.5,10.279258
+Whitewater Valley Rural EMC,IN,Cooperative,11864,219389,26163.0,11.925393
+"Alfalfa Electric Coop, Inc",KS,Cooperative,973,38020,3118.0,8.2009469
+"Ark Valley Elec Coop Assn, Inc",KS,Cooperative,5171,96401,13785.5,14.300163
+Bluestem Electric Coop Inc,KS,Cooperative,7132,99961,15537.0,15.543062
+Brown-Atchison E C A Inc,KS,Cooperative,3219,47933,6703.3,13.984729
+"Butler Rural El Coop Assn, Inc - (KS)",KS,Cooperative,7365,127378,17527.0,13.759833
+CMS Electric Coop Inc,KS,Cooperative,5975,220372,23746.8,10.775779
+"Caney Valley El Coop Assn, Inc",KS,Cooperative,5390,61049,9239.0,15.133745
+City of Augusta - (KS),KS,Municipal,4353,64782,7073.7,10.919237
+City of Baldwin City- (KS),KS,Municipal,1925,31464,4144.6,13.172515
+City of Beloit - (KS),KS,Municipal,2317,42563,4570.0,10.737025
+City of Burlington - (KS),KS,Municipal,1587,31573,3779.0,11.969088
+City of Chanute,KS,Municipal,5659,278932,23280.9,8.3464429
+City of Clay Center - (KS),KS,Municipal,2784,46010,5628.0,12.232123
+City of Coffeyville - (KS),KS,Municipal,6108,762445,46644.0,6.1176872
+City of Colby - (KS),KS,Municipal,3088,60780,5692.8,9.3662389
+City of Eudora - (KS),KS,Municipal,2486,43293,5132.0,11.85411
+City of Garden City,KS,Municipal,11574,285848,28918.0,10.116565
+City of Gardner - (KS),KS,Municipal,8581,141141,14688.0,10.406615
+City of Garnett - (KS),KS,Municipal,1836,26867,2908.0,10.823687
+City of Girard - (KS),KS,Municipal,1725,30260,3744.0,12.372769
+City of Goodland - (KS),KS,Municipal,2710,44475,5900.0,13.26588
+City of Holton - (KS),KS,Municipal,2467,47144,3535.0,7.4983031
+City of Hugoton - (KS),KS,Municipal,2010,38773,4850.0,12.508705
+City of Iola - (KS),KS,Municipal,3722,96616,9260.0,9.5843339
+City of Kansas City - (KS),KS,Municipal,65034,2212295,209062.0,9.4500055
+City of Kingman - (KS),KS,Municipal,1929,38441,4888.0,12.71559
+City of Larned - (KS),KS,Municipal,2549,38493,4679.0,12.155457
+City of McPherson - (KS),KS,Municipal,8726,924877,51414.0,5.5590095
+City of Moundridge - (KS),KS,Municipal,980,27876,2839.7,10.186899
+City of Mulvane - (KS),KS,Municipal,2668,37958,4761.0,12.54281
+City of Neodesha - (KS),KS,Municipal,1612,37040,2877.0,7.7672786
+City of Osage City - (KS),KS,Municipal,1531,32041,3566.0,11.12949
+City of Osawatomie - (KS),KS,Municipal,2085,29899,3469.0,11.602395
+City of Ottawa - (KS),KS,Municipal,6091,144188,12451.6,8.6356701
+City of Pratt- (KS),KS,Municipal,4072,73700,9470.3,12.849796
+City of Russell - (KS),KS,Municipal,3382,107400,10196.0,9.4934823
+City of Sabetha - (KS),KS,Municipal,1945,41338,4862.0,11.761575
+City of Seneca - (KS),KS,Municipal,1261,31780,2452.0,7.7155444
+City of Wamego - (KS),KS,Municipal,2323,45925,4917.0,10.706587
+City of Wellington - (KS),KS,Municipal,4419,102091,13529.9,13.252784
+City of Winfield - (KS),KS,Municipal,6921,295481,26180.0,8.8601298
+"DS&O Electric Cooperative, Inc.",KS,Cooperative,8353,125168,18747.0,14.97747
+Empire District Electric Co,KS,Investor Owned,9658,223113,22734.7,10.189769
+"Flint Hills Rural E C A, Inc",KS,Cooperative,6660,77452,11744.0,15.16294
+"Heartland Rural Elec Coop, Inc",KS,Cooperative,11288,181250,23335.9,12.874979
+Kansas City Power & Light Co,KS,Investor Owned,251845,6370266,747509.0,11.734345
+Kansas Gas & Electric Co,KS,Investor Owned,326247,9743174,966350.4,9.9182299
+Kaw Valley Electric Coop Inc,KS,Cooperative,9483,143893,20734.4,14.409596
+"Lane-Scott Electric Coop, Inc",KS,Cooperative,6050,130253,15641.0,12.008169
+"Leavenworth-Jefferson E C, Inc",KS,Cooperative,8283,122124,17732.0,14.519669
+"Lyon-Coffey Electric Coop, Inc",KS,Cooperative,7320,98064,15231.5,15.532203
+Midwest Energy Inc,KS,Cooperative,50441,1454909,151357.9,10.403255
+"Nemaha-Marshall E C A, Inc",KS,Cooperative,3428,44823,6136.6,13.690739
+Ninnescah Rural E C A Inc,KS,Cooperative,4119,81777,11950.0,14.612911
+"Pioneer Electric Coop, Inc - (KS)",KS,Cooperative,16762,836852,77322.0,9.2396266
+Prairie Land Electric Coop Inc,KS,Cooperative,24967,497556,56311.0,11.31752
+"Radiant Electric Coop, Inc",KS,Cooperative,5438,68205,9495.0,13.921267
+Rolling Hills Electric Coop,KS,Cooperative,11208,162524,22873.0,14.073614
+Sedgwick County El Coop Assn Inc,KS,Cooperative,6617,130298,16467.8,12.638567
+Southern Pioneer Electric Company,KS,Cooperative,17069,735413,67718.0,9.2081592
+"Sumner-Cowley Elec Coop, Inc",KS,Cooperative,4458,74645,11261.0,15.086074
+"Tri-County Electric Coop, Inc",KS,Cooperative,1342,19992,2748.3,13.746999
+Twin Valley Electric Coop Inc,KS,Cooperative,3056,34480,6092.0,17.668213
+Victory Electric Coop Assn Inc,KS,Cooperative,19671,687529,65226.4,9.4870762
+WAPA-- Western Area Power Administration,KS,Federal,4,23576,987.4,4.1881574
+Westar Energy Inc,KS,Investor Owned,377367,9810701,1042695.3,10.628143
+Western Coop Electric Assn Inc,KS,Cooperative,12262,359473,36974.3,10.285696
+"Wheatland Electric Coop, Inc",KS,Cooperative,32660,792773,95457.3,12.040937
+Barbourville Utility Comm,KY,Municipal,4134,93624,8104.8,8.6567547
+Big Sandy Rural Elec Coop Corp,KY,Cooperative,12987,222519,23629.0,10.618869
+Blue Grass Energy Coop Corp,KY,Cooperative,57318,1318637,123382.0,9.3567828
+City of Bardstown - (KY),KY,Municipal,4457,195913,14997.0,7.6549285
+City of Benton - (KY),KY,Municipal,2509,70824,7683.0,10.848018
+City of Berea Municipal Utility,KY,Municipal,5178,124480,10239.0,8.2254177
+City of Bowling Green - (KY),KY,Municipal,29440,906812,84058.0,9.2696171
+City of Frankfort - (KY),KY,Municipal,21489,691765,57789.0,8.3538485
+City of Franklin - (KY),KY,Municipal,4908,197921,16906.0,8.5417919
+City of Fulton - (KY),KY,Municipal,1632,56385,5602.0,9.9352665
+City of Glasgow - (KY),KY,Municipal,7358,291712,28413.0,9.7400861
+City of Hickman,KY,Municipal,1098,18110,2475.0,13.666483
+City of Hopkinsville,KY,Municipal,13004,360862,33363.0,9.2453625
+City of Jellico,KY,Municipal,2169,29804,3183.0,10.679775
+City of Mayfield Plant Board,KY,Municipal,5448,144779,15676.0,10.827537
+City of Murray - (KY),KY,Municipal,8016,299615,27557.0,9.1974701
+City of Nicholasville - (KY),KY,Municipal,6685,198511,15902.3,8.0107903
+City of Owensboro - (KY),KY,Municipal,26228,821040,97137.5,11.831031
+City of Paducah - (KY),KY,Municipal,22543,546664,75862.0,13.877263
+City of Princeton - (KY),KY,Municipal,3891,111143,14293.0,12.860009
+City of Russellville - (KY),KY,Municipal,4075,133201,12220.0,9.1741053
+Clark Energy Coop Inc - (KY),KY,Cooperative,26246,415663,45421.0,10.927362
+"Cumberland Valley Electric, Inc.",KY,Cooperative,23544,439645,42308.0,9.6232187
+Duke Energy Kentucky,KY,Investor Owned,140014,4099199,323768.0,7.8983236
+Farmers Rural Electric Coop Corp - (KY),KY,Cooperative,25202,517417,48752.0,9.4221875
+Fleming-Mason Energy Coop Inc,KY,Cooperative,24219,982164,71748.4,7.3051344
+Grayson Rural Electric Coop Corp,KY,Cooperative,15366,245076,29537.0,12.05218
+Henderson City Utility Comm,KY,Municipal,11962,585975,38591.3,6.585827
+Hickman-Fulton Counties RECC,KY,Cooperative,3330,76136,8853.0,11.627876
+Inter County Energy Coop Corp,KY,Cooperative,26001,459901,46995.0,10.218504
+Jackson Energy Coop Corp - (KY),KY,Cooperative,51356,885741,100271.8,11.320668
+Jackson Purchase Energy Corporation,KY,Cooperative,29623,635937,65533.8,10.305077
+Kenergy Corp,KY,Cooperative,56832,7153295,341613.0,4.7756034
+Kentucky Power Co,KY,Investor Owned,168848,5862697,572810.8,9.7704316
+Kentucky Utilities Co,KY,Investor Owned,518843,18146051,1514123.3,8.3440926
+Licking Valley Rural E C C,KY,Cooperative,17339,246184,26671.0,10.833767
+Louisville Gas & Electric Co,KY,Investor Owned,404744,11947052,1088094.2,9.1076376
+Madisonville Municipal Utils,KY,Municipal,8363,281087,25002.0,8.894755
+Meade County Rural E C C,KY,Cooperative,29400,446362,49059.0,10.990855
+Nolin Rural Electric Coop Corp,KY,Cooperative,34892,769358,68444.0,8.8962486
+Owen Electric Coop Inc,KY,Cooperative,60434,2198467,164648.0,7.4892186
+Pennyrile Rural Electric Coop,KY,Cooperative,43371,1192877,119366.0,10.006564
+Salt River Electric Coop Corp,KY,Cooperative,50051,1156873,100794.0,8.7126245
+"Shelby Energy Co-op, Inc",KY,Cooperative,15941,499126,44008.5,8.8171123
+South Kentucky Rural E C C,KY,Cooperative,67127,1249629,123519.1,9.8844617
+Taylor County Rural E C C,KY,Cooperative,26315,528709,45450.0,8.5964113
+Tennessee Valley Authority,KY,Federal,17,2897253,132117.0,4.5600781
+Tri-County Elec Member Corp,KY,Cooperative,24800,715623,66053.0,9.2301393
+Warren Rural Elec Coop Corp,KY,Cooperative,63604,1939528,174170.0,8.9800199
+West Kentucky Rural E C C,KY,Cooperative,38571,679941,79177.0,11.644687
+"Beauregard Electric Coop, Inc",LA,Cooperative,42302,1037170,92198.0,8.8893817
+City of Abbeville - (LA),LA,Municipal,5592,132078,13457.0,10.188676
+City of Alexandria - (LA),LA,Municipal,24089,745248,71475.9,9.5908879
+City of Lafayette - (LA),LA,Municipal,66325,2027945,169785.0,8.3722685
+City of Minden - (LA),LA,Municipal,6443,138847,18100.0,13.035932
+City of Natchitoches,LA,Municipal,8628,287412,22372.1,7.7839826
+City of Ruston - (LA),LA,Municipal,10566,263649,7984.0,3.0282686
+"Claiborne Electric Coop, Inc",LA,Cooperative,23561,624568,53250.8,8.5260212
+Cleco Power LLC,LA,Investor Owned,284625,8464108,860581.0,10.167415
+"Concordia Electric Coop, Inc",LA,Cooperative,13765,205834,21209.7,10.304274
+Dixie Electric Membership Corp,LA,Cooperative,108278,2130430,202861.0,9.5220683
+Entergy Louisiana LLC,LA,Investor Owned,1070249,54598974,3518089.7,6.4435088
+Entergy New Orleans Inc,LA,Investor Owned,198416,5735914,526520.2,9.1793601
+"Jefferson Davis Elec Coop, Inc",LA,Cooperative,10019,254909,24587.0,9.6454029
+Morgan City - (LA),LA,Municipal,5740,166407,14475.9,8.6990932
+Northeast Louisiana Power Coop Inc.,LA,Cooperative,17089,245381,23073.0,9.4029285
+"Panola-Harrison Elec Coop, Inc",LA,Cooperative,9191,160255,15561.2,9.7102743
+Pointe Coupee Elec Member Corp,LA,Cooperative,10469,220601,21272.1,9.642794
+South Louisiana Elec Coop Assn,LA,Cooperative,21572,553822,49034.0,8.8537472
+Southwest Louisiana E M C,LA,Cooperative,107136,2354982,218245.9,9.2674127
+Southwestern Electric Power Co,LA,Investor Owned,230040,6474502,570925.8,8.8180651
+Spruce Finance,LA,Behind the Meter,70,564,40.2,7.1276596
+Sunnova,LA,Behind the Meter,28,208,24.1,11.586538
+Terrebonne Parish Consol Gov't,LA,Municipal,13659,356233,30360.6,8.5226804
+Vinton Public Power Authority,LA,Political Subdivision,3,2678857,129988.9,4.8524016
+"Washington-St Tammany E C, Inc",LA,Cooperative,51567,981698,92501.7,9.4226228
+"Ahana Renewables, LLC",MA,Behind the Meter,6,1062,435.8,41.035782
+City of Chicopee - (MA),MA,Municipal,26243,459505,54087.8,11.770884
+City of Hingham - (MA),MA,Municipal,9631,199315,29828.0,14.965256
+City of Holyoke - (MA),MA,Municipal,17534,360574,42443.0,11.770954
+City of Marblehead - (MA),MA,Municipal,10916,102855,16287.0,15.834913
+City of Norwood - (MA),MA,Municipal,15718,317309,46644.0,14.699867
+City of Peabody - (MA),MA,Municipal,26853,491947,62884.4,12.782759
+City of Taunton,MA,Municipal,29112,658313,97412.0,14.797217
+City of Westfield - (MA),MA,Municipal,17964,364945,49680.0,13.61301
+"Constellation Solar Holding, LLC",MA,Behind the Meter,5,3075,355.4,11.557724
+Fitchburg Gas & Elec Light Co,MA,Investor Owned,21145,169317,35234.0,20.809488
+Massachusetts Electric Co,MA,Investor Owned,757241,6482987,1149338.2,17.728529
+NSTAR Electric Company,MA,Investor Owned,719710,6463544,1239404.3,19.175305
+Nantucket Electric Co,MA,Investor Owned,12119,123107,24043.1,19.530246
+"OneRoof Energy, Inc.",MA,Behind the Meter,320,2618,299.8,11.45149
+SolarCity Corporation,MA,Behind the Meter,14857,108660,13794.9,12.695472
+Spruce Finance,MA,Behind the Meter,174,1598,192.3,12.033792
+SunEdison LLC,MA,Behind the Meter,105,20372,2573.5,12.632535
+"SunPower Capital Services, LLC",MA,Behind the Meter,48,485,120.0,24.742268
+"SunPower Capital, LLC",MA,Behind the Meter,197,1811,42.0,2.3191607
+Sunnova,MA,Behind the Meter,1894,12780,1571.8,12.298905
+Sunrun Inc.,MA,Behind the Meter,5807,37145,4443.8,11.963387
+Town of Belmont - (MA),MA,Municipal,11344,121212,23418.9,19.320612
+Town of Braintree - (MA),MA,Municipal,16423,343879,50481.0,14.679873
+Town of Concord - (MA),MA,Municipal,8193,167057,25471.2,15.247011
+Town of Danvers,MA,Municipal,13214,303677,43441.0,14.305002
+Town of Hudson - (MA),MA,Municipal,13018,236560,25820.1,10.914821
+Town of Ipswich - (MA),MA,Municipal,7123,111519,15264.0,13.687354
+Town of Littleton - (MA),MA,Municipal,6971,288225,31179.8,10.817868
+Town of Mansfield - (MA),MA,Municipal,9817,205175,27596.8,13.450372
+Town of Middleborough - (MA),MA,Municipal,16469,270213,33727.0,12.481635
+Town of Middleton,MA,Municipal,3683,96145,13592.0,14.136981
+Town of North Attleborough - (MA),MA,Municipal,13338,222235,34139.0,15.361667
+Town of Reading - (MA),MA,Municipal,29785,667511,90032.0,13.487718
+Town of Shrewsbury - (MA),MA,Municipal,15951,276942,31925.4,11.527829
+Town of South Hadley - (MA),MA,Municipal,8011,112386,14354.5,12.772498
+Town of Sterling - (MA),MA,Municipal,3830,58236,7858.7,13.494574
+Town of Wakefield - (MA),MA,Municipal,12732,191906,29466.0,15.354392
+Town of Wellesley - (MA),MA,Municipal,10088,238318,32094.4,13.467048
+"Vivint Solar, Inc.",MA,Behind the Meter,9347,68351,7702.7,11.26933
+Western Massachusetts Electric Company,MA,Investor Owned,159336,1369540,239222.2,17.467339
+A & N Electric Coop,MD,Cooperative,310,2565,311.3,12.136452
+Baltimore Gas & Electric Co,MD,Investor Owned,931051,12223365,1730895.2,14.160546
+"Choptank Electric Coop, Inc",MD,Cooperative,53234,973347,129472.4,13.301772
+"Constellation Solar Holding, LLC",MD,Behind the Meter,9,5159,369.1,7.1544873
+Delmarva Power,MD,Investor Owned,165947,2185860,314131.9,14.37109
+Easton Utilities Comm,MD,Municipal,10607,254717,25108.0,9.8572141
+Hagerstown Light Department,MD,Municipal,17339,295786,22314.1,7.5440014
+"OneRoof Energy, Inc.",MD,Behind the Meter,58,657,62.5,9.5129376
+Potomac Electric Power Co,MD,Investor Owned,434666,5978056,837972.5,14.017475
+SolarCity Corporation,MD,Behind the Meter,14059,141044,15260.1,10.81939
+Southern Maryland Elec Coop Inc,MD,Cooperative,158695,3392566,409511.5,12.070848
+Spruce Finance,MD,Behind the Meter,43,722,70.4,9.7506925
+SunEdison LLC,MD,Behind the Meter,88,9383,878.1,9.3584142
+Sunnova,MD,Behind the Meter,384,2453,261.2,10.648186
+Sunrun Inc.,MD,Behind the Meter,1598,7510,916.6,12.20506
+The Potomac Edison Company,MD,Investor Owned,224580,3573556,387510.9,10.843846
+"Vivint Solar, Inc.",MD,Behind the Meter,8513,80169,7921.9,9.8815003
+Central Maine Power Co,ME,Investor Owned,480577,4053253,552472.8,13.630356
+Eastern Maine Electric Coop,ME,Cooperative,12624,91152,14745.1,16.176387
+Emera Maine,ME,Investor Owned,147542,1368526,205289.4,15.000767
+"Fox Islands Electric Coop, Inc",ME,Cooperative,2015,9916,2772.7,27.96188
+Houlton Water Company,ME,Municipal,5411,72714,8194.8,11.269907
+Kennebunk Light & Power Dist,ME,Municipal,6897,108393,13354.0,12.319984
+SolarCity Corporation,ME,Behind the Meter,4,1306,153.5,11.753446
+Town of Madison - (ME),ME,Municipal,2526,26049,3957.0,15.190602
+Alger-Delta Coop Electric Assn,MI,Cooperative,9972,76716,14016.0,18.269983
+Alpena Power Co,MI,Investor Owned,17695,350941,33034.1,9.4130067
+"Bayfield Electric Coop, Inc",MI,Cooperative,65,159,46.7,29.371069
+Cherryland Electric Coop Inc,MI,Cooperative,34700,387572,49225.2,12.700918
+City of Bay City - (MI),MI,Municipal,20049,324657,37564.0,11.570365
+City of Crystal Falls,MI,Municipal,1609,16420,2377.0,14.476248
+City of Escanaba,MI,Municipal,7244,139612,13447.0,9.6316936
+City of Gladstone,MI,Municipal,2857,30882,3404.0,11.022602
+City of Grand Haven - (MI),MI,Municipal,13616,300586,38566.2,12.830338
+City of Holland,MI,Municipal,28345,1105929,106767.3,9.6540827
+City of Lansing - (MI),MI,Municipal,96842,2170402,278348.0,12.824721
+City of Marquette - (MI),MI,Municipal,16941,293969,38156.1,12.979634
+City of Marshall - (MI),MI,Municipal,4744,107553,12046.0,11.20006
+City of Negaunee,MI,Municipal,2214,21629,3347.0,15.474594
+City of Niles - (MI),MI,Municipal,7038,123443,13420.0,10.871414
+City of Norway,MI,Municipal,2087,23922,3509.0,14.668506
+City of Petoskey - (MI),MI,Municipal,5345,102052,10723.7,10.508074
+City of South Haven - (MI),MI,Municipal,8277,141158,15343.0,10.86938
+City of Sturgis,MI,Municipal,7057,222829,25731.0,11.54742
+City of Traverse City - (MI),MI,Municipal,12802,330485,31979.0,9.6763847
+City of Zeeland - (MI),MI,Municipal,6525,379494,28271.0,7.4496566
+Cloverland Electric Co-op,MI,Cooperative,42611,696374,78739.7,11.307099
+Coldwater Board of Public Util,MI,Municipal,6964,416228,33675.0,8.0905177
+Consumers Energy Co,MI,Investor Owned,1805489,33659725,4126083.0,12.25822
+DTE Electric Company,MI,Investor Owned,2168567,43400173,4885391.6,11.256618
+Great Lakes Energy Coop,MI,Cooperative,123874,1420185,180958.9,12.741924
+Hillsdale Board of Public Wks,MI,Municipal,6025,121843,12291.3,10.087818
+Indiana Michigan Power Co,MI,Investor Owned,127887,2855832,282851.8,9.9043571
+Midwest Energy Cooperative,MI,Cooperative,34452,610948,78120.0,12.786686
+Northern States Power Co,MI,Investor Owned,8958,136900,14696.0,10.734843
+Presque Isle Elec & Gas Coop,MI,Cooperative,33224,238719,34447.3,14.430062
+Thumb Electric Coop of Mich,MI,Cooperative,12225,168676,19121.0,11.335934
+Tri-County Electric Coop,MI,Cooperative,25742,341765,44463.6,13.009992
+Upper Peninsula Power Company,MI,Investor Owned,56127,702871,112695.9,16.033653
+Village of Baraga - (MI),MI,Municipal,879,17837,3493.0,19.582889
+Village of L'Anse - (MI),MI,Municipal,1204,12086,1561.0,12.91577
+Wisconsin Electric Power Co,MI,Investor Owned,27658,2148757,149833.1,6.9730128
+Wisconsin Public Service Corp,MI,Investor Owned,9041,261986,19918.7,7.6029635
+Wyandotte Municipal Serv Comm,MI,Municipal,12603,295378,34139.7,11.55797
+"ALLETE, Inc.",MN,Investor Owned,145622,8181382,584646.8,7.1460641
+Adrian Public Utilities Comm,MN,Municipal,638,12819,1480.0,11.545362
+Agralite Electric Coop,MN,Cooperative,5222,230961,20612.0,8.9244504
+"Arrowhead Electric Coop, Inc",MN,Cooperative,4285,67743,8747.0,12.912035
+BENCO Electric Cooperative,MN,Cooperative,18273,390231,44265.0,11.343281
+Bagley Public Utilities Comm,MN,Municipal,763,24198,2605.8,10.768659
+"Beltrami Electric Coop, Inc",MN,Cooperative,20881,349123,43225.8,12.381252
+Blue Earth Light & Water,MN,Municipal,2211,55773,5893.8,10.567479
+Brainerd Public Utilities,MN,Municipal,7986,180334,18159.4,10.06987
+Brown County Rural Elec Assn,MN,Cooperative,4452,161091,16514.6,10.251721
+City of Alexandria - (MN),MN,Municipal,9751,285698,24615.1,8.6157761
+City of Anoka,MN,Municipal,11910,275234,27636.0,10.040911
+City of Arlington - (MN),MN,Municipal,1131,15803,1535.9,9.7190407
+City of Austin - (MN),MN,Municipal,12159,338850,36080.2,10.647838
+City of Barnesville - (MN),MN,Municipal,1330,20702,2102.8,10.157473
+City of Benson - (MN),MN,Municipal,1837,33843,3022.8,8.9318323
+City of Breckenridge- (MN),MN,Municipal,1823,36826,2984.0,8.1029707
+City of Brewster - (MN),MN,Municipal,262,4346,519.5,11.95352
+City of Buffalo - (MN),MN,Municipal,5939,112712,13583.9,12.051867
+City of Chaska - (MN),MN,Municipal,9993,355853,38362.8,10.780519
+City of Detroit Lakes - (MN),MN,Municipal,7326,180878,16806.5,9.291622
+City of East Grand Forks - (MN),MN,Municipal,4352,157201,13985.3,8.8964447
+City of Elk River,MN,Municipal,10816,301839,33482.0,11.092669
+City of Ely - (MN),MN,Municipal,2018,35531,3349.0,9.425572
+City of Fairfax - (MN),MN,Municipal,731,10775,1075.0,9.9767981
+City of Halstad - (MN),MN,Municipal,337,8236,874.0,10.611948
+City of Jackson - (MN),MN,Municipal,1972,45082,5593.2,12.406726
+City of Lake City - (MN),MN,Municipal,3283,138301,13163.0,9.5176463
+City of Lake Crystal - (MN),MN,Municipal,1205,16070,2691.0,16.745488
+City of Le Sueur - (MN),MN,Municipal,2218,97043,9408.0,9.6946714
+City of Luverne - (MN),MN,Municipal,2533,88698,8145.5,9.1834089
+City of Marshall - (MN),MN,Municipal,6607,572499,47691.4,8.3303901
+City of Moorhead - (MN),MN,Municipal,18305,434043,39079.0,9.0034858
+City of Mora - (MN),MN,Municipal,1826,53926,5050.6,9.3657976
+City of North St Paul - (MN),MN,Municipal,6485,69643,8736.1,12.544118
+City of Olivia - (MN),MN,Municipal,1265,26890,2529.0,9.4049833
+City of Owatonna - (MN),MN,Municipal,11850,356176,34114.0,9.5778492
+City of Saint Peter,MN,Municipal,4257,94690,10591.7,11.185658
+City of Sauk Centre - (MN),MN,Municipal,2307,59433,5211.0,8.7678562
+City of St James - (MN),MN,Municipal,2219,55305,4672.2,8.4480608
+City of Staples- (MN),MN,Municipal,1206,21760,2405.0,11.05239
+City of Thief River Falls,MN,Municipal,4921,137334,13201.0,9.612332
+City of Virginia - (MN),MN,Municipal,5314,109683,12959.0,11.814958
+City of Wadena - (MN),MN,Municipal,2389,68319,5355.4,7.838815
+City of Warroad,MN,Municipal,914,56845,4804.7,8.4522825
+City of Waseca - (MN),MN,Municipal,4176,59434,6936.0,11.670088
+City of Windom,MN,Municipal,2457,54407,4829.1,8.8758799
+City of Winthrop - (MN),MN,Municipal,796,15302,1724.0,11.266501
+City of Worthington - (MN),MN,Municipal,5370,217132,19201.7,8.8433303
+Clearwater-Polk Elec Coop Inc,MN,Cooperative,4435,68273,8959.0,13.122318
+Connexus Energy,MN,Cooperative,130955,1953247,235091.3,12.035923
+Cooperative L&P Assn Lake County,MN,Cooperative,6060,96581,11717.7,12.132511
+Crow Wing Cooperative Power & Light Comp,MN,Cooperative,43537,565026,64564.9,11.42689
+Dakota Electric Association,MN,Cooperative,104891,1821974,200045.0,10.979575
+Delano Municipal Utilities,MN,Municipal,2717,58603,5745.1,9.803423
+East Central Energy,MN,Cooperative,53970,867455,113542.9,13.089198
+Fairmont Public Utilities Comm,MN,Municipal,5826,147049,14919.1,10.145666
+Federated Rural Electric Assn,MN,Cooperative,6719,430740,35751.6,8.3000418
+Freeborn-Mower Coop Services,MN,Cooperative,20988,509025,50026.0,9.8278081
+Glencoe Light & Power Comm,MN,Municipal,2776,76085,8096.8,10.641782
+Goodhue County Coop Elec Assn,MN,Cooperative,5045,91627,11946.4,13.038078
+Grand Rapids Public Util Comm,MN,Municipal,7321,159744,14506.0,9.0807792
+H-D Electric Coop Inc,MN,Cooperative,11,141,18.0,12.765957
+Hawley Public Utilities Comm,MN,Municipal,1166,19298,2353.0,12.192973
+Heartland Power Coop,MN,Cooperative,39,884,104.8,11.855204
+Hibbing Public Utilities Comm,MN,Municipal,6997,115914,13531.0,11.67331
+Hutchinson Utilities Comm,MN,Municipal,7115,284134,24778.7,8.7207796
+Itasca-Mantrap Co-op Electrical Assn,MN,Cooperative,11700,207550,23556.9,11.349988
+Kandiyohi Power Coop,MN,Cooperative,8251,157805,19819.0,12.559171
+Kenyon Municipal Utilities,MN,Municipal,966,16052,1978.0,12.322452
+Lake Country Power,MN,Cooperative,48868,585895,83826.0,14.307342
+Lake Region Electric Cooperative - (MN),MN,Cooperative,27575,420652,47355.8,11.257714
+Litchfield Public Utilities,MN,Municipal,3209,122692,9731.0,7.9312425
+Lyon-Lincoln Electric Coop Inc,MN,Cooperative,3942,91305,9786.4,10.718362
+McLeod Cooperative Power Assn,MN,Cooperative,6646,179619,20971.5,11.675547
+Meeker Coop Light & Power Assn,MN,Cooperative,8819,173396,20062.0,11.570048
+Melrose Public Utilities,MN,Municipal,1716,113798,8335.9,7.3251727
+Mille Lacs Energy Cooperative,MN,Cooperative,15055,191603,23155.0,12.084884
+Minnesota Valley Coop L&P Assn,MN,Cooperative,5266,201354,18590.0,9.232496
+Minnesota Valley Electric Coop,MN,Cooperative,41656,828504,85819.0,10.358308
+Moose Lake Water & Light Comm,MN,Municipal,973,36212,3801.5,10.497901
+New Prague Utilities Comm,MN,Municipal,2570,66328,6721.0,10.132976
+New Ulm Public Utilities Comm,MN,Municipal,7254,193930,22244.0,11.470118
+Nobles Cooperative Electric,MN,Cooperative,6720,193742,19182.6,9.9011056
+North Itasca Electric Coop Inc,MN,Cooperative,5420,49145,7997.0,16.272256
+"North Star Electric Coop, Inc",MN,Cooperative,6457,104004,13962.2,13.424676
+Northern States Power Co - Minnesota,MN,Investor Owned,1269408,30296689,3109599.0,10.263825
+Northwestern Wisconsin Elec Co,MN,Investor Owned,84,537,76.0,14.1527
+Otter Tail Power Co,MN,Investor Owned,61483,2563598,198636.5,7.7483482
+"P K M Electric Coop, Inc",MN,Cooperative,3754,103866,13667.0,13.1583
+People's Cooperative Services,MN,Cooperative,22154,346442,45171.9,13.038806
+Princeton Public Utils Comm,MN,Municipal,2475,54114,6948.0,12.839561
+"Red Lake Electric Coop, Inc",MN,Cooperative,5420,113682,13606.0,11.968473
+Red River Valley Coop Pwr Assn,MN,Cooperative,4589,120737,15160.0,12.556217
+Redwood Electric Coop,MN,Cooperative,4422,129506,13885.0,10.721511
+Redwood Falls Public Util Comm,MN,Municipal,2913,65288,5727.2,8.7722093
+Renville-Sibley Coop Pwr Assn,MN,Cooperative,1885,190107,14956.3,7.8673063
+Rochester Public Utilities,MN,Municipal,52469,1210006,136762.6,11.302638
+"Roseau Electric Coop, Inc",MN,Cooperative,6440,151487,18208.0,12.019513
+Runestone Electric Assn,MN,Cooperative,14162,221539,26926.0,12.154068
+Shakopee Public Utilities Comm,MN,Municipal,17026,424695,44507.0,10.479756
+Sioux Valley SW Elec Coop,MN,Cooperative,3804,130441,13120.8,10.058801
+Sleepy Eye Public Utility Comm,MN,Municipal,1934,45029,4738.0,10.522108
+South Central Electric Assn,MN,Cooperative,5809,227966,22468.3,9.8559873
+Stearns Cooperative Elec Assn,MN,Cooperative,26223,503625,54804.3,10.881966
+Steele-Waseca Cooperative Electric,MN,Cooperative,11393,327619,35979.7,10.982177
+Todd-Wadena Electric Coop,MN,Cooperative,8628,155998,17975.0,11.522584
+"Traverse Electric Coop, Inc",MN,Cooperative,1912,51297,5755.0,11.21898
+Tri-County Electric Coop,MN,Cooperative,15735,318041,38155.1,11.996912
+WAPA-- Western Area Power Administration,MN,Federal,4,56403,1790.2,3.1739446
+"Wild Rice Electric Coop, Inc",MN,Cooperative,14114,249911,29876.2,11.954736
+Willmar Municipal Utilities,MN,Municipal,9460,274469,27592.0,10.052866
+Wright-Hennepin Coop Elec Assn,MN,Cooperative,50966,876638,96021.6,10.953392
+Atchison-Holt Electric Coop,MO,Cooperative,2671,64876,6755.0,10.412171
+Barry Electric Coop,MO,Cooperative,9694,177067,17721.4,10.008302
+"Barton County Elec Coop, Inc",MO,Cooperative,6528,150449,16817.0,11.177874
+Black River Electric Coop - (MO),MO,Cooperative,24194,444984,44030.0,9.8947378
+Boone Electric Coop,MO,Cooperative,31589,537770,55102.0,10.246388
+Callaway Electric Cooperative,MO,Cooperative,12909,213986,24876.0,11.62506
+Carroll Electric Coop Corp - (AR),MO,Cooperative,11893,137415,13559.0,9.8671906
+Central Missouri Elec Coop Inc,MO,Cooperative,10738,310107,26062.0,8.404196
+Chillicothe Municipal Utils,MO,Municipal,4589,99350,10071.0,10.13689
+Citizens Electric Corporation - (MO),MO,Cooperative,27143,1555071,122859.0,7.9005396
+City Utilities of Springfield - (MO),MO,Municipal,113966,3014578,255957.2,8.4906478
+City of Ava - (MO),MO,Municipal,1542,60624,2957.0,4.8776062
+City of Cameron,MO,Municipal,3370,79906,7823.0,9.7902535
+City of Carthage - (MO),MO,Municipal,7630,292922,23998.0,8.1926247
+City of Columbia - (MO),MO,Municipal,49116,1176472,114575.2,9.7388803
+City of Farmington - (MO),MO,Municipal,7338,231428,21917.2,9.4704184
+City of Fulton - (MO),MO,Municipal,5617,147472,14414.0,9.7740588
+City of Hannibal - (MO),MO,Municipal,8819,260643,25590.0,9.818027
+City of Harrisonville - (MO),MO,Municipal,4579,98859,11115.6,11.243893
+City of Independence - (MO),MO,Municipal,57013,1026876,130486.2,12.707104
+City of Jackson - (MO),MO,Municipal,7040,143701,16398.7,11.411681
+City of Kennett - (MO),MO,Municipal,5644,138413,10975.7,7.9296742
+City of Kirkwood - (MO),MO,Municipal,10033,206982,21638.6,10.454339
+City of Lamar - (MO),MO,Municipal,2454,60639,6453.0,10.641666
+City of Lebanon - (MO),MO,Municipal,7163,260262,23687.0,9.1012134
+City of Macon - (MO),MO,Municipal,2995,80990,9824.0,12.129893
+City of Marshall - (MO),MO,Municipal,5910,170963,18478.2,10.808304
+City of Monett - (MO),MO,Municipal,4654,208443,19086.3,9.156604
+City of Mount Vernon - (MO),MO,Municipal,2216,65360,7077.0,10.827723
+City of Nixa - (MO),MO,Municipal,9530,152104,19126.7,12.574751
+City of Poplar Bluff - (MO),MO,Municipal,9391,355876,32322.5,9.0825175
+City of Rolla - (MO),MO,Municipal,9296,281432,27036.2,9.6066545
+City of Sikeston - (MO),MO,Municipal,9312,342965,19850.0,5.7877626
+City of Sullivan - (MO),MO,Municipal,3843,109225,8756.0,8.0164797
+City of West Plains - (MO),MO,Municipal,6252,174807,15176.1,8.6816317
+Clay County Electric Coop Corp,MO,Cooperative,51,580,75.9,13.086207
+Co-Mo Electric Coop Inc,MO,Cooperative,31333,420472,48676.2,11.576562
+Consolidated Electric Coop,MO,Cooperative,7947,240199,22211.6,9.2471659
+"Crawford Electric Coop, Inc",MO,Cooperative,19790,299917,30386.0,10.13147
+Cuivre River Electric Coop Inc,MO,Cooperative,63155,1272202,111592.0,8.771563
+Empire District Electric Co,MO,Investor Owned,151722,4073174,459892.7,11.29077
+"Farmers Electric Coop, Inc - (MO)",MO,Cooperative,13017,277832,28812.6,10.370512
+Gascosage Electric Coop,MO,Cooperative,9859,190682,16718.0,8.7674767
+"Grundy Electric Coop, Inc",MO,Cooperative,6470,118639,13131.5,11.068451
+Howard Electric Coop,MO,Cooperative,3520,49720,6356.0,12.783588
+"Howell-Oregon Elec Coop, Inc",MO,Cooperative,24090,396029,38357.3,9.6854776
+Intercounty Electric Coop Assn,MO,Cooperative,30147,530538,53131.5,10.014646
+KCP&L Greater Missouri Operations Co.,MO,Investor Owned,320535,8028772,766072.5,9.5415899
+Kansas City Power & Light Co,MO,Investor Owned,279786,8435166,975447.0,11.564052
+"Laclede Electric Coop, Inc",MO,Cooperative,36735,627073,61278.9,9.7722115
+Lewis County Rural E C A,MO,Cooperative,7082,113497,14275.1,12.577513
+Macon Electric Coop,MO,Cooperative,11213,230831,23874.1,10.342675
+Missouri Rural Electric Coop,MO,Cooperative,5286,217939,17341.0,7.9568136
+"New-Mac Electric Coop, Inc",MO,Cooperative,17384,380449,40245.0,10.57829
+North Central MO Elec Coop Inc,MO,Cooperative,4781,167836,14688.0,8.7514002
+Osage Valley Elec Coop Assn,MO,Cooperative,15940,265498,32346.0,12.183143
+Ozark Border Electric Coop,MO,Cooperative,39707,690777,68013.0,9.8458692
+Ozark Electric Coop Inc - (MO),MO,Cooperative,32648,495902,55549.1,11.201629
+Pemiscot-Dunklin Elec Coop Inc,MO,Cooperative,8746,155897,18983.0,12.176629
+"Platte-Clay Electric Coop, Inc",MO,Cooperative,23819,495671,52173.0,10.525732
+Ralls County Electric Coop,MO,Cooperative,6209,97712,13261.0,13.571516
+SE-MA-NO Electric Coop,MO,Cooperative,6019,107249,9203.0,8.5809658
+SEMO Electric Cooperative,MO,Cooperative,15871,319410,34369.0,10.760152
+Sac-Osage Electric Coop Inc,MO,Cooperative,10995,138868,17719.0,12.759599
+"Southwest Electric Coop, Inc",MO,Cooperative,40876,548257,56670.0,10.336393
+Sunnova,MO,Behind the Meter,2,18,2.1,11.666667
+Three Rivers Electric Coop,MO,Cooperative,22409,391207,38215.0,9.7684857
+Trenton Municipal Utilities - (MO),MO,Municipal,3064,87245,8560.8,9.8123675
+Tri-County Electric Coop Assn,MO,Cooperative,6342,85683,13168.0,15.368276
+Union Electric Co - (MO),MO,Investor Owned,1208410,32872258,2977384.1,9.0574371
+"United Electric Coop, Inc - (MO)",MO,Cooperative,9447,138410,22004.0,15.897695
+Webster Electric Coop,MO,Cooperative,18254,353757,28694.0,8.1112176
+West Central Electric Coop Inc - (MO),MO,Cooperative,13807,248614,26241.0,10.554916
+White River Valley El Coop Inc,MO,Cooperative,43610,727752,83904.0,11.529202
+4-County Electric Power Assn,MS,Cooperative,47648,1035546,115437.0,11.147453
+Alcorn County Elec Power Assn,MS,Cooperative,18805,607891,57193.0,9.4084301
+Canton Municipal Utilities,MS,Municipal,4653,119351,11484.0,9.6220392
+Central Electric Power Assn - (MS),MS,Cooperative,36024,862660,89095.0,10.327939
+City of Aberdeen - (MS),MS,Municipal,3278,201106,14617.0,7.2683063
+City of Amory,MS,Municipal,4024,138443,13724.0,9.913105
+City of Columbus - (MS),MS,Municipal,12999,392922,38419.0,9.7777676
+City of Holly Springs,MS,Municipal,11552,225585,25516.0,11.311036
+City of Macon - (MS),MS,Municipal,1195,26492,3028.0,11.429866
+City of New Albany - (MS),MS,Municipal,10671,328326,30050.0,9.1524887
+City of Okolona,MS,Municipal,5233,90142,10273.0,11.396463
+City of Oxford - (MS),MS,Municipal,9366,228731,23715.0,10.368074
+City of Philadelphia - (MS),MS,Municipal,3886,123453,12118.0,9.8158813
+City of Starkville,MS,Municipal,13521,429012,40771.0,9.5034638
+City of Tupelo - (MS),MS,Municipal,15292,657020,55254.0,8.4097897
+City of Water Valley - (MS),MS,Municipal,2009,69732,5416.0,7.7668789
+City of West Point - (MS),MS,Municipal,3902,84148,9826.0,11.677045
+Clarksdale Public Utilities,MS,Municipal,6273,150191,15395.0,10.250281
+Coahoma Electric Power Assn,MS,Cooperative,7934,168598,18526.5,10.988565
+Coast Electric Power Assn,MS,Cooperative,81053,1717770,184295.0,10.728736
+Delta Electric Power Assn,MS,Cooperative,27829,506240,60185.0,11.88863
+Dixie Electric Power Assn,MS,Cooperative,38748,832689,88634.0,10.64431
+East Mississippi Elec Pwr Assn,MS,Cooperative,12773,234338,28366.0,12.104738
+Entergy Mississippi Inc,MS,Investor Owned,446654,13441742,1005188.7,7.4781133
+Greenwood Utilities Comm,MS,Municipal,9451,268719,24524.0,9.126262
+Louisville Electric System,MS,Municipal,3473,97315,10072.0,10.349895
+Magnolia Electric Power Assn,MS,Cooperative,31501,649273,72292.0,11.134299
+Mississippi Power Co,MS,Investor Owned,187553,9838623,858860.0,8.7294736
+Monroe County Elec Power Assn,MS,Cooperative,11171,207158,22956.0,11.081397
+Natchez Trace Elec Power Assn,MS,Cooperative,15823,323270,35649.0,11.027624
+North East Mississippi EPA,MS,Cooperative,25105,631956,64964.0,10.27983
+Northcentral Mississippi E P A,MS,Cooperative,30329,1005216,97011.0,9.6507616
+Pearl River Valley El Pwr Assn,MS,Cooperative,48690,1032938,117779.6,11.402388
+Pontotoc Electric Power Assn,MS,Cooperative,19018,426707,46811.0,10.970291
+Prentiss County Elec Pwr Assn,MS,Cooperative,13813,353718,32693.0,9.2426735
+Public Serv Comm of Yazoo City,MS,Political Subdivision,5222,101066,10727.9,10.614747
+Singing River Elec Pwr Assn,MS,Cooperative,72823,1341974,145029.1,10.807147
+Southern Pine Elec Power Assn,MS,Cooperative,67184,1956835,199639.0,10.202138
+Southwest Mississippi E P A,MS,Cooperative,25452,478123,53992.0,11.292492
+Tallahatchie Valley E P A,MS,Cooperative,27485,665754,70097.0,10.528964
+Tennessee Valley Authority,MS,Federal,8,4336143,163040.0,3.7600236
+Tippah Electric Power Assn,MS,Cooperative,13607,331775,34495.0,10.397106
+Tishomingo County E P A,MS,Cooperative,13419,282630,30205.0,10.687117
+Tombigbee Electric Power Assn,MS,Cooperative,43102,1117547,111094.0,9.9408794
+Twin County Electric Pwr Assn,MS,Cooperative,12659,200234,29186.0,14.575946
+Yazoo Valley Elec Power Assn,MS,Cooperative,10425,552880,48757.0,8.818731
+Avista Corp,MT,Investor Owned,31,785,74.0,9.4267516
+"Beartooth Electric Coop, Inc",MT,Cooperative,5596,56193,8062.1,14.347161
+"Big Horn County Elec Coop, Inc",MT,Cooperative,3696,57022,6379.2,11.187261
+Big Horn Rural Electric Co,MT,Cooperative,72,18548,2200.0,11.861117
+"Black Hills Power, Inc. d/b/a",MT,Investor Owned,42,117262,8174.0,6.9707152
+Fall River Rural Elec Coop Inc,MT,Cooperative,1944,48300,4452.0,9.2173913
+"Fergus Electric Coop, Inc",MT,Cooperative,6383,211183,23753.0,11.247591
+Flathead Electric Coop Inc,MT,Cooperative,64730,1404230,108530.8,7.7288478
+"Glacier Electric Coop, Inc",MT,Cooperative,7680,168286,15446.3,9.1786007
+"Grand Electric Coop, Inc",MT,Cooperative,14,164,17.0,10.365854
+"Hill County Electric Coop, Inc",MT,Cooperative,3822,138222,14238.4,10.30111
+"Lincoln Electric Coop, Inc",MT,Cooperative,5763,107497,9811.0,9.1267663
+"Lower Yellowstone R E A, Inc",MT,Cooperative,5043,205371,18814.7,9.1613227
+Marias River Electric Coop Inc,MT,Cooperative,3856,78944,6653.0,8.4274929
+McCone Electric Coop Inc,MT,Cooperative,5264,68048,8968.5,13.179667
+McKenzie Electric Coop Inc,MT,Cooperative,111,692,73.4,10.606936
+"Mid-Yellowstone Elec Coop, Inc",MT,Cooperative,2020,26771,4002.8,14.952
+"Missoula Electric Coop, Inc",MT,Cooperative,14505,211522,19874.3,9.3958548
+Montana-Dakota Utilities Co,MT,Investor Owned,25791,803946,54607.0,6.7923716
+NorthWestern Energy LLC - (MT),MT,Investor Owned,361852,5861651,669359.9,11.419307
+"Northern Lights, Inc",MT,Cooperative,4256,51716,6993.0,13.521927
+Park Electric Coop Inc,MT,Cooperative,5829,167281,14151.1,8.4594784
+Powder River Energy Corp,MT,Cooperative,181,82049,6060.8,7.3868054
+"Ravalli County Elec Coop, Inc",MT,Cooperative,10219,146216,13669.0,9.3484981
+"Sheridan Electric Coop, Inc",MT,Cooperative,3560,89886,12545.0,13.956567
+"Sun River Electric Coop, Inc",MT,Cooperative,5783,85406,10108.8,11.836171
+Tongue River Electric Coop Inc,MT,Cooperative,4987,94251,12333.0,13.085272
+USBIA-Mission Valley Power,MT,Federal,21233,357239,22337.0,6.2526768
+"Vigilante Electric Coop, Inc",MT,Cooperative,9704,165366,12974.0,7.8456273
+WAPA-- Western Area Power Administration,MT,Federal,14,96890,2351.3,2.4267726
+Yellowstone Valley Elec Co-op,MT,Cooperative,19321,260925,32903.0,12.610137
+Albemarle Electric Member Corp,NC,Cooperative,12681,214204,26690.0,12.460085
+Blue Ridge Elec Member Corp - (NC),NC,Cooperative,75463,1069201,109758.0,10.265422
+Blue Ridge Mountain EMC - (GA),NC,Cooperative,17552,198537,26216.0,13.204592
+"Broad River Electric Coop, Inc",NC,Cooperative,423,5658,822.5,14.536939
+Brunswick Electric Member Corp,NC,Cooperative,89144,1335612,161805.0,12.114671
+Cape Hatteras Elec Member Corp,NC,Cooperative,7720,135500,17430.0,12.863469
+Carteret-Craven El Member Corp,NC,Cooperative,39746,580169,63566.9,10.956618
+Central Electric Membership Corp. - (NC),NC,Cooperative,22315,417146,47774.4,11.452681
+City of Albemarle - (NC),NC,Municipal,12073,291506,33904.0,11.630635
+City of Concord - (NC),NC,Municipal,29620,911763,82699.6,9.0702957
+City of Elizabeth City - (NC),NC,Municipal,12045,305419,30562.0,10.006581
+City of Gastonia - (NC),NC,Municipal,27453,675378,76693.0,11.355567
+City of Kings Mountain - (NC),NC,Municipal,4746,140241,13966.0,9.9585713
+City of Kinston - (NC),NC,Municipal,11634,448366,46421.0,10.353372
+City of Laurinburg - (NC),NC,Municipal,5591,134159,16240.7,12.105561
+City of Lexington - (NC),NC,Municipal,18560,391732,51051.4,13.032226
+City of Lumberton - (NC),NC,Municipal,12346,270856,28730.0,10.607112
+City of Monroe - (NC),NC,Municipal,10809,717263,61858.8,8.6242843
+City of Morganton - (NC),NC,Municipal,8310,338776,32520.0,9.5992632
+City of New Bern - (NC),NC,Municipal,22454,448542,51250.0,11.425909
+City of Newton - (NC),NC,Municipal,4529,147861,14736.6,9.9665226
+City of Rocky Mount - (NC),NC,Municipal,27533,707390,79229.0,11.200187
+City of Shelby - (NC),NC,Municipal,8241,192951,20147.0,10.441511
+City of Statesville - (NC),NC,Municipal,13329,452830,46612.6,10.29362
+City of Washington - (NC),NC,Municipal,13628,276527,34368.6,12.42866
+City of Wilson,NC,Municipal,34115,1282627,124288.2,9.6901282
+"Duke Energy Carolinas, LLC",NC,Investor Owned,1947526,57816157,4858326.4,8.4030601
+Duke Energy Progress - (NC),NC,Investor Owned,1365800,37500389,3394094.3,9.0508242
+Edgecombe-Martin County E M C,NC,Cooperative,11481,220618,25418.0,11.521272
+EnergyUnited Elec Member Corp,NC,Cooperative,126740,2582511,261888.0,10.140828
+Four County Elec Member Corp,NC,Cooperative,32691,899757,91004.9,10.114386
+French Broad Elec Member Corp,NC,Cooperative,36698,493556,57071.9,11.563409
+Greenville Utilities Comm,NC,Municipal,66298,1721702,178157.2,10.347737
+Halifax Electric Member Corp,NC,Cooperative,11723,154186,21998.6,14.267573
+Haywood Electric Member Corp,NC,Cooperative,26479,279091,39464.0,14.140191
+Jones-Onslow Elec Member Corp,NC,Cooperative,73374,1178063,125094.0,10.618617
+Lumbee River Elec Member Corp,NC,Cooperative,60059,1263667,127281.3,10.072377
+Mecklenburg Electric Cooperative,NC,Cooperative,132,1676,218.4,13.031026
+"Mountain Electric Coop, Inc",NC,Cooperative,18643,260821,28194.0,10.809712
+New River Light & Power Co,NC,State,8072,202042,16136.9,7.9869037
+Pee Dee Electric Member Corp,NC,Cooperative,20960,376498,41485.7,11.018837
+Piedmont Electric Member Corp,NC,Cooperative,31581,480916,60501.0,12.580367
+Pitt & Greene Elec Member Corp,NC,Cooperative,8686,189284,21479.0,11.347499
+Public Works Comm-City of Fayetteville,NC,Municipal,82021,2054941,204511.0,9.9521592
+Randolph Electric Member Corp,NC,Cooperative,31631,512940,60485.5,11.791925
+Roanoke Electric Member Corp,NC,Cooperative,14359,279954,35794.0,12.785672
+Rutherford Elec Member Corp,NC,Cooperative,68842,1251793,132858.1,10.613424
+South River Elec Member Corp,NC,Cooperative,43716,805730,95738.0,11.882144
+Surry-Yadkin Elec Member Corp,NC,Cooperative,26885,366770,49237.2,13.424544
+Tennessee Valley Authority,NC,Federal,2,5117,457.0,8.9310143
+Tideland Electric Member Corp,NC,Cooperative,21096,348354,42303.0,12.143681
+Town of Apex- (NC),NC,Municipal,17776,302769,29614.5,9.7812193
+Town of Ayden - (NC),NC,Municipal,4101,102125,10988.0,10.759364
+Town of Clayton,NC,Municipal,6205,102182,13006.0,12.728269
+Town of Edenton - (NC),NC,Municipal,4141,93958,11168.0,11.886162
+Town of Forest City,NC,Municipal,4108,105820,11567.0,10.930826
+Town of High Point,NC,Municipal,40841,1161138,129779.0,11.17688
+Town of Huntersville - (NC),NC,Municipal,5292,231302,17278.4,7.4700608
+Town of Murphy - (NC),NC,Municipal,4956,142954,16191.0,11.326021
+Town of Pineville - (NC),NC,Municipal,3259,109808,11846.0,10.787921
+Town of Smithfield - (NC),NC,Municipal,4511,172874,17803.0,10.298252
+Town of Tarboro - (NC),NC,Municipal,5799,238813,23654.0,9.9048209
+Town of Wake Forest - (NC),NC,Municipal,5910,152587,19488.4,12.771992
+Tri-County Elec Member Corp,NC,Cooperative,24665,541759,54962.7,10.145231
+Tri-State Electric Member Corp,NC,Cooperative,1456,13321,1724.0,12.941971
+Union Electric Membership Corp - (NC),NC,Cooperative,74092,1335692,147533.0,11.045436
+Virginia Electric & Power Co,NC,Investor Owned,120132,4294062,347725.2,8.0978151
+Wake Electric Membership Corp,NC,Cooperative,41013,732471,85444.0,11.665172
+Basin Electric Power Coop,ND,Cooperative,1,996496,47470.0,4.763692
+Burke-Divide Electric Coop Inc,ND,Cooperative,3570,251360,27748.0,11.039147
+"Capital Electric Coop, Inc",ND,Cooperative,19504,339014,32779.9,9.6691877
+Cass County Elec Coop Inc,ND,Cooperative,47605,1163673,120839.0,10.384275
+City of Lakota - (ND),ND,Municipal,570,13241,1146.0,8.6549354
+City of Valley City,ND,Municipal,3981,105382,7178.0,6.8114099
+Dakota Valley Elec Coop Inc,ND,Cooperative,6514,637618,49713.4,7.7967372
+KEM Electric Coop Inc,ND,Cooperative,4136,78233,9636.0,12.317053
+"Lower Yellowstone R E A, Inc",ND,Cooperative,1091,60591,5857.5,9.6672773
+McKenzie Electric Coop Inc,ND,Cooperative,12649,2834715,217753.5,7.6816717
+"McLean Electric Coop, Inc",ND,Cooperative,3963,124622,13203.0,10.594438
+Montana-Dakota Utilities Co,ND,Investor Owned,92936,2034111,197780.0,9.7231665
+Mor-Gran-Sou Electric Coop Inc,ND,Cooperative,8316,151887,20189.9,13.292711
+Mountrail-Williams Elec Coop,ND,Cooperative,19064,1815534,214429.0,11.810795
+Nodak Electric Coop Inc,ND,Cooperative,19286,1058541,94299.0,8.9083937
+"North Central Elec Coop, Inc",ND,Cooperative,7796,218591,21947.5,10.040441
+Northern Plains Electric Coop,ND,Cooperative,11558,444155,40839.0,9.1947631
+Northern States Power Co - Minnesota,ND,Investor Owned,93506,2212739,205257.3,9.2761641
+Otter Tail Power Co,ND,Investor Owned,59769,1763535,143879.0,8.1585565
+Roughrider Electric Cooperativ,ND,Cooperative,14609,727888,66373.2,9.1186007
+"Sheridan Electric Coop, Inc",ND,Cooperative,389,28565,4358.0,15.256433
+Slope Electric Coop Inc,ND,Cooperative,3996,427481,33432.1,7.8207219
+"Traverse Electric Coop, Inc",ND,Cooperative,30,563,63.0,11.190053
+Verendrye Electric Coop Inc,ND,Cooperative,16265,569221,50314.0,8.8390976
+WAPA-- Western Area Power Administration,ND,Federal,22,200066,6516.2,3.2570252
+Auburn Board of Public Works,NE,Municipal,2743,55386,5201.0,9.3904597
+Burt County Public Power Dist,NE,Political Subdivision,4168,84335,11686.0,13.856643
+Butler Public Power District - (NE),NE,Political Subdivision,6181,176637,18739.0,10.608763
+Cedar-Knox Public Power Dist,NE,Political Subdivision,7387,237386,21263.0,8.9571415
+"Cherry-Todd Electric Coop, Inc",NE,Cooperative,1087,25667,3146.3,12.258152
+Chimney Rock Public Power Dist,NE,Political Subdivision,3202,49804,6813.0,13.679624
+City of Alliance- (NE),NE,Municipal,5305,110243,13016.8,11.807371
+City of Beatrice - (NE),NE,Municipal,6750,170473,15292.0,8.9703355
+City of Broken Bow - (NE),NE,Municipal,2976,95483,7880.1,8.2528827
+City of Cambridge - (NE),NE,Municipal,613,48281,3371.0,6.9820426
+City of Central City,NE,Municipal,1558,31826,3435.5,10.794633
+City of Crete,NE,Municipal,3194,117625,9603.0,8.1640808
+City of David City,NE,Municipal,1442,39164,4257.0,10.869676
+City of Fairbury,NE,Municipal,3300,81727,8263.0,10.11049
+City of Falls City - (NE),NE,Municipal,2701,55334,4615.6,8.3413453
+City of Fremont - (NE),NE,Municipal,15179,410038,35420.0,8.6382238
+City of Gering - (NE),NE,Municipal,3939,68339,9197.0,13.457908
+City of Gothenburg - (NE),NE,Municipal,1878,57260,4868.0,8.5015718
+City of Grand Island - (NE),NE,Municipal,25488,722205,63619.0,8.8089947
+City of Hastings - (NE),NE,Municipal,13316,403439,34098.7,8.4520089
+City of Hebron - (NE),NE,Municipal,967,22084,1976.0,8.9476544
+City of Holdrege,NE,Municipal,3244,121016,8904.4,7.3580353
+City of Imperial,NE,Municipal,1273,29447,2895.0,9.8312222
+City of Kimball - (NE),NE,Municipal,1896,20488,2057.8,10.043928
+City of Lexington - (NE),NE,Municipal,4210,206001,16988.1,8.2466105
+City of Madison - (NE),NE,Municipal,984,64260,4750.0,7.3918456
+City of Minden - (NE),NE,Municipal,1577,27117,3124.6,11.522661
+City of Nebraska City,NE,Municipal,5712,152010,15010.0,9.8743504
+City of Neligh - (NE),NE,Municipal,1193,19858,1797.0,9.0492497
+City of North Platte,NE,Municipal,13084,297942,27573.0,9.2544858
+City of Ord - (NE),NE,Municipal,1452,32638,3101.0,9.5011949
+City of Pierce - (NE),NE,Municipal,1238,20445,1842.0,9.0095378
+City of Schuyler - (NE),NE,Municipal,2579,141620,11277.0,7.9628584
+City of Seward - (NE),NE,Municipal,3369,93382,9500.0,10.173267
+City of Sidney - (NE),NE,Municipal,4936,74066,8800.0,11.881295
+City of South Sioux City,NE,Municipal,5614,198615,20937.0,10.5415
+City of St Paul - (NE),NE,Municipal,1213,23827,2489.0,10.446133
+City of Superior - (NE),NE,Municipal,1303,25685,2728.6,10.623321
+City of Syracuse - (NE),NE,Municipal,1270,18446,1880.0,10.191912
+City of Tecumseh,NE,Municipal,1027,22991,2421.7,10.533252
+City of Valentine - (NE),NE,Municipal,1856,45162,4247.8,9.4056951
+City of Wahoo - (NE),NE,Municipal,2350,64512,5095.0,7.8977555
+City of Wakefield - (NE),NE,Municipal,666,49057,3506.0,7.1467884
+City of Wayne,NE,Municipal,2546,64692,5646.0,8.7275088
+City of West Point - (NE),NE,Municipal,1903,50827,6038.0,11.879513
+Cornhusker Public Power Dist,NE,Political Subdivision,9876,356055,34523.0,9.6959739
+Cozad Board of Public Works,NE,Municipal,2075,47410,4673.1,9.8567813
+Cuming County Public Pwr Dist,NE,Political Subdivision,3869,125890,9643.5,7.660259
+Custer Public Power District,NE,Political Subdivision,10671,203748,26472.0,12.99252
+Dawson Power District,NE,Political Subdivision,23013,549605,60230.0,10.958779
+Elkhorn Rural Public Pwr Dist,NE,Political Subdivision,9593,264282,28093.0,10.629933
+"High West Energy, Inc",NE,Cooperative,2977,96754,11436.0,11.819666
+Highline Electric Assn,NE,Cooperative,2025,68968,9157.8,13.278332
+Howard Greeley Rural P P D,NE,Political Subdivision,5263,105446,11257.0,10.675606
+KBR Rural Public Power District,NE,Political Subdivision,4821,92974,13214.0,14.212576
+"LaCreek Electric Assn, Inc",NE,Cooperative,244,5506,608.8,11.057029
+Lincoln Electric System,NE,Municipal,136634,3231887,261581.8,8.0937793
+Loup River Public Power Dist,NE,Political Subdivision,19251,1111642,86566.0,7.7872193
+Loup Valleys Rural P P D,NE,Political Subdivision,5642,125147,13708.0,10.953519
+McCook Public Power District,NE,Political Subdivision,4994,145536,15182.6,10.432195
+Midwest Electric Member Corp,NE,Cooperative,6461,228781,28246.9,12.346698
+Nebraska Public Power District,NE,Political Subdivision,90115,3189939,252270.0,7.9083017
+Niobrara Valley El Member Corp,NE,Cooperative,6124,123254,14254.0,11.564736
+Norris Public Power District,NE,Political Subdivision,18942,802589,66371.0,8.2696125
+North Central Public Pwr Dist,NE,Political Subdivision,5718,118979,14639.5,12.304272
+Northeast Power,NE,Political Subdivision,8358,268808,24383.0,9.0707866
+Northwest Rural Pub Pwr Dist,NE,Political Subdivision,3341,80882,10287.0,12.718528
+Omaha Public Power District,NE,Political Subdivision,369485,10664682,953167.0,8.9376036
+Panhandle Rural El Member Assn,NE,Cooperative,3795,89232,13012.5,14.582773
+Perennial Public Power Dist,NE,Political Subdivision,7481,311621,27865.0,8.9419519
+Polk County Rural Pub Pwr Dist,NE,Political Subdivision,4697,95211,12616.4,13.25099
+Roosevelt Public Power Dist,NE,Political Subdivision,3312,59072,7566.0,12.808099
+Seward County Rrl Pub Pwr Dist,NE,Political Subdivision,4898,90126,10624.0,11.787941
+South Central Public Pwr Dist,NE,Political Subdivision,8196,182245,18591.9,10.201597
+Southern Public Power District,NE,Political Subdivision,26952,1127071,97968.5,8.6923095
+Southwest Public Power Dist,NE,Political Subdivision,6181,188017,19799.0,10.530431
+Stanton County Public Pwr Dist,NE,Political Subdivision,2693,125741,11849.9,9.4240542
+Twin Valleys Public Power Dist,NE,Political Subdivision,6447,96720,12722.0,13.153433
+WAPA-- Western Area Power Administration,NE,Federal,13,161982,5076.2,3.133805
+Wheat Belt Public Power Dist,NE,Political Subdivision,5013,150457,17648.9,11.730195
+Wyrulec Company,NE,Cooperative,483,21714,2533.6,11.668048
+Y-W Electric Assn Inc,NE,Cooperative,72,4347,660.0,15.182885
+Liberty Utilities (Granite State Electric) Corp,NH,Investor Owned,37346,438113,66787.8,15.244423
+New Hampshire Elec Coop Inc,NH,Cooperative,78955,625423,115968.8,18.542458
+Public Service Co of NH,NH,Investor Owned,396555,3511686,715386.4,20.371594
+SolarCity Corporation,NH,Behind the Meter,794,6180,861.7,13.943366
+SunEdison LLC,NH,Behind the Meter,1,1269,102.1,8.0457053
+Sunrun Inc.,NH,Behind the Meter,503,2051,361.0,17.60117
+Town of Wolfeboro - (NH),NH,Municipal,5698,67469,8827.3,13.08349
+Unitil Energy Systems,NH,Investor Owned,66598,613925,94413.0,15.378589
+"Ahana Renewables, LLC",NJ,Behind the Meter,10,1795,861.2,47.977716
+Atlantic City Electric Co,NJ,Investor Owned,463006,4880220,807134.1,16.538888
+Borough of Butler - (NJ),NJ,Municipal,11756,155987,18122.3,11.617827
+Borough of Madison - (NJ),NJ,Municipal,6588,126996,22992.9,18.105216
+City of Vineland - (NJ),NJ,Municipal,24976,657058,87280.0,13.283454
+"Constellation Solar Holding, LLC",NJ,Behind the Meter,2,2056,82.4,4.0077821
+Jersey Central Power & Lt Co,NJ,Investor Owned,870509,10235622,1344932.9,13.139728
+"OneRoof Energy, Inc.",NJ,Behind the Meter,159,1585,165.5,10.44164
+Public Service Elec & Gas Co,NJ,Investor Owned,1968415,20942694,3049852.0,14.562845
+Rockland Electric Co,NJ,Investor Owned,66257,982809,160710.5,16.35216
+SolarCity Corporation,NJ,Behind the Meter,6840,57673,7715.3,13.377664
+Spruce Finance,NJ,Behind the Meter,1015,9216,1219.7,13.234592
+SunEdison LLC,NJ,Behind the Meter,269,143274,7525.0,5.2521742
+"SunPower Capital Services, LLC",NJ,Behind the Meter,190,2551,577.2,22.626421
+"SunPower Capital, LLC",NJ,Behind the Meter,657,8816,1013.0,11.490472
+Sunnova,NJ,Behind the Meter,5598,60746,8200.1,13.498996
+Sunrun Inc.,NJ,Behind the Meter,5906,41954,5591.0,13.3265
+Sussex Rural Electric Coop Inc,NJ,Cooperative,11603,150904,18676.0,12.37608
+"Vivint Solar, Inc.",NJ,Behind the Meter,8220,57985,7426.1,12.806933
+"Central New Mexico El Coop, Inc",NM,Cooperative,17691,223506,32842.0,14.694013
+"Central Valley Elec Coop, Inc",NM,Cooperative,15514,765865,61579.9,8.0405685
+City of Farmington - (NM),NM,Municipal,41900,1007235,82040.2,8.1450903
+City of Gallup - (NM),NM,Municipal,10527,207430,22325.6,10.762956
+"Columbus Electric Coop, Inc",NM,Cooperative,4575,91840,12964.0,14.115854
+Continental Divide El Coop Inc,NM,Cooperative,24002,678978,56825.0,8.3691961
+El Paso Electric Co,NM,Investor Owned,96438,1647251,178810.0,10.855055
+"Farmers Electric Coop, Inc - (NM)",NM,Cooperative,13071,358615,34584.0,9.6437684
+"Jemez Mountains Elec Coop, Inc",NM,Cooperative,31029,369928,47101.0,12.732478
+"Kit Carson Electric Coop, Inc",NM,Cooperative,28701,265802,40301.0,15.162038
+"Lea County Electric Coop, Inc",NM,Cooperative,11421,796682,56004.0,7.0296555
+Los Alamos County,NM,Municipal,8936,579584,39605.0,6.8333494
+Mora-San Miguel Elec Coop,NM,Cooperative,10927,69984,11809.0,16.873857
+Navajo Tribal Utility Authority,NM,State,10823,104037,12176.0,11.703529
+"Navopache Electric Coop, Inc",NM,Cooperative,1558,9901,1214.4,12.265428
+Otero County Electric Coop Inc,NM,Cooperative,19184,183981,31188.0,16.95175
+Public Service Co of NM,NM,Investor Owned,517739,8951524,899263.0,10.045921
+"Rio Grande Electric Coop, Inc",NM,Cooperative,319,2223,367.2,16.518219
+Roosevelt County Elec Coop Inc,NM,Cooperative,5994,149220,15608.0,10.459724
+"Sierra Electric Coop, Inc",NM,Cooperative,4161,38629,6403.0,16.57563
+"Socorro Electric Coop, Inc",NM,Cooperative,12729,177300,24277.0,13.692611
+SolarCity Corporation,NM,Behind the Meter,781,6660,768.9,11.545045
+Southwestern Electric Coop Inc - (NM),NM,Cooperative,2314,448175,35529.2,7.9275283
+Southwestern Public Service Co,NM,Investor Owned,120170,5279146,345726.0,6.5489001
+"Springer Electric Coop, Inc",NM,Cooperative,2995,263285,20830.0,7.9115787
+Sunnova,NM,Behind the Meter,495,5331,744.1,13.957982
+"Tri-County Electric Coop, Inc",NM,Cooperative,4,14,2.8,20
+"Vivint Solar, Inc.",NM,Behind the Meter,191,599,63.0,10.517529
+WAPA-- Western Area Power Administration,NM,Federal,9,161608,4640.4,2.8713925
+Aha Macav Power Service,NV,Political Subdivision,265,22851,1932.9,8.4587108
+City of Boulder City - (NV),NV,Municipal,7968,156042,14407.8,9.2332833
+Colorado River Comm of Nevada,NV,State,7,675530,15430.0,2.2841325
+"Harney Electric Coop, Inc",NV,Cooperative,1312,111607,6961.2,6.2372432
+"Mt Wheeler Power, Inc",NV,Cooperative,7032,521016,33204.0,6.3729329
+Nevada Power Co,NV,Investor Owned,903125,21581533,2037935.0,9.4429576
+Overton Power District No 5,NV,Political Subdivision,14083,362966,36813.0,10.142272
+Plumas-Sierra Rural Elec Coop,NV,Cooperative,380,4167,744.0,17.854572
+Raft Rural Elec Coop Inc,NV,Cooperative,1763,51295,3663.0,7.1410469
+Sierra Pacific Power Co,NV,Investor Owned,338150,8338498,625284.0,7.4987606
+SolarCity Corporation,NV,Behind the Meter,9767,99904,10314.5,10.324411
+Spruce Finance,NV,Behind the Meter,85,1059,119.6,11.293673
+SunEdison LLC,NV,Behind the Meter,75,2336,191.6,8.2020548
+"SunPower Capital, LLC",NV,Behind the Meter,117,1555,173.6,11.163987
+Sunnova,NV,Behind the Meter,2203,20673,3077.8,14.888018
+Sunrun Inc.,NV,Behind the Meter,2568,27814,3106.8,11.169914
+Surprise Valley Electrification,NV,Cooperative,9,141,11.5,8.1560284
+"Valley Electric Assn, Inc",NV,Cooperative,21346,519614,58760.6,11.30851
+WAPA-- Western Area Power Administration,NV,Federal,3,26123,280.2,1.072618
+Wells Rural Electric Co,NV,Cooperative,5408,749983,39811.0,5.3082537
+Central Hudson Gas & Elec Corp,NY,Investor Owned,261411,2638019,399765.7,15.154011
+City of Plattsburgh - (NY),NY,Municipal,10033,438231,16493.9,3.7637456
+City of Salamanca - (NY),NY,Municipal,3685,113760,5519.0,4.8514416
+Consolidated Edison Co-NY Inc,NY,Investor Owned,2545852,19885764,4403535.0,22.144158
+Fishers Island Utility Co Inc,NY,Investor Owned,761,5883,1848.0,31.412545
+Jamestown Board of Public Util,NY,Municipal,19109,426415,31673.0,7.4277406
+"Lake Placid Village, Inc - (NY)",NY,Municipal,4927,157936,7565.6,4.7902948
+Long Island Power Authority,NY,State,1118657,17852922,3185394.9,17.842429
+New York State Elec & Gas Corp,NY,Investor Owned,682633,6729389,748092.6,11.116798
+Niagara Mohawk Power Corp.,NY,Investor Owned,1323415,13316061,1466022.8,11.009433
+North Shore Towers Apts Inc,NY,Cooperative,1860,7158,2000.0,27.940766
+"OneRoof Energy, Inc.",NY,Behind the Meter,118,825,109.3,13.248485
+Orange & Rockland Utils Inc,NY,Investor Owned,144686,1548637,262859.3,16.97359
+Pennsylvania Electric Co,NY,Investor Owned,3407,44144,5025.2,11.383653
+Rochester Gas & Electric Corp,NY,Investor Owned,293122,2738708,341909.3,12.484328
+SolarCity Corporation,NY,Behind the Meter,12647,105861,14451.0,13.65092
+Spruce Finance,NY,Behind the Meter,677,6586,886.6,13.461889
+"Steuben Rural Elec Coop, Inc",NY,Cooperative,6297,83755,9775.0,11.670945
+SunEdison LLC,NY,Behind the Meter,78,7752,1261.3,16.27064
+"SunPower Capital Services, LLC",NY,Behind the Meter,30,301,159.2,52.890365
+"SunPower Capital, LLC",NY,Behind the Meter,2850,36649,4958.4,13.529428
+Sunnova,NY,Behind the Meter,259,2393,434.5,18.157125
+Sunrun Inc.,NY,Behind the Meter,6146,35053,5895.8,16.819673
+Town of Massena - (NY),NY,Municipal,9327,193322,11504.8,5.9511075
+Village of Arcade - (NY),NY,Municipal,4189,150808,7000.0,4.6416636
+Village of Fairport - (NY),NY,Municipal,17085,423680,20831.8,4.9168712
+Village of Freeport - (NY),NY,Municipal,14735,252773,29214.1,11.557445
+Village of Rockville Centre - (NY),NY,Municipal,10757,208177,22279.0,10.701951
+Village of Rouses Point - (NY),NY,Municipal,1307,78054,2434.5,3.1189945
+Village of Solvay - (NY),NY,Municipal,5097,546245,24528.4,4.490366
+"Vivint Solar, Inc.",NY,Behind the Meter,8173,64664,9396.2,14.530805
+"Adams Rural Electric Coop, Inc",OH,Cooperative,7400,109896,15579.0,14.17613
+"Buckeye Rural Elec Coop, Inc",OH,Cooperative,18639,245585,37971.6,15.461694
+Butler Rural Electric Coop Inc - (OH),OH,Cooperative,11352,212486,31937.0,15.030167
+"Carroll Electric Coop, Inc - (OH)",OH,Cooperative,11889,153098,21041.0,13.743485
+City of Amherst- (OH),OH,Municipal,5971,107051,11667.0,10.898544
+City of Bowling Green - (OH),OH,Municipal,14644,535735,56231.0,10.496047
+City of Bryan - (OH),OH,Municipal,5823,181810,18572.2,10.21517
+City of Celina - (OH),OH,Municipal,7698,220464,17915.0,8.1260433
+City of Cleveland - (OH),OH,Municipal,71905,1612906,190618.9,11.818351
+City of Columbus - (OH),OH,Municipal,12934,784359,81435.8,10.382465
+City of Cuyahoga Falls - (OH),OH,Municipal,25371,423795,45468.4,10.728867
+City of Dover - (OH),OH,Municipal,6823,230985,27838.0,12.051865
+City of Galion,OH,Municipal,6034,105985,12035.0,11.35538
+City of Hamilton - (OH),OH,Municipal,29273,571211,63923.0,11.190786
+City of Hudson - (OH),OH,Municipal,6667,176609,22218.3,12.580503
+City of Jackson - (OH),OH,Municipal,4168,187078,20375.0,10.891179
+City of Lebanon - (OH),OH,Municipal,9232,348401,31098.0,8.9259216
+City of Napoleon - (OH),OH,Municipal,5887,154390,16030.4,10.383056
+City of Niles - (OH),OH,Municipal,12695,263128,21129.0,8.0299322
+City of Oberlin - (OH),OH,Municipal,3112,98452,9883.0,10.038394
+City of Orrville - (OH),OH,Municipal,7340,294225,29179.3,9.9173422
+City of Painesville,OH,Municipal,12305,221164,26309.0,11.895697
+City of Piqua - (OH),OH,Municipal,10752,309827,29604.1,9.555042
+City of Shelby - (OH),OH,Municipal,5048,96321,12171.0,12.635874
+City of St Marys - (OH),OH,Municipal,4134,209231,17253.7,8.2462446
+City of Tipp City - (OH),OH,Municipal,4971,167076,16548.0,9.9044746
+City of Wadsworth - (OH),OH,Municipal,13417,296664,30796.0,10.380767
+City of Wapakoneta - (OH),OH,Municipal,5413,185445,16575.0,8.93796
+City of Westerville - (OH),OH,Municipal,16716,473414,49394.3,10.433637
+Cleveland Electric Illum Co,OH,Investor Owned,216101,2748573,302016.4,10.988116
+Clyde Light & Power,OH,Municipal,3030,221764,17356.0,7.8263379
+Consolidated Electric Coop Inc,OH,Cooperative,16951,360853,42356.0,11.737744
+"Darke Rural Electric Coop, Inc",OH,Cooperative,5077,115397,14123.7,12.239226
+Dayton Power & Light Co,OH,Investor Owned,271175,3856028,440232.0,11.416722
+Duke Energy Ohio Inc,OH,Investor Owned,361824,5125053,571990.0,11.160665
+"Firelands Electric Coop, Inc",OH,Cooperative,9052,145904,18677.0,12.800883
+Frontier Power Company,OH,Cooperative,8987,113887,15357.0,13.484419
+Guernsey-Muskingum El Coop Inc,OH,Cooperative,16869,246883,32994.0,13.364225
+Hancock-Wood Electric Coop Inc,OH,Cooperative,13272,349186,40441.6,11.581679
+Holmes-Wayne Electric Coop Inc,OH,Cooperative,17246,339618,38847.3,11.438528
+Licking Rural Electric Inc,OH,Cooperative,25288,373760,50293.0,13.455961
+Logan County Coop Power & Light,OH,Cooperative,4623,176616,18370.2,10.401209
+"Lorain-Medina R E C, Inc",OH,Cooperative,16147,312496,35274.0,11.287824
+"Mid-Ohio Energy Coop, Inc",OH,Cooperative,8043,155634,20277.3,13.028837
+"Midwest Electric, Inc",OH,Cooperative,10676,256064,28991.6,11.322013
+Midwest Energy Cooperative,OH,Cooperative,1072,16218,2207.0,13.608336
+"North Central Elec Coop, Inc",OH,Cooperative,9638,203957,24567.0,12.045186
+"North Western Elec Coop, Inc",OH,Cooperative,5895,117511,14059.0,11.963986
+Ohio Edison Co,OH,Investor Owned,348858,4775375,532793.5,11.157103
+Ohio Power Co,OH,Investor Owned,955385,12320666,1561806.0,12.676311
+Ohio Valley Electric Corp,OH,Investor Owned,1,173873,8519.0,4.8995531
+"Paulding-Putman Elec Coop, Inc",OH,Cooperative,9458,260171,27413.3,10.536647
+"Pioneer Rural Elec Coop, Inc - (OH)",OH,Cooperative,16618,665401,65812.9,9.8907125
+SolarCity Corporation,OH,Behind the Meter,17,8667,696.5,8.0362294
+South Central Power Company,OH,Cooperative,118180,2603651,275634.8,10.586473
+SunEdison LLC,OH,Behind the Meter,1,418,41.5,9.9282297
+The Toledo Edison Co,OH,Investor Owned,101626,1805970,173618.4,9.6135816
+"Union Rural Electric Coop, Inc",OH,Cooperative,9544,518533,51438.6,9.9200244
+Village of Minster - (OH),OH,Municipal,1497,124205,11328.0,9.1204058
+Village of Yellow Springs - (OH),OH,Municipal,2136,34500,3100.0,8.9855072
+Washington Electric Coop - (OH),OH,Cooperative,10491,113669,16959.5,14.920075
+"Alfalfa Electric Coop, Inc",OK,Cooperative,7676,1071921,67279.0,6.2764887
+Arkansas Valley Elec Coop Corp,OK,Cooperative,4564,86049,8295.2,9.6400888
+CKenergy Electric Cooperative,OK,Cooperative,24412,651406,62450.0,9.586955
+"Canadian Valley Elec Coop, Inc",OK,Cooperative,24435,671502,56972.6,8.484353
+"Central Rural Electric Cooperative, Inc",OK,Cooperative,21127,649085,59719.0,9.2004899
+Choctaw Electric Coop Inc,OK,Cooperative,18601,448180,42641.0,9.5142577
+Cimarron Electric Coop,OK,Cooperative,15921,325592,35771.0,10.986449
+City of Altus - (OK),OK,Municipal,8856,195626,22718.4,11.61318
+City of Claremore,OK,Municipal,11729,261562,28730.0,10.984011
+City of Cushing - (OK),OK,Municipal,4482,113539,9433.0,8.3081584
+City of Duncan - (OK),OK,Municipal,8880,181256,18793.1,10.368264
+City of Edmond - (OK),OK,Municipal,39097,875513,93556.0,10.685849
+City of Mangum - (OK),OK,Municipal,1687,23973,2464.2,10.279064
+City of Miami - (OK),OK,Municipal,6397,172255,16269.0,9.4447186
+City of Pawhuska - (OK),OK,Municipal,2091,39525,4216.0,10.666667
+City of Ponca City - (OK),OK,Municipal,15888,338589,36309.0,10.723621
+City of Pryor - (OK),OK,Municipal,4780,98158,7789.0,7.9351658
+City of Sallisaw - (OK),OK,Municipal,4164,108638,9633.0,8.8670631
+City of Stilwell - (OK),OK,Municipal,2018,73736,5034.0,6.8270587
+"Cookson Hills Elec Coop, Inc",OK,Cooperative,17789,285192,31544.0,11.060619
+"Cotton Electric Coop, Inc",OK,Cooperative,22124,733655,62587.4,8.5309035
+East Central Oklahoma Elec Coop Inc,OK,Cooperative,33508,499501,55419.0,11.094873
+Empire District Electric Co,OK,Investor Owned,4686,151736,13168.7,8.6786919
+Grand River Dam Authority,OK,State,81,1769842,80187.9,4.5307943
+"Indian Electric Coop, Inc",OK,Cooperative,19450,520550,45737.5,8.7863798
+Kay Electric Coop,OK,Cooperative,5842,409500,33984.0,8.2989011
+"Kiamichi Electric Coop, Inc",OK,Cooperative,21799,337600,37909.0,11.228969
+"Lake Region Electric Coop, Inc - (OK)",OK,Cooperative,24507,390378,38361.7,9.8268089
+Northeast Oklahoma Electric Co,OK,Cooperative,38856,615635,64661.0,10.503139
+"Northfork Electric Coop, Inc",OK,Cooperative,6757,212830,20676.2,9.7148898
+Northwestern Electric Coop Inc - (OK),OK,Cooperative,11908,327903,32074.0,9.7815513
+Oklahoma Electric Coop Inc,OK,Cooperative,54092,1118024,117478.0,10.507646
+Oklahoma Gas & Electric Co,OK,Investor Owned,763758,24194368,1903798.9,7.8687689
+Ozarks Electric Coop Corp - (AR),OK,Cooperative,11949,202060,20720.0,10.25438
+People's Electric Cooperative,OK,Cooperative,21398,581974,59993.7,10.308656
+Prague Public Works Authority,OK,Municipal,1265,19848,2022.0,10.187424
+Public Service Co of Oklahoma,OK,Investor Owned,547142,18284543,1176666.6,6.4353077
+Red River Valley Rrl Elec Assn,OK,Cooperative,15842,392882,33513.0,8.5300421
+"Rich Mountain Elec Coop, Inc",OK,Cooperative,490,5875,529.0,9.0042553
+"Rural Electric Coop, Inc",OK,Cooperative,11436,393109,34546.0,8.7878934
+Southeastern Electric Coop Inc - (OK),OK,Cooperative,14422,301524,27777.4,9.2123347
+Southwest Arkansas E C C,OK,Cooperative,228,3099,298.3,9.6256857
+Southwest Rural Elec Assn Inc,OK,Cooperative,4406,61235,7705.0,12.582673
+Southwestern Electric Coop Inc - (NM),OK,Cooperative,20,2255,278.5,12.350333
+Stillwater Utilities Authority,OK,Municipal,20946,451777,44386.0,9.8247587
+Tahlequah Public Works Authority,OK,Municipal,11489,186650,14312.0,7.6678275
+"Tri-County Electric Coop, Inc",OK,Cooperative,21081,894706,78547.5,8.7791409
+Verdigris Valley Elec Coop Inc,OK,Cooperative,36183,650933,68487.1,10.521375
+Wagoner Public Works Authority,OK,Municipal,3874,75371,7314.0,9.7039976
+Blachly-Lane County Coop El Assn,OR,Cooperative,3620,165321,12594.4,7.6181489
+Bonneville Power Administration,OR,Federal,1,5163,210.0,4.0674027
+Canby Utility Board,OR,Municipal,7017,171333,11533.0,6.7313361
+Central Electric Coop Inc - (OR),OR,Cooperative,33251,693042,57088.0,8.2373074
+Central Lincoln People's Ut Dt,OR,Political Subdivision,38795,1264640,83493.0,6.602116
+City of Ashland - (OR),OR,Municipal,11912,165619,14126.0,8.5292146
+City of Bandon - (OR),OR,Municipal,3615,60889,5264.0,8.6452397
+City of Eugene - (OR),OR,Municipal,93162,2288056,207240.8,9.0575056
+City of Forest Grove,OR,Municipal,9692,235984,16063.0,6.8068174
+City of Hermiston,OR,Municipal,5503,103151,7898.6,7.6573179
+City of McMinnville - (OR),OR,Municipal,16204,697188,39132.0,5.6128333
+City of Milton-Freewater- (OR),OR,Municipal,4394,95875,6488.0,6.7671447
+City of Monmouth - (OR),OR,Municipal,4432,69853,5483.4,7.8499134
+City of Springfield - (OR),OR,Municipal,32021,741944,46836.0,6.3126058
+Clatskanie Peoples Util Dist,OR,Political Subdivision,4630,900459,48729.5,5.411629
+Clearwater Power Company,OR,Cooperative,173,1706,199.7,11.705744
+"Columbia Basin Elec Cooperative, Inc",OR,Cooperative,3845,106634,8604.0,8.068721
+Columbia Power Coop Assn Inc,OR,Cooperative,1852,23911,2374.0,9.9284848
+Columbia River Peoples Ut Dist,OR,Political Subdivision,18995,467929,31059.6,6.6376737
+"Columbia Rural Elec Assn, Inc",OR,Cooperative,146,5843,500.6,8.5675167
+"Consumers Power, Inc",OR,Cooperative,22303,380247,34973.4,9.1975479
+"Coos-Curry Electric Coop, Inc",OR,Cooperative,17758,322739,36484.5,11.304646
+Douglas Electric Coop - (OR),OR,Cooperative,9838,143017,14646.0,10.240741
+Emerald People's Utility Dist,OR,Political Subdivision,21212,591398,51957.7,8.7855725
+"Harney Electric Coop, Inc",OR,Cooperative,2300,97781,6513.4,6.6612123
+Hood River Electric Coop,OR,Cooperative,3789,112229,7611.0,6.7816696
+Idaho Power Co,OR,Investor Owned,18848,667363,53271.8,7.9824323
+Lane Electric Coop Inc,OR,Cooperative,12696,222380,24118.1,10.845445
+"Midstate Electric Coop, Inc",OR,Cooperative,18819,386852,31944.0,8.2574214
+Northern Wasco County PUD,OR,Political Subdivision,10008,551077,30646.3,5.5611648
+"Oregon Trail El Cons Coop, Inc",OR,Cooperative,31004,648946,52122.3,8.0318393
+PacifiCorp,OR,Investor Owned,574132,12868974,1253456.1,9.7401401
+Portland General Electric Co,OR,Investor Owned,859021,17248173,1675510.0,9.7141303
+Salem Electric - (OR),OR,Cooperative,19339,311902,27815.1,8.9178973
+SolarCity Corporation,OR,Behind the Meter,3559,30374,2398.5,7.8965563
+SunEdison LLC,OR,Behind the Meter,28,1748,173.1,9.902746
+Sunrun Inc.,OR,Behind the Meter,87,157,16.8,10.700637
+Surprise Valley Electrification,OR,Cooperative,1857,36917,2907.4,7.8755045
+Tillamook Peoples Utility Dist,OR,Political Subdivision,20905,455919,36654.8,8.0397614
+Umatilla Electric Coop Assn,OR,Cooperative,14849,1791884,103285.1,5.7640506
+"Wasco Electric Coop, Inc",OR,Cooperative,4673,101313,10312.0,10.178358
+Adams Electric Cooperative Inc,PA,Cooperative,31950,546712,63639.0,11.640315
+"Bedford Rural Elec Coop, Inc",PA,Cooperative,9279,331180,29741.0,8.9803128
+Borough of Chambersburg,PA,Municipal,11348,312198,28589.0,9.1573296
+Borough of Ephrata - (PA),PA,Municipal,6589,132143,15967.4,12.083425
+Borough of Lansdale,PA,Municipal,8174,115034,19951.9,17.34435
+Borough of Quakertown - (PA),PA,Municipal,5341,91297,12797.0,14.01689
+"Central Electric Coop, Inc - (PA)",PA,Cooperative,25274,291634,38452.0,13.18502
+Citizens Electric Co - (PA),PA,Investor Owned,6848,119422,12966.9,10.85805
+Claverack Rural Elec Coop Inc,PA,Cooperative,18696,238712,29807.0,12.486595
+Duquesne Light Co,PA,Investor Owned,401921,4027070,570713.0,14.171917
+Metropolitan Edison Co,PA,Investor Owned,366342,4489393,560285.3,12.480202
+"Northwestern Rural E C A, Inc - (PA)",PA,Cooperative,19556,246813,32148.0,13.025246
+PECO Energy Co,PA,Investor Owned,1028177,11202788,1481215.2,13.221844
+PPL Electric Utilities Corp,PA,Investor Owned,768903,8983418,1116364.0,12.42694
+Pennsylvania Electric Co,PA,Investor Owned,397950,4078810,548572.3,13.449322
+Pennsylvania Power Co,PA,Investor Owned,118368,1702596,201945.4,11.861029
+Pike County Light & Power Co,PA,Investor Owned,2403,47809,6117.2,12.79508
+REA Energy Coop Inc,PA,Cooperative,22612,359448,38774.0,10.787096
+SolarCity Corporation,PA,Behind the Meter,955,8904,1030.4,11.572327
+"Somerset Rural Elec Coop, Inc",PA,Cooperative,13557,179492,18987.0,10.578187
+SunEdison LLC,PA,Behind the Meter,30,9345,900.6,9.6372392
+"SunPower Capital Services, LLC",PA,Behind the Meter,11,98,19.9,20.306122
+"SunPower Capital, LLC",PA,Behind the Meter,60,620,8.9,1.4354839
+Sunnova,PA,Behind the Meter,4,35,6.7,19.142857
+Sunrun Inc.,PA,Behind the Meter,113,729,99.3,13.621399
+Tri-County Rural Elec Coop Inc,PA,Cooperative,19176,234455,28553.0,12.178456
+"UGI Utilities, Inc",PA,Investor Owned,62679,740397,81667.4,11.030218
+"United Electric Coop, Inc - (PA)",PA,Cooperative,18889,165810,24147.0,14.563054
+Valley Rural Electric Coop Inc,PA,Cooperative,21994,276914,34511.0,12.462714
+"Vivint Solar, Inc.",PA,Behind the Meter,286,1267,158.3,12.494081
+Wellsborough Electric Co,PA,Investor Owned,6312,117991,12490.0,10.585553
+West Penn Power Company,PA,Investor Owned,512134,6961917,738208.9,10.603529
+Block Island Power Co,RI,Investor Owned,1896,11740,4853.0,41.337308
+Pascoag Utility District,RI,Municipal,4682,56769,7909.0,13.931899
+SolarCity Corporation,RI,Behind the Meter,73,312,28.0,8.974359
+The Narragansett Electric Co,RI,Investor Owned,430877,3954763,700440.1,17.711304
+Aiken Electric Coop Inc,SC,Cooperative,46843,940066,112134.0,11.928311
+Berkeley Electric Coop Inc,SC,Cooperative,92957,2400724,265012.0,11.038837
+"Black River Electric Coop, Inc - (SC)",SC,Cooperative,32000,686860,77036.2,11.215706
+Blue Ridge Electric Coop Inc - (SC),SC,Cooperative,64762,1060888,143039.4,13.482988
+"Broad River Electric Coop, Inc",SC,Cooperative,20654,367522,48412.6,13.172708
+City of Bennettsville - (SC),SC,Municipal,4371,85396,9398.0,11.005199
+City of Camden,SC,Municipal,10669,173841,22145.0,12.738652
+City of Gaffney - (SC),SC,Municipal,7440,223738,23999.0,10.726385
+City of Georgetown - (SC),SC,Municipal,5026,127915,10741.0,8.3969824
+City of Laurens - (SC),SC,Municipal,5355,113151,14794.0,13.074564
+City of Newberry - (SC),SC,Municipal,4980,213696,25635.0,11.996013
+City of Orangeburg - (SC),SC,Municipal,24152,829715,72573.0,8.7467383
+City of Rock Hill - (SC),SC,Municipal,37702,838198,104003.0,12.407927
+City of Seneca - (SC),SC,Municipal,8206,145838,17209.3,11.800285
+City of Union - (SC),SC,Municipal,6873,127416,17329.4,13.600647
+Clinton Combined Utility Sys,SC,Municipal,3636,105130,15733.0,14.965281
+"Coastal Electric Coop, Inc",SC,Cooperative,11646,179517,26872.1,14.969112
+"Duke Energy Carolinas, LLC",SC,Investor Owned,571791,21646752,1735370.3,8.0167699
+Duke Energy Progress - (NC),SC,Investor Owned,168594,6367438,506300.3,7.9513974
+Easley Combined Utility System,SC,Municipal,14209,304754,37142.0,12.187535
+"Edisto Electric Coop, Inc",SC,Cooperative,20050,302178,42731.2,14.141069
+"Fairfield Electric Coop, Inc",SC,Cooperative,28224,650253,71193.0,10.948508
+Greenwood CPW,SC,Municipal,11812,315219,24347.0,7.7238364
+Greer Commission of Public Wks,SC,Municipal,24416,368362,42732.0,11.600545
+Haywood Electric Member Corp,SC,Cooperative,14,85,13.0,15.294118
+Horry Electric Coop Inc,SC,Cooperative,75984,1148698,151428.0,13.182577
+"Laurens Electric Coop, Inc",SC,Cooperative,56479,1047715,126606.0,12.084011
+Little River Electric Coop Inc,SC,Cooperative,14157,188012,26141.6,13.904219
+Lockhart Power Co,SC,Investor Owned,6208,195560,18478.0,9.4487625
+"Lynches River Elec Coop, Inc",SC,Cooperative,20872,362654,44922.0,12.387014
+"Marlboro Electric Coop, Inc",SC,Cooperative,6478,910140,69449.0,7.6305843
+Mid-Carolina Electric Coop Inc,SC,Cooperative,54821,1031091,120526.0,11.689172
+"Newberry Electric Coop, Inc",SC,Cooperative,12813,296777,33955.0,11.441251
+Palmetto Electric Coop Inc,SC,Cooperative,69961,1471888,164057.0,11.146025
+"Pee Dee Electric Coop, Inc",SC,Cooperative,30437,661777,77576.0,11.722378
+"Santee Electric Coop, Inc",SC,Cooperative,43494,1292050,130959.4,10.135784
+South Carolina Electric&Gas Company,SC,Investor Owned,705025,22524213,2531516.0,11.239087
+South Carolina Public Service Authority,SC,State,176776,8358637,641233.0,7.6715019
+Sunrun Inc.,SC,Behind the Meter,1672,6662,1008.5,15.138097
+"Tri-County Electric Coop, Inc",SC,Cooperative,17898,301305,43277.0,14.363187
+"Vivint Solar, Inc.",SC,Behind the Meter,303,1838,293.2,15.952122
+York Electric Coop Inc,SC,Cooperative,53202,963618,111341.1,11.554485
+"Black Hills Electric Coop, Inc",SD,Cooperative,9754,136777,18575.9,13.581158
+"Black Hills Power, Inc. d/b/a",SD,Investor Owned,68634,1484499,182804.0,12.314188
+"Bon Homme Yankton El Assn, Inc",SD,Cooperative,3724,84951,8866.5,10.437193
+"Butte Electric Coop, Inc",SD,Cooperative,5770,98020,13282.4,13.550704
+"Cam Wal Electric Coop, Inc",SD,Cooperative,2449,58292,6822.4,11.703836
+"Central Electric Coop, Inc - (SD)",SD,Cooperative,7204,328365,30696.0,9.3481339
+"Charles Mix Electric Assn, Inc",SD,Cooperative,2561,62126,7355.0,11.838844
+"Cherry-Todd Electric Coop, Inc",SD,Cooperative,4865,104369,10240.6,9.8119173
+City of Beresford,SD,Municipal,1173,29028,3350.0,11.540582
+City of Brookings - (SD),SD,Municipal,10815,315068,26880.0,8.5314916
+City of Flandreau,SD,Municipal,1352,26301,2466.5,9.3779704
+City of Fort Pierre - (SD),SD,Municipal,1324,27050,2330.0,8.6136784
+City of Madison - (SD),SD,Municipal,3308,92963,9641.0,10.370793
+City of Miller - (SD),SD,Municipal,964,21861,2232.3,10.211335
+City of Pierre - (SD),SD,Municipal,7376,174842,15630.3,8.9396712
+City of Sioux Falls - (SD),SD,Municipal,2721,83565,7585.0,9.0767666
+City of Vermillion - (SD),SD,Municipal,4687,66379,6567.0,9.8931891
+City of Volga - (SD),SD,Municipal,1061,52590,4737.0,9.0074159
+Clay-Union Electric Corp,SD,Cooperative,3624,75040,7711.0,10.275853
+"Codington-Clark Elec Coop, Inc",SD,Cooperative,3287,115395,11235.0,9.7361237
+Dakota Energy Coop Inc,SD,Cooperative,3523,215743,21264.7,9.8564959
+"Douglas Electric Coop, Inc",SD,Cooperative,815,23458,2836.0,12.089692
+"FEM Electric Assn, Inc",SD,Cooperative,2139,154502,14061.0,9.1008531
+"Grand Electric Coop, Inc",SD,Cooperative,5168,79000,10156.6,12.856456
+H-D Electric Coop Inc,SD,Cooperative,3545,94054,10083.0,10.720437
+"LaCreek Electric Assn, Inc",SD,Cooperative,6528,112971,12026.2,10.645387
+"Lake Region Electric Assn, Inc - (SD)",SD,Cooperative,3461,167178,15783.0,9.4408355
+MidAmerican Energy Co,SD,Investor Owned,4863,218178,12733.1,5.8361063
+Montana-Dakota Utilities Co,SD,Investor Owned,8565,142945,14841.0,10.382315
+Moreau-Grand Electric Coop Inc,SD,Cooperative,6946,95407,11695.0,12.25801
+Nebraska Public Power District,SD,Political Subdivision,1342,37145,3137.0,8.445282
+NorthWestern Energy - (SD),SD,Investor Owned,63024,1553072,147038.0,9.4675585
+"Northern Electric Coop, Inc",SD,Cooperative,6261,294324,26129.0,8.8776315
+Northern States Power Co - Minnesota,SD,Investor Owned,91373,2112491,214782.9,10.167281
+Oahe Electric Coop Inc,SD,Cooperative,3127,89571,8842.6,9.8721684
+Otter Tail Power Co,SD,Investor Owned,11688,423289,32428.5,7.6610779
+Rosebud Electric Coop Inc,SD,Cooperative,5465,84378,8015.0,9.4989215
+Sioux Valley SW Elec Coop,SD,Cooperative,20432,635815,60293.2,9.4828213
+Southeastern Electric Coop Inc - (SD),SD,Cooperative,16562,639249,56995.8,8.9160562
+Town of Pickstown - (SD),SD,Municipal,156,2518,216.2,8.5861795
+"Traverse Electric Coop, Inc",SD,Cooperative,1018,40169,3788.0,9.4301576
+Union County Electric Coop Inc,SD,Cooperative,1592,31185,3791.0,12.156485
+WAPA-- Western Area Power Administration,SD,Federal,21,339407,11127.7,3.2785712
+Watertown Municipal Utilities,SD,Municipal,12870,371520,28457.0,7.6596146
+West Central Electric Coop Inc - (SD),SD,Cooperative,6799,123465,15424.0,12.492609
+West River Electric Assn Inc,SD,Cooperative,16715,273195,32878.0,12.034627
+Whetstone Valley Elec Coop Inc,SD,Cooperative,3415,90023,9184.5,10.202393
+Winner Municipal Utility,SD,Municipal,1921,38350,4165.3,10.861278
+Appalachian Electric Coop,TN,Cooperative,45930,927222,99962.0,10.780805
+Athens Utility Board,TN,Municipal,13250,625529,50242.0,8.0319218
+Benton County,TN,Municipal,10280,194248,23149.0,11.91724
+Bolivar Energy Authority,TN,Municipal,11119,229543,27399.0,11.936326
+"Caney Fork Electric Coop, Inc",TN,Cooperative,32153,625758,64803.0,10.35592
+Carroll County - (TN),TN,Municipal,15564,425828,36408.0,8.549931
+"Chickasaw Electric Coop, Inc",TN,Cooperative,19374,499107,44700.0,8.9559954
+City of Alcoa Utilities,TN,Municipal,28742,629545,65088.0,10.338896
+City of Bristol - (TN),TN,Municipal,33328,885321,83484.0,9.4298
+City of Brownsville,TN,Municipal,5407,215473,16899.0,7.842746
+City of Chattanooga - (TN),TN,Municipal,167360,5404018,525867.0,9.7310372
+City of Clarksville - (TN),TN,Municipal,67928,1490764,159199.0,10.679021
+City of Cleveland - (TN),TN,Municipal,31076,1088604,99383.0,9.1293988
+City of Clinton - (TN),TN,Municipal,29801,808838,77452.0,9.5757123
+City of Cookeville - (TN),TN,Municipal,17496,556479,52327.0,9.40323
+City of Covington - (TN),TN,Municipal,4720,249056,20915.0,8.3977098
+City of Dayton - (TN),TN,Municipal,10530,301322,29115.0,9.6624209
+City of Dickson,TN,Municipal,34390,840347,82523.0,9.82011
+City of Dyersburg,TN,Municipal,11843,408984,37150.0,9.0834849
+City of Elizabethton - (TN),TN,Municipal,26349,513171,53470.0,10.419529
+City of Etowah,TN,Municipal,5127,260229,20219.0,7.7696952
+City of Fayetteville,TN,Municipal,18282,448893,45698.0,10.180154
+City of Gallatin - (TN),TN,Municipal,17935,824692,68060.0,8.252778
+City of Greeneville - (TN),TN,Municipal,38078,1128788,101738.0,9.0130299
+City of Harriman - (TN),TN,Municipal,11003,212798,24084.0,11.317776
+City of Humboldt,TN,Municipal,4438,146358,13828.0,9.4480657
+City of Jackson - (TN),TN,Municipal,35797,1717993,142499.0,8.2945041
+City of Jellico,TN,Municipal,2334,43603,4587.0,10.519918
+City of LaFollette,TN,Municipal,22000,394872,46112.0,11.677708
+City of Lawrenceburg,TN,Municipal,20106,486825,50211.0,10.313973
+City of Lenoir - (TN),TN,Municipal,63295,1656361,161450.0,9.7472713
+City of Lewisburg - (TN),TN,Municipal,6099,335690,26507.0,7.8962733
+City of Lexington - (TN),TN,Municipal,22484,437170,46555.0,10.649175
+City of Memphis - (TN),TN,Municipal,409814,13721843,1233376.4,8.9884165
+City of Milan,TN,Municipal,8158,193480,18939.0,9.7886086
+City of Morristown - (TN),TN,Municipal,14653,927378,75693.0,8.162044
+City of Mt Pleasant - (TN),TN,Municipal,3933,121015,12709.0,10.502004
+City of Murfreesboro,TN,Municipal,59071,1766211,165010.0,9.3425984
+City of Newbern,TN,Municipal,1803,123957,9191.0,7.414668
+City of Newport,TN,Municipal,21506,547735,49852.0,9.1014816
+City of Oak Ridge,TN,Municipal,16287,510003,55750.0,10.931308
+City of Paris - (TN),TN,Municipal,21198,458581,45116.0,9.8381747
+City of Pulaski - (TN),TN,Municipal,14340,455850,45715.0,10.028518
+City of Ripley - (TN),TN,Municipal,6718,198809,19321.0,9.7183729
+City of Rockwood - (TN),TN,Municipal,14567,312627,33192.0,10.617125
+City of Shelbyville - (TN),TN,Municipal,10159,382215,33867.0,8.8607198
+City of Smithville - (TN),TN,Municipal,2677,128589,10537.0,8.1943246
+City of Sparta,TN,Municipal,2987,124471,11201.0,8.9988833
+City of Springfield - (TN),TN,Municipal,8198,319124,27785.0,8.7066469
+City of Sweetwater,TN,Municipal,8940,241686,23359.0,9.6650199
+City of Trenton - (TN),TN,Municipal,2446,68020,6942.0,10.205822
+City of Union City,TN,Municipal,6471,286469,24232.0,8.4588559
+City of Winchester - (TN),TN,Municipal,5885,184115,17993.0,9.7726964
+Columbia Power System,TN,Municipal,26597,634127,64986.0,10.248105
+Cumberland Elec Member Corp,TN,Cooperative,92914,2551386,256804.0,10.065274
+"Cumberland Valley Electric, Inc.",TN,Cooperative,76,831,90.0,10.830325
+Duck River Elec Member Corp,TN,Cooperative,73451,1832701,182231.0,9.9433023
+Entergy Arkansas Inc,TN,Investor Owned,8,44,5.7,12.954545
+"Forked Deer Electric Coop, Inc",TN,Cooperative,9872,163949,20275.0,12.366651
+Fort Loudoun Electric Coop,TN,Cooperative,31802,611201,66023.0,10.802175
+French Broad Elec Member Corp,TN,Cooperative,1006,8455,1135.6,13.431106
+Gibson Electric Members Corp,TN,Cooperative,34513,817445,79934.0,9.7785172
+Hickman-Fulton Counties RECC,TN,Cooperative,125,1851,223.0,12.047542
+"Holston Electric Coop, Inc",TN,Cooperative,30459,801241,71498.0,8.9234076
+Johnson City - (TN),TN,Municipal,78802,1918859,193763.0,10.097824
+Kentucky Utilities Co,TN,Investor Owned,4,85,6.3,7.4117647
+Kingsport Power Co,TN,Investor Owned,47489,2038552,148756.4,7.2971599
+Knoxville Utilities Board,TN,Municipal,199984,5495823,529733.0,9.6388293
+Loudon Utilities Board,TN,Municipal,11753,598634,48311.0,8.0702065
+Maryville Utilities,TN,Municipal,21100,799239,66432.0,8.3119067
+McMinnville Electric System,TN,Municipal,7997,203616,20556.0,10.095474
+Meriwether Lewis Electric Coop,TN,Cooperative,33844,1150942,96768.0,8.4077217
+Middle Tennessee E M C,TN,Cooperative,212366,5924681,565435.0,9.5437206
+"Mountain Electric Coop, Inc",TN,Cooperative,15199,322952,28517.0,8.8301048
+Nashville Electric Service,TN,Municipal,384986,11991016,1232005.0,10.2744
+Pickwick Electric Coop,TN,Cooperative,20570,373765,42952.0,11.491713
+Plateau Electric Cooperative,TN,Cooperative,17030,304999,35232.0,11.551513
+Powell Valley Electric Coop,TN,Cooperative,23361,408752,43145.0,10.5553
+Sequachee Valley Electric Coop,TN,Cooperative,35186,805350,84560.0,10.499783
+Sevier County Electric System,TN,Municipal,55969,1483938,151272.0,10.193957
+South Kentucky Rural E C C,TN,Cooperative,191,2577,299.4,11.618161
+Southwest Tennessee E M C,TN,Cooperative,49777,948110,106901.0,11.275168
+Tennessee Valley Authority,TN,Federal,24,7245628,298005.0,4.112894
+Tennessee Valley Electric Coop,TN,Cooperative,19516,389817,43423.0,11.139329
+Town of Erwin - (TN),TN,Municipal,8936,218091,20776.0,9.5262987
+Tri-County Elec Member Corp,TN,Cooperative,27008,534376,56861.0,10.640635
+Tri-State Electric Member Corp,TN,Cooperative,3181,48719,5994.0,12.303208
+Tullahoma Board-Public Utils,TN,Municipal,10680,299572,27995.0,9.3449989
+Upper Cumberland E M C,TN,Cooperative,49146,984931,104345.0,10.594143
+Volunteer Electric Coop,TN,Cooperative,114723,2282139,236113.0,10.346127
+Weakley County Mun Elec Sys,TN,Municipal,20437,460133,45332.0,9.8519341
+AP Holdings LLC,TX,Retail Energy Provider,14320,1569011,94708.0,6.0361591
+"APN Starfirst, L.P.",TX,Retail Energy Provider,1,155290,6195.0,3.9893103
+"Accent Energy Holdings, LLC",TX,Retail Energy Provider,10790,170662,22199.0,13.007582
+Agera Energy LLC,TX,Retail Energy Provider,2207,87071,7500.0,8.6136601
+"Alliance Power Company, LLC.",TX,Retail Energy Provider,6616,215152,12372.6,5.7506321
+"Ambit Energy Holdings, LLC",TX,Retail Energy Provider,461734,6392906,574748.6,8.9904122
+AmeriPower LLC,TX,Retail Energy Provider,15081,809247,73140.5,9.0380934
+American Light and Power,TX,Retail Energy Provider,6467,123006,10823.2,8.7989204
+Amigo Energy,TX,Retail Energy Provider,126257,2152029,210953.3,9.8025305
+Andeler Corporation dba Andeler Power,TX,Retail Energy Provider,6174,45103,5445.6,12.073698
+Austin Energy,TX,Municipal,464322,12939762,1203997.1,9.304631
+Axon Power & Gas LLC,TX,Retail Energy Provider,5080,95673,6178.2,6.4576213
+BP Energy Company,TX,Retail Energy Provider,2,47012,4042.0,8.5978048
+Bailey County Elec Coop Assn,TX,Cooperative,8925,280492,27953.1,9.9657388
+"Bandera Electric Coop, Inc",TX,Cooperative,34092,578324,54309.0,9.3907567
+"Bartlett Electric Coop, Inc",TX,Cooperative,11506,192580,18985.8,9.8586561
+"Big Country Electric Coop, Inc",TX,Cooperative,12810,234291,25415.0,10.847621
+"Bluebonnet Electric Coop, Inc",TX,Cooperative,90479,1955276,188718.1,9.6517371
+"Bounce Energy, Inc.",TX,Retail Energy Provider,86618,1265145,119844.0,9.4727482
+"Bowie-Cass Electric Coop, Inc",TX,Cooperative,37076,601695,70753.9,11.759097
+Breeze LLC,TX,Retail Energy Provider,4806,80596,6731.0,8.3515311
+"Brilliant Energy, LLC",TX,Retail Energy Provider,21192,911993,85547.9,9.3803242
+Brooklet Energy Distribution,TX,Retail Energy Provider,6370,70861,5370.3,7.5786399
+Brownsville Public Utilities Board,TX,Municipal,48232,1267037,123756.0,9.7673549
+"Calpine Energy Solutions, LLC",TX,Retail Energy Provider,127,6588360,358889.6,5.4473283
+Calpine Power America LLC,TX,Retail Energy Provider,10,506978,15534.4,3.0641172
+"Central Texas Elec Coop, Inc",TX,Cooperative,39164,531924,56366.4,10.596702
+Champion Energy Services,TX,Retail Energy Provider,115765,6331557,516053.9,8.1505055
+Cherokee County Elec Coop Assn,TX,Cooperative,20184,323362,40949.0,12.663516
+City of Boerne,TX,Municipal,5305,133487,14938.0,11.190603
+City of Brenham - (TX),TX,Municipal,7059,261441,20377.5,7.7943016
+City of Bryan - (TX),TX,Municipal,53449,1368782,131487.2,9.6061462
+City of College Station - (TX),TX,Municipal,40869,828636,99798.0,12.043648
+City of Cuero - (TX),TX,Municipal,3618,103428,9785.5,9.4611711
+City of Denton - (TX),TX,Municipal,51305,1446410,145181.6,10.037375
+City of Floresville,TX,Municipal,15368,325762,38465.4,11.807823
+City of Fredericksburg - (TX),TX,Municipal,5624,133757,11188.0,8.364422
+City of Garland - (TX),TX,Municipal,69533,1924485,175437.0,9.1160492
+City of Georgetown - (TX),TX,Municipal,24843,605020,61570.9,10.176672
+City of Greenville - (TX),TX,Municipal,14029,516416,46206.0,8.9474377
+City of Jasper - (TX),TX,Municipal,4389,94879,12464.0,13.136732
+City of Lampasas - (TX),TX,Municipal,4205,100539,10801.0,10.743095
+City of Liberty - (TX),TX,Municipal,3701,144578,14185.8,9.8118663
+City of Lockhart - (TX),TX,Municipal,5329,102515,10349.5,10.095596
+City of Lubbock - (TX),TX,Municipal,103803,2554587,209846.6,8.214502
+City of New Braunfels - (TX),TX,Municipal,36761,1489629,100105.5,6.7201632
+City of San Antonio - (TX),TX,Municipal,794768,21817599,2087058.0,9.565938
+City of San Marcos - (TX),TX,Municipal,23883,609702,59692.0,9.7903566
+City of Seguin - (TX),TX,Municipal,8454,287391,27795.0,9.6714928
+Clearview Electric Inc.,TX,Retail Energy Provider,3857,52098,7409.0,14.221275
+"Coleman County Elec Coop, Inc",TX,Cooperative,8721,105796,10662.2,10.078075
+Comanche County Elec Coop Assn,TX,Cooperative,16684,233532,22148.0,9.4839251
+Concho Valley Elec Coop Inc,TX,Cooperative,14239,294312,30017.1,10.199074
+ConocoPhillips Company,TX,Retail Energy Provider,7,476654,17721.5,3.717896
+Consolidated Edison Sol Inc,TX,Retail Energy Provider,2682,497128,40388.9,8.1244468
+"Constellation NewEnergy, Inc",TX,Retail Energy Provider,134236,13189561,945638.0,7.1695942
+Cooke County Elec Coop Assn,TX,Cooperative,15935,485432,36931.0,7.6078627
+"Deaf Smith Electric Coop, Inc",TX,Cooperative,14311,663848,57019.1,8.5891801
+Deep East Texas Elec Coop Inc,TX,Cooperative,41898,757940,83745.0,11.049028
+"Denton County Elec Coop, Inc",TX,Cooperative,209341,4883234,433877.0,8.885034
+Direct Energy Business,TX,Retail Energy Provider,21369,13031045,988165.2,7.5831616
+Direct Energy Services,TX,Retail Energy Provider,635801,9188963,1071523.0,11.660979
+Discount Power - (TX),TX,Retail Energy Provider,54655,1069456,72865.2,6.8132957
+"EDF Energy Services, LLC",TX,Retail Energy Provider,47,12993429,471824.0,3.6312508
+ENGIE Resources LLC,TX,Retail Energy Provider,2105,10423089,626905.0,6.0145797
+"ENGIE Retail, LLC",TX,Retail Energy Provider,1929,63637,5877.0,9.2351934
+El Paso Electric Co,TX,Investor Owned,312066,6165240,611975.0,9.9262154
+Electranet Power LLC,TX,Retail Energy Provider,30,1245,29.4,2.3614458
+"Enertrade Electric, LLC",TX,Retail Energy Provider,304,5480,577.6,10.540146
+Entergy Texas Inc.,TX,Investor Owned,439570,18181459,1301088.7,7.1561292
+Entrust Energy,TX,Retail Energy Provider,70932,1185651,138469.0,11.678732
+"Everything Energy, LLC",TX,Retail Energy Provider,19904,339368,38654.0,11.389996
+Fannin County Electric Coop,TX,Cooperative,9669,137844,18018.0,13.071298
+"Farmers Electric Coop, Inc - (TX)",TX,Cooperative,57240,1052399,122814.0,11.669908
+"Fayette Electric Coop, Inc",TX,Cooperative,14368,272979,28084.0,10.287971
+Fort Belknap Electric Coop Inc,TX,Cooperative,6178,114671,10139.0,8.841817
+"Frontier Utilities, Inc.",TX,Retail Energy Provider,41040,741829,71861.1,9.6870168
+"Galt Power Texas, LLC",TX,Retail Energy Provider,1,29,1.8,6.2068966
+"Grayson-Collin Elec Coop, Inc",TX,Cooperative,47001,864229,110276.0,12.760044
+Green Mountain Energy Company,TX,Retail Energy Provider,375953,7273755,724259.1,9.9571556
+"Greenbelt Electric Coop, Inc",TX,Cooperative,5298,264172,22821.0,8.6386899
+Guadalupe Valley Elec Coop Inc,TX,Cooperative,79696,2341226,194090.9,8.2901394
+"HILCO Electric Cooperative, Inc.",TX,Cooperative,26288,501499,49209.0,9.8123825
+Hamilton County Elec Coop Assn,TX,Cooperative,17678,214065,22231.8,10.385537
+Heart of Texas Electric Coop,TX,Cooperative,20916,390640,34228.0,8.7620315
+Hino Electric Holding Company,TX,Retail Energy Provider,4633,210958,19636.2,9.3081087
+Houston County Elec Coop Inc,TX,Cooperative,21306,408618,42612.4,10.42842
+Hudson Energy Services,TX,Retail Energy Provider,44416,6110706,569455.6,9.3189821
+Infinite Electric LLC,TX,Retail Energy Provider,30191,601729,42080.3,6.9932312
+Infuse Energy LLC,TX,Retail Energy Provider,4858,70317,6166.4,8.7694299
+Iron Energy LLC dba Kona Energy,TX,Retail Energy Provider,804,21461,2042.8,9.5186618
+"Jackson Electric Coop, Inc - (TX)",TX,Cooperative,15577,699465,48377.0,6.916286
+"Jasper-Newton Elec Coop, Inc",TX,Cooperative,22613,428275,49237.0,11.496585
+Just Energy,TX,Retail Energy Provider,262634,3879076,492038.4,12.684423
+Karnes Electric Coop Inc,TX,Cooperative,19646,966252,80723.0,8.3542389
+Kerrville Public Utility Board,TX,Municipal,22597,479918,33405.4,6.9606474
+"Koch Energy Services, LLC",TX,Retail Energy Provider,2,2485,57.0,2.2937626
+Lamar County Elec Coop Assn,TX,Cooperative,12276,197369,25243.0,12.789749
+"Lamb County Electric Coop, Inc",TX,Cooperative,11144,297851,27212.0,9.1361117
+"Lea County Electric Coop, Inc",TX,Cooperative,4267,356833,26133.0,7.323594
+Liberty Power Corp.,TX,Retail Energy Provider,5738,991405,83506.0,8.4229956
+"Lighthouse Electric Coop, Inc",TX,Cooperative,9172,210105,25163.5,11.976631
+"Lyntegar Electric Coop, Inc",TX,Cooperative,22444,617589,60972.0,9.8725852
+MP2 Energy LLC,TX,Retail Energy Provider,26501,5207193,364187.5,6.9939313
+Magic Valley Electric Coop Inc,TX,Cooperative,118434,2282908,198635.8,8.7009989
+"Mansfield Power and Gas, LLC",TX,Retail Energy Provider,25,4402,557.9,12.673785
+"Medina Electric Coop, Inc",TX,Cooperative,32060,1016553,95791.7,9.423188
+Mega Energy LP DBA Texans Energy,TX,Retail Energy Provider,955,66327,4394.8,6.6259593
+Mid-South Electric Coop Assn,TX,Cooperative,24401,635108,68475.0,10.781631
+"MidAmerican Energy Services, LLC",TX,Retail Energy Provider,6765,1273160,99744.4,7.8343963
+"Navarro County Elec Coop, Inc",TX,Cooperative,15899,463618,34307.0,7.3998421
+"Navasota Valley Elec Coop, Inc",TX,Cooperative,19354,410691,34306.5,8.3533606
+"NextEra Energy Services, LLC",TX,Retail Energy Provider,203191,8456250,753410.6,8.9095119
+NextEra Retail of Texas LP,TX,Retail Energy Provider,484,220262,16756.4,7.6074856
+"North American Power and Gas, LLC",TX,Retail Energy Provider,652,9656,1016.6,10.528169
+North Plains Electric Coop Inc,TX,Cooperative,7091,336374,33469.0,9.9499367
+Nueces Electric Cooperative,TX,Cooperative,42008,1121885,110350.8,9.8361953
+OnPAC Energy,TX,Retail Energy Provider,1323,38759,3999.0,10.317604
+Our Energy LLC,TX,Retail Energy Provider,11458,379237,32470.0,8.5619283
+"Panola-Harrison Elec Coop, Inc",TX,Cooperative,10610,176423,17539.0,9.9414475
+"Pedernales Electric Coop, Inc",TX,Cooperative,287422,5559051,538253.6,9.6824728
+Penstar Power,TX,Retail Energy Provider,4884,54764,6474.4,11.822365
+Pioneer Power LLC DBA Pioneer Energy,TX,Retail Energy Provider,3712,78636,3503.0,4.4547027
+Power Express,TX,Retail Energy Provider,3138,56897,3934.8,6.9156546
+Pro Power Providers,TX,Retail Energy Provider,1629,202028,17183.0,8.5052567
+Reliant Energy Retail Services,TX,Retail Energy Provider,1349102,39953148,3855071.0,9.6489793
+"Rio Grande Electric Coop, Inc",TX,Cooperative,12975,269102,32294.0,12.000654
+"Rita Blanca Electric Coop, Inc",TX,Cooperative,7617,503567,39188.6,7.7822018
+"Rusk County Electric Coop, Inc",TX,Cooperative,22079,649258,60233.7,9.2773135
+Sam Houston Electric Coop Inc,TX,Cooperative,73255,1285739,156426.0,12.166233
+"San Bernard Electric Coop, Inc",TX,Cooperative,26496,642890,67310.9,10.470049
+San Patricio Electric Coop Inc,TX,Cooperative,11362,275942,27553.0,9.9850693
+"Shell Energy North America (US), L.P.",TX,Retail Energy Provider,8,1431584,35925.4,2.509486
+Smart Prepaid Electric,TX,Retail Energy Provider,3032,25653,3387.8,13.206253
+SolarCity Corporation,TX,Behind the Meter,4867,59733,5420.0,9.0737113
+Source Power & Gas LLC,TX,Retail Energy Provider,38853,2278107,173670.0,7.6234347
+South Plains Electric Coop Inc,TX,Cooperative,54921,1536225,123544.9,8.0421097
+"South Texas Electric Coop, Inc",TX,Cooperative,1,11363,291.0,2.5609434
+Southwest Arkansas E C C,TX,Cooperative,982,21354,2187.9,10.245856
+Southwest Rural Elec Assn Inc,TX,Cooperative,3411,72565,8134.0,11.209261
+"Southwest Texas Elec Coop, Inc",TX,Cooperative,9858,242962,23108.0,9.5109523
+Southwestern Electric Coop Inc - (NM),TX,Cooperative,25,495,80.2,16.20202
+Southwestern Electric Power Co,TX,Investor Owned,184569,7002237,531108.8,7.5848447
+Southwestern Public Service Co,TX,Investor Owned,269313,13979616,826755.0,5.9140036
+"Spark Energy, LP",TX,Retail Energy Provider,34967,597257,58016.5,9.713825
+"Stream SPE, LTD",TX,Retail Energy Provider,317971,4912425,519231.7,10.569763
+Summer Energy LLC,TX,Retail Energy Provider,30255,971714,86145.0,8.8652628
+SunEdison LLC,TX,Behind the Meter,2,1330,83.8,6.3007519
+Sunnova,TX,Behind the Meter,25,263,37.3,14.18251
+"Swisher Electric Coop, Inc",TX,Cooperative,8038,175045,19779.0,11.29938
+TXU Energy Retail Co LP,TX,Retail Energy Provider,1636360,39206272,4005812.0,10.217273
+"Tara Energy, LLC",TX,Retail Energy Provider,47367,1881038,159543.4,8.4816681
+Taylor Electric Coop Inc - (TX),TX,Cooperative,17613,282716,38456.0,13.602343
+Tenaska Power Services,TX,Retail Energy Provider,213,1205471,41316.8,3.4274404
+Term Power & Gas LLC d/b/a ENCOA,TX,Retail Energy Provider,10,63565,1551.6,2.4409659
+Texas General Land Office,TX,Retail Energy Provider,412,5930529,445806.0,7.5171372
+"Texas Retail Energy, LLC",TX,Retail Energy Provider,578,1699489,97123.3,5.7148531
+"Texpo Power, L.P.",TX,Retail Energy Provider,28432,662445,36552.1,5.5177562
+"Tri-County Electric Coop, Inc",TX,Cooperative,323,24678,2591.7,10.502067
+"Tri-County Electric Coop, Inc",TX,Cooperative,103821,2675218,207148.5,7.7432381
+"TriEagle Energy, L.P.",TX,Retail Energy Provider,65099,1326854,122605.5,9.2403158
+Trinity Valley Elec Coop Inc,TX,Cooperative,66447,1156799,135775.9,11.737208
+"US Retailers, LLC",TX,Retail Energy Provider,185401,4973354,441077.0,8.8688036
+United Electric Coop Service Inc - (TX),TX,Cooperative,81057,2059445,162330.9,7.8822644
+Upshur Rural Elec Coop Corp,TX,Cooperative,45624,838125,84081.0,10.032036
+V247 Power Corporation,TX,Retail Energy Provider,7816,128790,10242.7,7.9530243
+Value Based Brands LLC,TX,Retail Energy Provider,44034,704601,63163.4,8.964421
+Verde Energy USA,TX,Retail Energy Provider,20097,318958,35191.0,11.033114
+Veteran Energy LLC,TX,Retail Energy Provider,8864,257604,13078.3,5.076901
+"Victoria Electric Coop, Inc",TX,Cooperative,22602,421264,44105.3,10.469753
+Volt Electricity Provider LP,TX,Retail Energy Provider,1407,16371,683.4,4.1744548
+Weatherford Mun Utility System,TX,Municipal,14575,386244,28032.0,7.2575885
+"Wharton County Elec Coop, Inc",TX,Cooperative,6216,223276,20923.0,9.3709131
+Wise Electric Coop Inc,TX,Cooperative,21568,736160,51229.0,6.9589491
+"Wolverine Alternative Investments, LLC",TX,Retail Energy Provider,1755,26327,2085.1,7.9200061
+"Wood County Electric Coop, Inc",TX,Cooperative,35209,595130,67547.0,11.349957
+"XOOM Energy Texas, LLC",TX,Retail Energy Provider,28187,410718,45002.9,10.957129
+"Young Energy, LLC",TX,Retail Energy Provider,21876,237199,32416.8,13.666499
+dPi Energy LLC,TX,Retail Energy Provider,7473,26171,2909.5,11.117267
+"Bridger Valley Elec Assn, Inc",UT,Cooperative,2013,12793,1823.1,14.250762
+Brigham City Corporation,UT,Municipal,7782,157206,13825.0,8.7941936
+City of Bountiful,UT,Municipal,16858,282089,25961.0,9.2031238
+City of Logan - (UT),UT,Municipal,19799,394264,34044.0,8.6348234
+City of Murray - (UT),UT,Municipal,18486,413684,34409.8,8.3178948
+City of Springville - (UT),UT,Municipal,11356,256083,24826.6,9.6947474
+City of St George,UT,Municipal,29415,628018,58211.0,9.2690018
+City of Washington - (UT),UT,Municipal,7045,102239,10394.0,10.166375
+"Dixie Escalante R E A, Inc",UT,Cooperative,16674,425045,28498.5,6.7048195
+"Empire Electric Assn, Inc",UT,Cooperative,1268,17279,2292.9,13.269865
+"Garkane Energy Coop, Inc",UT,Cooperative,11672,214450,20628.7,9.6193518
+Heber Light & Power Company,UT,Municipal,11575,162287,15979.0,9.8461368
+Hurricane City Power,UT,Municipal,6384,113175,10118.0,8.940137
+Hyrum City Corporation,UT,Municipal,2645,89111,6340.0,7.1147221
+Kaysville City Corporation,UT,Municipal,9372,146859,13022.0,8.8670085
+Lehi City Corporation,UT,Municipal,19096,330437,29856.2,9.0353683
+Moon Lake Electric Assn Inc,UT,Cooperative,16942,548326,41717.4,7.6081382
+"Mt Wheeler Power, Inc",UT,Cooperative,387,12296,835.0,6.7908263
+Navajo Tribal Utility Authority,UT,State,856,12248,1424.0,11.626388
+PacifiCorp,UT,Investor Owned,875130,24019758,2097561.0,8.7326483
+Payson City Corporation,UT,Municipal,6195,116655,12230.0,10.483906
+Provo City Corp,UT,Municipal,36493,778393,68533.0,8.8044214
+Raft Rural Elec Coop Inc,UT,Cooperative,697,33961,1929.0,5.6800448
+SolarCity Corporation,UT,Behind the Meter,2,1614,99.6,6.1710037
+Spanish Fork City Corporation,UT,Municipal,11691,241365,20211.0,8.373625
+Strawberry Electric Serv Dist,UT,Political Subdivision,3519,58133,5841.4,10.048337
+"Vivint Solar, Inc.",UT,Behind the Meter,387,3389,340.4,10.044261
+WAPA-- Western Area Power Administration,UT,Federal,7,52939,1486.7,2.8083266
+Wells Rural Electric Co,UT,Cooperative,707,29217,2444.0,8.364993
+A & N Electric Coop,VA,Cooperative,34995,672045,71691.6,10.667679
+Appalachian Power Co,VA,Investor Owned,527611,15367593,1412901.0,9.1940293
+BARC Electric Coop Inc,VA,Cooperative,12680,179205,22366.5,12.480958
+Bristol Virginia Utilities,VA,Municipal,16303,517191,52409.0,10.133394
+Central Virginia Electric Coop,VA,Cooperative,36239,738481,83157.0,11.260547
+City of Danville - (VA),VA,Municipal,48069,963652,97565.0,10.124506
+City of Franklin - (VA),VA,Municipal,5540,137836,13536.0,9.8203662
+City of Harrisonburg - (VA),VA,Municipal,20981,717148,59556.0,8.304562
+City of Manassas - (VA),VA,Municipal,15999,419692,36973.0,8.8095556
+City of Martinsville - (VA),VA,Municipal,7708,164623,17779.0,10.799827
+City of Radford - (VA),VA,Municipal,7420,174066,19400.0,11.145198
+City of Salem - (VA),VA,Municipal,13106,352618,38399.4,10.889801
+Community Electric Coop,VA,Cooperative,11021,186219,22630.6,12.15268
+Craig-Botetourt Electric Coop,VA,Cooperative,6678,80937,11412.4,14.10035
+Kentucky Utilities Co,VA,Investor Owned,28222,735228,71463.4,9.7198964
+Mecklenburg Electric Cooperative,VA,Cooperative,31055,601253,66992.7,11.142181
+"Northern Neck Elec Coop, Inc",VA,Cooperative,18853,263850,35845.0,13.58537
+Northern Virginia Elec Coop,VA,Cooperative,164658,4380900,426053.0,9.7252391
+Powell Valley Electric Coop,VA,Cooperative,8118,140154,14422.0,10.290109
+Prince George Electric Coop,VA,Cooperative,11554,312350,34056.0,10.903154
+Rappahannock Electric Coop,VA,Cooperative,160685,4019169,416845.0,10.371423
+Shenandoah Valley Elec Coop,VA,Cooperative,92328,2386548,239965.3,10.054912
+SolarCity Corporation,VA,Behind the Meter,56,288,18.5,6.4236111
+"Southside Electric Coop, Inc",VA,Cooperative,55613,899172,115013.0,12.79099
+Town of Bedford - (VA),VA,Municipal,6641,206907,21192.8,10.242669
+Town of Culpeper- (VA),VA,Municipal,5386,102620,11524.0,11.22978
+Town of Front Royal,VA,Municipal,7620,159424,13772.0,8.638599
+Virginia Electric & Power Co,VA,Investor Owned,2429886,76291891,6705862.2,8.7897444
+Virginia Tech Electric Service,VA,State,6543,348455,33467.2,9.6044539
+City of Burlington Electric - (VT),VT,Municipal,20633,340281,47937.8,14.08771
+Green Mountain Power Corp,VT,Investor Owned,262316,4222833,595247.0,14.095916
+SolarCity Corporation,VT,Behind the Meter,550,2146,334.8,15.601118
+"SunPower Capital Services, LLC",VT,Behind the Meter,93,556,120.7,21.708633
+"SunPower Capital, LLC",VT,Behind the Meter,298,2011,310.8,15.454998
+Town of Hardwick,VT,Municipal,4468,33035,5867.0,17.759952
+Town of Stowe- (VT),VT,Municipal,4168,80189,12068.3,15.04982
+"Vermont Electric Cooperative, Inc",VT,Cooperative,38942,446003,73038.2,16.376168
+Village of Ludlow - (VT),VT,Municipal,3670,45800,7340.0,16.026201
+Village of Lyndonville - (VT),VT,Municipal,5709,60845,9385.3,15.424932
+Village of Morrisville - (VT),VT,Municipal,4048,44306,6966.0,15.722476
+Village of Northfield - (VT),VT,Municipal,1859,28366,3813.0,13.442149
+Village of Swanton - (VT),VT,Municipal,3672,54467,7128.0,13.086823
+Washington Electric Coop - (VT),VT,Cooperative,10977,69810,13799.0,19.766509
+Avista Corp,WA,Investor Owned,247777,5578322,517279.3,9.2730269
+Benton Rural Electric Assn,WA,Cooperative,15914,601830,43507.0,7.2291179
+"Big Bend Electric Coop, Inc",WA,Cooperative,9086,527311,33028.7,6.2636091
+Bonneville Power Administration,WA,Federal,11,5040416,59345.0,1.177383
+City of Blaine - (WA),WA,Municipal,3188,74636,5743.0,7.6946782
+City of Centralia - (WA),WA,Municipal,10089,246027,22302.9,9.0652245
+City of Cheney - (WA),WA,Municipal,5624,133283,8477.0,6.360151
+City of Ellensburg - (WA),WA,Municipal,8904,199056,14593.1,7.331153
+City of Port Angeles - (WA),WA,Municipal,11361,464003,28933.3,6.2355847
+City of Richland - (WA),WA,Municipal,23868,880384,59652.0,6.7756797
+City of Seattle - (WA),WA,Municipal,435361,9259627,788029.0,8.5103752
+City of Tacoma - (WA),WA,Municipal,176781,4621308,320471.8,6.9346557
+Clearwater Power Company,WA,Cooperative,982,21749,1911.7,8.7898294
+"Columbia Rural Elec Assn, Inc",WA,Cooperative,5377,329454,25754.1,7.8172067
+Elmhurst Mutual Power & Light Co,WA,Cooperative,14837,254284,17164.0,6.7499331
+Inland Power & Light Company,WA,Cooperative,38154,855175,63715.0,7.4505218
+Kootenai Electric Cooperative,WA,Cooperative,80,2513,215.4,8.5714286
+Lakeview Light & Power,WA,Cooperative,10045,251156,22472.8,8.9477456
+Modern Electric Water Company,WA,Cooperative,9972,208852,12852.0,6.1536399
+"Northern Lights, Inc",WA,Cooperative,15,110,14.0,12.727273
+"Ohop Mutual Light Company, Inc",WA,Cooperative,4317,77024,6610.0,8.5817408
+"Okanogan County Elec Coop, Inc",WA,Cooperative,3446,54777,5299.0,9.6737682
+Orcas Power & Light Coop,WA,Cooperative,15092,194322,25155.0,12.945009
+PUD 1 of Snohomish County,WA,Political Subdivision,341109,6276316,564184.0,8.9890949
+PUD No 1 of Benton County,WA,Political Subdivision,49792,1694078,114084.0,6.7342826
+PUD No 1 of Chelan County,WA,Political Subdivision,49407,1553909,47984.0,3.0879543
+PUD No 1 of Clallam County,WA,Political Subdivision,31115,592002,51939.2,8.7734839
+PUD No 1 of Clark County - (WA),WA,Political Subdivision,199623,4328430,351090.0,8.1112551
+PUD No 1 of Cowlitz County,WA,Political Subdivision,49746,5039734,262224.0,5.2031318
+PUD No 1 of Douglas County,WA,Political Subdivision,16052,798405,22885.0,2.8663398
+PUD No 1 of Ferry County,WA,Political Subdivision,3473,97525,7782.1,7.979595
+PUD No 1 of Franklin County,WA,Political Subdivision,25651,1000768,73895.0,7.3838292
+PUD No 1 of Grays Harbor County,WA,Political Subdivision,42017,896926,85504.0,9.533005
+PUD No 1 of Jefferson County,WA,Political Subdivision,19342,358838,31548.0,8.791711
+PUD No 1 of Klickitat County,WA,Political Subdivision,12645,331269,30083.0,9.0811395
+PUD No 1 of Lewis County,WA,Political Subdivision,31770,902458,61183.6,6.7796618
+PUD No 1 of Okanogan County,WA,Political Subdivision,20915,609385,45153.6,7.4096999
+PUD No 1 of Pend Oreille County,WA,Political Subdivision,9021,944285,44085.0,4.6686117
+PUD No 1 of Skamania Co,WA,Political Subdivision,5986,121183,10324.8,8.5200069
+PUD No 1 of Whatcom County,WA,Political Subdivision,1,218091,10967.0,5.0286348
+PUD No 2 of Grant County,WA,Political Subdivision,46492,4383560,175798.0,4.0103934
+PUD No 2 of Pacific County,WA,Political Subdivision,17257,283479,22991.5,8.1104773
+PUD No 3 of Mason County,WA,Political Subdivision,33345,598189,58449.0,9.7709921
+PacifiCorp,WA,Investor Owned,129898,3981655,328895.9,8.2602812
+Parkland Light & Water Company,WA,Cooperative,4563,109425,7888.0,7.2085904
+Peninsula Light Company,WA,Cooperative,32371,564782,52513.2,9.2979592
+Puget Sound Energy Inc,WA,Investor Owned,1119695,20448423,2144116.3,10.485485
+SolarCity Corporation,WA,Behind the Meter,99,575,75.8,13.182609
+Tanner Electric Coop,WA,Cooperative,4736,90302,10162.0,11.25335
+Town of Steilacoom,WA,Municipal,2884,37358,2706.8,7.2455699
+Vera Irrigation District #15,WA,Political Subdivision,11195,213479,15619.0,7.3164105
+WAPA-- Western Area Power Administration,WA,Federal,1,7,0.2,2.8571429
+Adams-Columbia Electric Coop,WI,Cooperative,36728,468875,63080.0,13.453479
+Algoma Utility Comm,WI,Municipal,2015,45161,4809.4,10.649454
+Barron Electric Coop,WI,Cooperative,18338,319688,35619.0,11.141801
+"Bayfield Electric Coop, Inc",WI,Cooperative,8886,77038,12587.3,16.339079
+Brodhead Water & Lighting Comm,WI,Municipal,1789,33852,3828.2,11.308638
+Cedarburg Light & Water Comm,WI,Municipal,6217,106083,11850.6,11.171064
+Central Wisconsin Elec Coop,WI,Cooperative,7929,94840,14997.9,15.813897
+Chippewa Valley Electric Coop,WI,Cooperative,7451,97923,13683.5,13.973734
+City of Black River Falls,WI,Municipal,2729,58582,6869.1,11.725615
+City of Boscobel - (WI),WI,Municipal,1771,44993,4200.5,9.3358967
+City of Clintonville - (WI),WI,Municipal,2793,109086,10454.0,9.5832646
+City of Columbus - (WI),WI,Municipal,2800,75147,7516.7,10.002661
+City of Cuba City,WI,Municipal,1100,17215,1992.5,11.574209
+City of Eagle River - (WI),WI,Municipal,1517,31993,3336.4,10.428531
+City of Elkhorn - (WI),WI,Municipal,4839,118770,11666.0,9.8223457
+City of Evansville,WI,Municipal,3765,62229,7597.0,12.208134
+City of Kaukauna,WI,Municipal,15028,689222,55753.5,8.0893384
+City of Lodi - (WI),WI,Municipal,1722,28187,3273.3,11.6128
+City of Marshfield - (WI),WI,Municipal,13429,365767,29022.0,7.9345594
+City of Medford - (WI),WI,Municipal,3220,125674,10154.0,8.0796346
+City of Menasha - (WI),WI,Municipal,9067,554735,44367.0,7.9978729
+City of New Holstein - (WI),WI,Municipal,2608,41979,5026.2,11.973129
+City of New Richmond,WI,Municipal,4516,92515,9685.0,10.468573
+City of Plymouth - (WI),WI,Municipal,8136,248155,24354.7,9.8143096
+City of Richland Center - (WI),WI,Municipal,2895,108664,10014.5,9.2160237
+City of River Falls,WI,Municipal,6430,121217,13141.0,10.840889
+City of Sheboygan Falls - (WI),WI,Municipal,4563,187779,15468.0,8.2373428
+City of Stoughton - (WI),WI,Municipal,8635,140891,14980.9,10.632972
+City of Sturgeon Bay - (WI),WI,Municipal,8791,149570,15579.3,10.416059
+City of Westby,WI,Municipal,1225,23607,2683.1,11.365697
+Clark Electric Coop - (WI),WI,Cooperative,9132,186221,21484.1,11.536884
+Consolidated Water Power Co,WI,Investor Owned,109,1048854,51277.4,4.8888978
+Dahlberg Light & Power Co,WI,Investor Owned,11863,101321,12569.0,12.405128
+Dunn County Electric Coop,WI,Cooperative,9773,202501,22819.4,11.268784
+East Central Energy,WI,Cooperative,5120,49423,7178.6,14.524816
+Eau Claire Electric Coop,WI,Cooperative,10883,190547,24244.0,12.72337
+Florence Utility Comm,WI,Municipal,1506,16543,2289.2,13.837877
+Hartford Electric,WI,Municipal,7010,327492,27954.2,8.5358421
+Hustisford Utilities,WI,Municipal,1554,18154,2360.3,13.001542
+"Jackson Electric Coop, Inc - (WI)",WI,Cooperative,7598,174559,19105.0,10.944724
+Jefferson Utilities,WI,Municipal,4053,117604,11428.4,9.7176967
+Jump River Electric Coop Inc,WI,Cooperative,9359,90877,13396.0,14.740804
+Juneau Utility Comm,WI,Municipal,1136,47835,4563.5,9.5400857
+Lake Mills Light & Water,WI,Municipal,4010,65733,8138.9,12.381756
+Madison Gas & Electric Co,WI,Investor Owned,150491,3327047,403561.0,12.129705
+Manitowoc Public Utilities,WI,Municipal,17956,535882,45111.0,8.4180846
+New London Electric&Water Util,WI,Municipal,3866,169838,15456.9,9.1009668
+North Central Power Co Inc,WI,Investor Owned,5037,33738,4753.4,14.089158
+Northern States Power Co,WI,Investor Owned,247532,6504642,670107.3,10.301986
+Northwestern Wisconsin Elec Co,WI,Investor Owned,11479,167099,19551.0,11.70025
+Oakdale Electric Coop,WI,Cooperative,16534,308494,35478.0,11.500386
+Oconomowoc Utilities,WI,Municipal,9500,229845,24721.3,10.75564
+Oconto Electric Cooperative,WI,Cooperative,9758,109500,15405.4,14.068858
+Oconto Falls Water & Light Comm,WI,Municipal,1630,26363,3270.7,12.406403
+Pierce-Pepin Coop Services,WI,Cooperative,7694,115788,16797.5,14.507116
+Pioneer Power and Light Co,WI,Investor Owned,2363,16258,2583.0,15.887563
+Polk-Burnett Electric Coop,WI,Cooperative,20229,222600,31104.0,13.973046
+Price Electric Coop Inc,WI,Cooperative,9113,65426,12028.8,18.385351
+Reedsburg Utility Comm,WI,Municipal,5014,241694,24004.8,9.9318974
+Rice Lake Utilities,WI,Municipal,5799,160381,13623.0,8.4941483
+Riverland Energy Cooperative,WI,Cooperative,17625,271704,34369.5,12.649611
+Rock Energy Cooperative,WI,Cooperative,7278,286415,22176.0,7.7426112
+Scenic Rivers Energy Coop,WI,Cooperative,13990,217622,28491.0,13.091967
+Shawano Municipal Utilities,WI,Municipal,5700,265910,21891.0,8.2324847
+Slinger Utilities,WI,Municipal,2281,35840,4378.4,12.216518
+St Croix Electric Coop,WI,Cooperative,10440,186900,21858.0,11.695024
+Sun Prairie Utilities,WI,Municipal,14955,271511,27031.7,9.9560239
+SunEdison LLC,WI,Behind the Meter,3,520,38.3,7.3653846
+Superior Water and Light Co,WI,Investor Owned,14714,820880,61616.0,7.506091
+Taylor Electric Coop - (WI),WI,Cooperative,4369,67110,9122.2,13.592907
+Two Rivers Water & Light,WI,Municipal,6048,80387,8923.7,11.100924
+Vernon Electric Coop,WI,Cooperative,11113,147913,20121.0,13.603267
+Village of Bangor - (WI),WI,Municipal,1734,25675,3169.3,12.343914
+Village of Mt. Horeb - (WI),WI,Municipal,3761,52850,6030.2,11.410028
+Village of Muscoda - (WI),WI,Municipal,1056,59294,5529.0,9.3247209
+Village of New Glarus - (WI),WI,Municipal,1363,22053,2491.6,11.298236
+Village of Prairie Du Sac - (WI),WI,Municipal,2112,47843,5232.7,10.937232
+Village of Waunakee - (WI),WI,Municipal,6011,120254,12993.3,10.80488
+Waterloo Light & Water Comm,WI,Municipal,1825,37328,4076.9,10.921828
+Waupun Utilities,WI,Municipal,4250,106593,10302.9,9.6656441
+Westfield Electric Company,WI,Investor Owned,780,12961,1935.0,14.929404
+Whitehall Electric Utility,WI,Municipal,971,37984,3685.3,9.702243
+Wisconsin Electric Power Co,WI,Investor Owned,1115325,24172449,2857943.2,11.823143
+Wisconsin Power & Light Co,WI,Investor Owned,465994,10874507,1130145.0,10.392609
+Wisconsin Public Service Corp,WI,Investor Owned,441658,10859844,988178.9,9.0993839
+Wisconsin Rapids W W & L Comm,WI,Municipal,14611,264376,27977.0,10.582277
+Appalachian Power Co,WV,Investor Owned,429047,12956080,1213465.0,9.3659888
+Black Diamond Power Co,WV,Investor Owned,3956,53188,6949.7,13.066293
+Craig-Botetourt Electric Coop,WV,Cooperative,483,2696,448.7,16.643175
+Monongahela Power Co,WV,Investor Owned,389759,11573962,1041890.4,9.0020202
+The Potomac Edison Company,WV,Investor Owned,139888,3554966,332969.2,9.3663118
+Wheeling Power Co,WV,Investor Owned,41267,3781371,262553.0,6.9433282
+Basin Electric Power Coop,WY,Cooperative,1,466,27.0,5.7939914
+"Beartooth Electric Coop, Inc",WY,Cooperative,474,6411,857.9,13.381688
+"Big Horn County Elec Coop, Inc",WY,Cooperative,295,4009,439.1,10.952856
+Big Horn Rural Electric Co,WY,Cooperative,3726,109054,12344.0,11.319163
+"Black Hills Power, Inc. d/b/a",WY,Investor Owned,2675,165860,15799.0,9.5255034
+"Bridger Valley Elec Assn, Inc",WY,Cooperative,4659,133167,11294.0,8.4810801
+"Carbon Power & Light, Inc",WY,Cooperative,6187,99930,13490.5,13.49995
+Cheyenne Light Fuel & Power d/b/a Black Hills Energy,WY,Investor Owned,41530,1449249,151215.0,10.434025
+City of Cody,WY,Municipal,7487,117094,12014.0,10.260133
+City of Gillette - (WY),WY,Municipal,15707,320861,30691.0,9.5652011
+City of Torrington - (WY),WY,Municipal,3873,91344,9042.0,9.8988439
+Fall River Rural Elec Coop Inc,WY,Cooperative,322,8865,828.0,9.3401015
+Garland Light & Power Company,WY,Cooperative,2008,26490,4128.0,15.583239
+High Plains Power Inc,WY,Cooperative,13159,874376,75291.0,8.6108265
+"High West Energy, Inc",WY,Cooperative,5943,180554,20188.0,11.181142
+Lower Valley Energy Inc,WY,Cooperative,25527,685533,42499.9,6.1995411
+Montana-Dakota Utilities Co,WY,Investor Owned,15656,277535,24669.0,8.8886086
+NorthWestern Energy LLC - (MT),WY,Investor Owned,547,27555,4573.3,16.596988
+PacifiCorp,WY,Investor Owned,140351,9189372,695873.3,7.5725882
+Powder River Energy Corp,WY,Cooperative,26701,2261194,171196.8,7.5710797
+WAPA-- Western Area Power Administration,WY,Federal,6,32099,790.4,2.462382
+Wyrulec Company,WY,Cooperative,4564,136600,16265.5,11.907394
+Yampa Valley Electric Assn Inc,WY,Cooperative,764,10137,1128.4,11.131498
+Withheld,TX,Retail Energy Provider,25,8910299,331673.0,3.7223554
+Adjustment 2016,AK,Other,11475,122621,50774.9,.
+Adjustment 2016,AL,Other,22819,498609,55160.8,.
+Adjustment 2016,AR,Other,16780,348447,40079.0,.
+Adjustment 2016,AZ,Other,-24237,846855,69994.9,.
+Adjustment 2016,CA,Other,-220689,335966,39388.0,.
+Adjustment 2016,CO,Other,16314,513364,65988.9,.
+Adjustment 2016,CT,Other,-10518,0,0.0,.
+Adjustment 2016,DC,Other,-363,0,0.0,.
+Adjustment 2016,DE,Other,1731,79432,9510.0,.
+Adjustment 2016,FL,Other,18777,363474,41403.0,.
+Adjustment 2016,GA,Other,40000,1014946,112253.4,.
+Adjustment 2016,HI,Other,-13655,0,0.0,.
+Adjustment 2016,IA,Other,53267,787771,86719.5,.
+Adjustment 2016,ID,Other,19869,471559,31824.5,.
+Adjustment 2016,IL,Other,89333,1515012,186375.0,.
+Adjustment 2016,IN,Other,72017,1487276,166298.0,.
+Adjustment 2016,KS,Other,55760,794988,100651.4,.
+Adjustment 2016,KY,Other,15611,330312,33405.7,.
+Adjustment 2016,LA,Other,29289,612063,56551.9,.
+Adjustment 2016,MA,Other,15509,598508,88316.1,.
+Adjustment 2016,MD,Other,-18395,140000,13228.7,.
+Adjustment 2016,ME,Other,2191,16595,2590.5,.
+Adjustment 2016,MI,Other,40478,778465,81928.6,.
+Adjustment 2016,MN,Other,51024,838313,93587.6,.
+Adjustment 2016,MO,Other,71593,1493307,158928.1,.
+Adjustment 2016,MS,Other,10080,178182,16928.6,.
+Adjustment 2016,MT,Other,9177,183846,21812.5,.
+Adjustment 2016,NC,Other,60383,1233937,143289.1,.
+Adjustment 2016,ND,Other,8820,262366,22452.8,.
+Adjustment 2016,NE,Other,35869,560194,65351.0,.
+Adjustment 2016,NH,Other,5224,113430,15118.7,.
+Adjustment 2016,NJ,Other,-9483,216752,41848.8,.
+Adjustment 2016,NM,Other,13763,174156,23645.9,.
+Adjustment 2016,NV,Other,-6765,159157,17156.5,.
+Adjustment 2016,NY,Other,45648,1594059,94091.2,.
+Adjustment 2016,OH,Other,66978,1535033,158598.5,.
+Adjustment 2016,OK,Other,59809,1055894,111354.2,.
+Adjustment 2016,OR,Other,2246,100017,14072.1,.
+Adjustment 2016,PA,Other,72222,912973,128856.6,.
+Adjustment 2016,RI,Other,-73,0,0.0,.
+Adjustment 2016,SC,Other,10292,240263,29562.9,.
+Adjustment 2016,SD,Other,10796,209447,21594.6,.
+Adjustment 2016,TX,Other,99067,2757038,257451.1,.
+Adjustment 2016,UT,Other,31480,523933,46538.7,.
+Adjustment 2016,VA,Other,5942,127374,12510.0,.
+Adjustment 2016,VT,Other,6666,82986,13823.8,.
+Adjustment 2016,WA,Other,22166,449287,37742.8,.
+Adjustment 2016,WI,Other,39145,877764,89829.3,.
+Adjustment 2016,WV,Other,10390,153883,21206.0,.
+Adjustment 2016,WY,Other,15573,347115,40478.8,.
